@@ -8,10 +8,11 @@ const CRM = (() => {
   ]));
   const channels = [...new Set(dataset.contacts.map(c=>c.channel||'Unknown'))].sort();
   const contacts = dataset.contacts.filter(c=>!c.mergedInto).map(c=>({
-    ...c,name:c.name||'Unnamed prospect',email:c.email||'',channel:c.channel||'Unknown',
+    ...c,name:(!c.name||/^\s*[+()0-9 -]{7,}\s*$/.test(c.name))?'Unnamed prospect':c.name,email:c.email||'',channel:c.channel||'Unknown',
     events:[],consent:c.consent??false
   }));
   const byId = new Map(contacts.map(c=>[c.id,c]));
+  const browserScope=localStorage.getItem('cineloop-browser-scope')||crypto.randomUUID();localStorage.setItem('cineloop-browser-scope',browserScope);
   const audit = {duplicates:dataset.duplicates, review:dataset.review, counts:{}};
   for (const link of dataset.rows) {
     const row = raw[link.source].get(link.id);
@@ -19,7 +20,7 @@ const CRM = (() => {
     audit.counts[link.method] = (audit.counts[link.method]||0)+1;
     const source = {club:'Club',bookings:'Bookings',votes:'Votes'}[link.source];
     const gross = Number(row.amount_eur)||0;
-    person.events.push({source,method:link.method,row:{id:link.id,date:link.date||'',film:row.movie,
+    person.events.push({source,method:link.method,score:link.score,row:{id:link.id,date:link.date||'',film:row.movie,
       tickets:Number(row.tickets)||0,gross,refunded:row.status==='confirmed'?0:gross,channel:row.signup_channel}});
     if(source==='Club' && link.date && (!person.signupDate || link.date<person.signupDate)) person.signupDate=link.date;
     if(source==='Club' && link.consentDate && ['granted','withdrawn'].includes(link.consent) &&
@@ -47,7 +48,7 @@ const CRM = (() => {
   const isLive = window.cineloopSource==='Supabase';
   async function api(action, params={}, body) {
     const query=new URLSearchParams({action,...params});
-    const response=await fetch('/api/crm?'+query,{cache:'no-store',...(body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})});
+    const response=await fetch('/api/crm?'+query,{cache:'no-store',headers:{'x-demo-scope':browserScope,'Content-Type':'application/json'},...(body?{method:'POST',body:JSON.stringify(body)}:{})});
     if(!response.ok)throw new Error('Server request failed'); return response.json();
   }
   async function refreshAudience(){
@@ -90,8 +91,8 @@ const CRM = (() => {
       card('Orders',p.purchases.length)+card('Tickets',p.purchases.reduce((n,r)=>n+r.tickets,0))+
       card('Net ticket revenue',money(p.value))+card('Re-release votes',p.votes.length)+
       card('Email permission',p.reachable?'Reachable':'Unavailable')+'</div><h3 class="space">Unified timeline and source links</h3>'+
-      table(['Date','Source','Original ID','Match reason','Activity'],[...p.events].sort((a,b)=>b.row.date.localeCompare(a.row.date)).map(e=>[
-        e.row.date,e.source,esc(e.row.id),e.method,esc(e.row.film || (e.row.tickets?e.row.tickets+' tickets':e.row.channel))]));
+      table(['Date','Source','Original ID','Match reason','Confidence','Activity'],[...p.events].sort((a,b)=>b.row.date.localeCompare(a.row.date)).map(e=>[
+        e.row.date,e.source,esc(e.row.id),e.method,e.score==null?'Review / unscored':Number(e.score).toFixed(2),esc(e.row.film || (e.row.tickets?e.row.tickets+' tickets':e.row.channel))]));
   }
   function qualityPage() {
     const rows = Object.values(sources).flat().length;
@@ -128,7 +129,13 @@ const CRM = (() => {
   function identityPage(){
     const steps=[['1 · Exact email','Normalize case and spaces; compatible unique email links the row. Shared email with contradictory names enters review.'],['2 · Exact mobile','Match rows without usable email to a unique normalized mobile. Ambiguous matches enter review.'],['3 · Compatible aliases','Same mobile with compatible name and different emails can merge; the losing CRM ID remains linked to the survivor.'],['4 · Name and city','Review-only signal. No automatic merge.'],['5 · No match','Create a distinct contact; keep the raw source ID and resolution method.']];
     const merges=dataset.contacts.filter(c=>c.mergedInto);
-    return '<h2>Identity Resolution</h2><p>One person, one permanent CRM ID. Source records and match reasons remain traceable.</p><div class="grid">'+steps.map(([a,b])=>card(a,b)).join('')+'</div><h3 class="space">Resolution results</h3>'+table(['Method','Linked source rows'],Object.entries(audit.counts))+'<h3 class="space">Merge history</h3>'+table(['Retired ID','Surviving ID'],merges.map(c=>[label(c.id),label(c.mergedInto)]))+'<h3 class="space">Review queue</h3>'+table(['Reason','Reference','Status'],audit.review.map(e=>[esc(e.reason),esc(e.key),'Open']))+btn('Open Ana’s example','CRM.select('+anaId+')');
+    return '<h2>Identity Resolution</h2><p>One person, one permanent CRM ID. Source records and match reasons remain traceable.</p><div class="grid">'+steps.map(([a,b])=>card(a,b)).join('')+'</div><h3 class="space">Resolution results</h3>'+table(['Method','Linked source rows'],Object.entries(audit.counts))+'<h3 class="space">Merge history</h3>'+table(['Retired ID','Surviving ID'],merges.map(c=>[label(c.id),label(c.mergedInto)]))+'<h3 class="space">Review queue</h3>'+table(['Reason','Reference','Status','Details'],audit.review.map((e,i)=>[esc(e.reason),esc(e.key),esc(e.status||'Open'),btn('Inspect','CRM.review('+i+')','small alt')]))+btn('Open Ana’s example','CRM.select('+anaId+')');
+  }
+  function demandPage(){
+    const groups=new Map();
+    for(const p of contacts)for(const vote of p.votes){const title=vote.row.film||'Unknown';if(!groups.has(title))groups.set(title,new Set());groups.get(title).add(p.id);}
+    const rows=[...groups.entries()].map(([title,ids])=>[title,ids.size,[...ids].filter(id=>byId.get(id).reachable).length]).sort((a,b)=>b[1]-a[1]);
+    return '<h2>Film Demand Intelligence</h2><p>Unique voters by title in the academic Supabase dataset. Reachable counts use the current loaded email permission.</p>'+table(['Film','Unique voters','Contactable voters'],rows.map(r=>[esc(r[0]),r[1],r[2]]))+'<p class="muted">For the larger illustrative audience, use Poll Management or Audience Builder (Demo local).</p>';
   }
   function overviewPage(){
     const lifecycle=['Prospect','Customer','Repeat','Lapsed'].map(stage=>[stage,contacts.filter(p=>p.stage===stage).length]);
@@ -144,7 +151,7 @@ const CRM = (() => {
     const cohorts = channels.filter(c=>!salesChannel||c===salesChannel).map(channel => {
       const members = contacts.filter(p=>p.channel===channel && p.signupDate && elapsed(p.signupDate)>=30 &&
         !p.purchases.some(order=>order.date<p.signupDate));
-      const converted = members.filter(p=>p.purchases.some(order=>elapsed(p.signupDate)-elapsed(order.date)<=30)).length;
+      const converted = members.filter(p=>p.purchases.some(order=>order.date>=p.signupDate && elapsed(p.signupDate)-elapsed(order.date)<=30)).length;
       return [channel,members.length,converted,members.length?(100*converted/members.length).toFixed(1)+'%':'—'];
     });
     const first = periodStart||filtered.map(p=>p.date).sort()[0]||asOf;
@@ -156,10 +163,10 @@ const CRM = (() => {
       table(['Acquisition channel','Eligible enrolments','First buyers','Conversion'],cohorts);
   }
   return {
-    routes:['Overview','Identity Resolution','Customer Database','Customer 360','Segments','Data Quality','Sales & Acquisition'],
+    routes:['Overview','Film Demand Intelligence','Identity Resolution','Customer Database','Customer 360','Segments','Data Quality','Sales & Acquisition'],
     open(page) {
       if(page==='Segments'&&serverAudience===null&&!segmentMessage) queueMicrotask(refreshAudience);
-      return ({'Overview':overviewPage,'Identity Resolution':identityPage,'Customer Database':contactsPage,'Customer 360':detailPage,Segments:segmentPage,
+      return ({'Overview':overviewPage,'Film Demand Intelligence':demandPage,'Identity Resolution':identityPage,'Customer Database':contactsPage,'Customer 360':detailPage,Segments:segmentPage,
         'Data Quality':qualityPage,'Sales & Acquisition':salesPage})[page]();
     },
     select(id) { selectedId=id; go('business','Customer 360'); },
@@ -185,6 +192,7 @@ const CRM = (() => {
         const link=document.createElement('a'); link.href=url; link.download='cineloop-audience.csv'; link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
       }catch{toast('Export blocked: could not verify consent.');}
     },
+    review(i){const item=audit.review[i];const messages={shared_email:'Conflicting names share an email. Human review is required before merging.',ambiguous_phone:'Multiple candidates share a normalized mobile. Kept separate.',shared_phone_incompatible_names:'Same mobile with different names; automatic merge blocked.',name_city_only:'Name and city alone are insufficient to merge.'};open('<h2>'+esc(item.key)+'</h2><p>'+esc(messages[item.reason]||item.reason)+'</p><p>Status: '+esc(item.status||'Open')+'</p>'+((item.rows||[]).length?'<p>Source records: '+esc(item.rows.join(', '))+'</p>':'<p>Detailed source references were not captured by the original import. See resolution counts and source links.</p>')+((item.contacts||[]).length?'<p>Candidate contact IDs: '+esc(item.contacts.join(', '))+'</p>':''));},
     initialize,
     verify() {return {contacts, audit, sources, cohorts:Object.values(rules).map(rule=>{
       criteria={...rule}; const size=people().length; criteria={...rules['Interested Prospects']}; return size;
