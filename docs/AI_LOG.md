@@ -5,3 +5,6 @@ Claude generated synthetic CSVs, expected results, schema and reference verifier
 
 
 The second audit prompted separation of live and local data, a fixed acquisition cohort, readable contact names, explicit Unknown channels, browser-scoped saved rules, and match scores. The expanded engagement dataset is deliberately separate to preserve reproducible academic metrics.
+
+## Follow-up audit
+AI-assisted changes: documented missing acquisition attribution and observed zero-conversion interpretation; explained heuristic match weights and actual holdout proportions; added raw-reference inspection where identifiable, monthly sales chart and funnel, opt-in consent, simulated session pricing, loyalty redemption and paginated demo lists. No adjustment of original source rows or academic audience counts. English is intentional to match the CRM terminology; data represents Spanish cinemas. Mobile-withheld review cases remain unresolved rather than inventing evidence.
