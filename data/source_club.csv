@@ -1,0 +1,146 @@
+member_id,full_name,email,mobile,signup_channel,city,consent_status,consent_date,signed_up_on
+CL-0001,Rubén Ortega,,657 388 215,referral,Madrid,withdrawn,01/10/2024,01/07/2024
+CL-0002,Héctor Molina ,HECTOR.MOLINA@EXAMPLE.TEST,761 226 435,Google,Albacete,granted,09/07/2024,09/07/2024
+CL-0003,Óscar  Peña,oscar.pena@example.test,+34 624 251 896,Google,Madrid,granted,10/07/2024,10/07/2024
+CL-0004,Paula Durán,juan@@example.test,+34 775 726 281,direct,Madrid,granted,29/07/2024,29/07/2024
+CL-0005,Alba Serrano,,641897196,Instagram,Barcelona,,,08/08/2024
+CL-0006,Rubén  Crespo,ruben.crespo@example.test,770106776,TikTok,Albacete,granted,31/02/2026,11/09/2024
+CL-0007,Marta Cano,Marta.Cano@Example.Test,0034621338017,direct,Barcelona,granted,17/09/2024,17/09/2024
+CL-0008,PABLO MARÍN,Pablo.Marin@Example.Test,(+34) 612191326,Google,Madrid,granted,sin fecha,23/09/2024
+CL-0009,sergio ortega, sergio.ortega@example.test ,+34 781 436 886,,Valencia,granted,05/10/2024,05/10/2024
+CL-0010,Silvia  Medina,n/a,770 359 762,referral,Valencia,,,13/10/2024
+CL-0011,Adrián Rubio,ADRIAN.RUBIO@EXAMPLE.TEST,695 324 740,direct,Bilbao,granted,21/10/2024,21/10/2024
+CL-0012,Paula  Fuentes,paula.fuentes@example.test,+34 685 672 330,TikTok,Barcelona,granted,27/10/2024,27/10/2024
+CL-0013,NATALIA SANTOS,natalia.santos@example.test,+34 760 265 864,referral,Bilbao,granted,12/11/2024,12/11/2024
+CL-0014,Iván Crespo,,0034730284208,direct,Madrid,granted,14/11/2024,14/11/2024
+CL-0015,Cristina Garrido,cristina.garrido@example.test,685 015 140,direct,Albacete,granted,19/11/2024,19/11/2024
+CL-0016,noelia leon,noelia.leon@example.test,646-40-66-43,direct,Valencia,granted,sin fecha,02/12/2024
+CL-0017,Beatriz Navarro,BEATRIZ.NAVARRO@EXAMPLE.TEST,0034610163746,direct,Albacete,withdrawn,02/03/2025,24/12/2024
+CL-0018,Jorge Nieto,jorge.nieto@example.test,696-05-68-40,,Madrid,granted,08/01/2025,08/01/2025
+CL-0019,Gonzalo Pascual ,gonzalo.pascual@example.test,+34 631 805 126,other,Barcelona,,,10/01/2025
+CL-0020,Víctor Garrido, victor.garrido@example.test ,+34 644 394 125,other,Madrid,withdrawn,31/05/2025,12/01/2025
+CL-0021,Ismael  Lara,ismael.lara@example.test,+34 623 040 462,referral,Valencia,granted,16/01/2025,16/01/2025
+CL-0022,Sergio Ortega,sergio.ortega.trabajo@example.test,+34 781 436 886,,Valencia,granted,18/01/2025,18/01/2025
+CL-0023,Gonzalo Pardo,gonzalo.pardo@example.test,+34 775 044 806,other,Madrid,granted,21/01/2025,21/01/2025
+CL-0024,Jorge Rey,jorge.rey@example.test,+34 716 905 116,referral,Madrid,granted,24/01/2025,24/01/2025
+CL-0025,Lucas Crespo ,lucas.crespo@example.test,+34 758 617 958,Google,Barcelona,granted,30/01/2025,30/01/2025
+CL-0026,Víctor Blanco,Victor.Blanco@Example.Test,+34 696 460 232,direct,Valencia,granted,08/02/2025,08/02/2025
+CL-0027,Diego Pascual,diego.pascual@example.test ,+34 647 111 517,direct,Valencia,granted,09/02/2025,09/02/2025
+CL-0028,Paula Hidalgo,paula.hidalgo@example.test,0034650855577,TikTok,Bilbao,granted,23/02/2025,23/02/2025
+CL-0029,Paula  Bravo,paula.bravo@example.test ,624 276 035,Google,Valencia,granted,07/03/2025,07/03/2025
+CL-0030,Raúl Castro, raul.castro@example.test ,+34 717 999 481,Instagram,Barcelona,granted,11/03/2025,11/03/2025
+CL-0031,Adrián Rubio,ADRIAN.RUBIO.TRABAJO@EXAMPLE.TEST,(+34) 695324740,TikTok,Bilbao,withdrawn,29/03/2025,29/03/2025
+CL-0032,Andrés Santana,andres.santana@example.test,626-58-36-09,,Barcelona,granted,19/04/2025,19/04/2025
+CL-0033,Pablo  Cortés,pablo.cortes@example.test,786 062 710,referral,Madrid,granted,21/04/2025,21/04/2025
+CL-0034,Teresa  Calvo, teresa.calvo@example.test ,629 509 745,Instagram,Barcelona,granted,23/04/2025,23/04/2025
+CL-0035,Diego Cortés,diego.cortes@example.test,779-59-64-78,direct,Barcelona,granted,27/04/2025,27/04/2025
+CL-0036,Mario Carrasco,,(+34) 653465201,Google,Madrid,granted,27/04/2025,27/04/2025
+CL-0037,Laura Rey,laura.rey@example.test,716905116,other,Madrid,granted,28/04/2025,28/04/2025
+CL-0038,Óscar Núñez,Oscar.Nunez@Example.Test,0034685677708,Google,Madrid,granted,30/04/2025,30/04/2025
+CL-0039,Sofía Navarro,sofia.navarro@example.test,613832221,TikTok,Madrid,withdrawn,26/09/2025,18/05/2025
+CL-0040,Mario Pascual,Mario.Pascual@Example.Test,+34 640 266 759,Instagram,Valencia,granted,25/05/2025,25/05/2025
+CL-0041,Natalia Santos ,Natalia.Santos.Trabajo@Example.Test,+34 760 265 864,,Bilbao,granted,29/05/2025,29/05/2025
+CL-0042,Teresa Soto,teresa.soto@example.test ,+34 650 126 143,direct,Madrid,granted,03/06/2025,03/06/2025
+CL-0043,lucas crespo, lucas.crespo.trabajo@example.test ,0034758617958,Google,Barcelona,granted,08/06/2025,08/06/2025
+CL-0044,ISMAEL LARA,ismael.lara.trabajo@example.test,+34 623 040 462,other,Valencia,granted,04/07/2025,04/07/2025
+CL-0045,Silvia Mora,silvia.mora@example.test,0034639905751,Google,Madrid,granted,15/07/2025,15/07/2025
+CL-0046,Silvia Fuentes,silvia.fuentes@example.test ,0034657889531,TikTok,Sevilla,granted,30/07/2025,30/07/2025
+CL-0047,+34 653 592 326,nuria.suarez@example.test,+34 653 592 326,Google,Madrid,granted,06/08/2025,06/08/2025
+CL-0048,Marcos Medina, marcos.medina@example.test ,(+34) 656113451,Instagram,Sevilla,granted,08/08/2025,08/08/2025
+CL-0049,Irene Bravo,irene.bravo@example.test,+34 624 276 035,direct,Valencia,granted,11/08/2025,11/08/2025
+CL-0050,Héctor  Rubio,hector.rubio@example.test,748-02-73-54,email,Barcelona,granted,15/08/2025,15/08/2025
+CL-0051,Óscar Núñez,oscar.nunez.trabajo@example.test ,685677708,email,Madrid,granted,18/08/2025,18/08/2025
+CL-0052,ROCÍO CAMPOS,n/a,639774305,TikTok,Madrid,granted,23/08/2025,23/08/2025
+CL-0053,Andrés Durán,andres.duran@example.test ,+34 640 585 206,Instagram,Madrid,granted,28/08/2025,28/08/2025
+CL-0054,Gonzalo Montero,gonzalo.montero@example.test,679217790,Google,Madrid,granted,31/08/2025,31/08/2025
+CL-0055,Gonzalo  Pardo,gonzalo.pardo.trabajo@example.test,0034775044806,Instagram,Madrid,granted,09/09/2025,09/09/2025
+CL-0056,Natalia Montero,natalia.montero@example.test,0034747316637,Google,Barcelona,granted,12/09/2025,12/09/2025
+CL-0057,Ana García,ana.garcia@example.test,611 222 333,Instagram,Madrid,granted,14/09/2025,14/09/2025
+CL-0058,Víctor Calvo,victor.calvo@example.test,663 694 224,referral,Albacete,granted,25/09/2025,25/09/2025
+CL-0059,ELENA CANO,Elena.Cano@Example.Test,763 653 003,email,Barcelona,withdrawn,17/11/2025,06/10/2025
+CL-0060,Sofía Hidalgo,sofia.hidalgo@example.test,614514411,Instagram,Madrid,granted,07/10/2025,07/10/2025
+CL-0061,Irene Ramos, irene.ramos@example.test ,+34 722 475 979,TikTok,Madrid,granted,09/10/2025,09/10/2025
+CL-0005,Alba Serrano,,641897196,Instagram,Barcelona,,,08/08/2024
+CL-0062,Alba Cortés,alba.cortes@example.test,685 010 414,Instagram,Barcelona,granted,sin fecha,10/10/2025
+CL-0063,ADRIÁN NAVARRO,adrian.navarro@example.test,+34 764 908 411,,Valencia,granted,25/10/2025,25/10/2025
+CL-0064,Nuria Bravo,nuria.bravo@example.test,(+34) 788719061,,Barcelona,granted,01/11/2025,01/11/2025
+CL-0065,patricia mora,patricia.mora@example.test,+34 754 107 529,,Sevilla,,,06/11/2025
+CL-0066,Raúl  Vega,raul.vega@example.test,741 028 879,Google,Barcelona,granted,08/11/2025,08/11/2025
+CL-0067,Sergio Gil , sergio.gil@example.test ,no tiene,referral,Valencia,withdrawn,27/03/2026,08/11/2025
+CL-0068,Clara Romero,,912 345 678,,Madrid,granted,12/11/2025,12/11/2025
+CL-0069,Andrés Santana,andres.santana.trabajo@example.test,+34 626 583 609,Instagram,Barcelona,granted,15/11/2025,15/11/2025
+CL-0070,marcos cortes,marcos.cortes@example.test,+34 661 333 950,other,Barcelona,granted,16/11/2025,16/11/2025
+CL-0071,Teresa Campos,teresa.campos@example.test,647 614 096,referral,Madrid,granted,20/11/2025,20/11/2025
+CL-0072,Lucas Montero , lucas.montero@example.test ,624 037 470,referral,Barcelona,granted,21/11/2025,21/11/2025
+CL-0073,Lucas Bravo,lucas.bravo@example.test,649087433,referral,Barcelona,granted,25/11/2025,25/11/2025
+CL-0074,Sergio Cano,sergio.cano@example.test,(+34) 621338017,direct,Barcelona,granted,03/12/2025,03/12/2025
+CL-0075,Paula Carrasco,paula.carrasco@example.test,(+34) 623440554,direct,Madrid,granted,12/12/2025,12/12/2025
+CL-0076,Lucas  Iglesias, lucas.iglesias@example.test ,690170286,email,Sevilla,granted,15/12/2025,15/12/2025
+CL-0077,ELENA MEDINA,elena.medina@example.test,912 345 678,Google,Sevilla,granted,15/12/2025,15/12/2025
+CL-0036,Mario Carrasco,,(+34) 653465201,Google,Madrid,granted,27/04/2025,27/04/2025
+CL-0078,silvia fuentes,silvia.fuentes.trabajo@example.test,657889531,Google,Sevilla,withdrawn,15/12/2025,15/12/2025
+CL-0042,Teresa Soto,teresa.soto@example.test ,+34 650 126 143,direct,Madrid,granted,03/06/2025,03/06/2025
+CL-0079,Lorena Soto,lorena.soto@example.test,737206416,email,Madrid,withdrawn,20/05/2026,25/12/2025
+CL-0080,Pablo Hidalgo,pablo.hidalgo@example.test,0034680017925,Instagram,Barcelona,,,30/12/2025
+CL-0081,Noelia Navarro,noelia.navarro@example.test,0034745257306,direct,Madrid,,,06/01/2026
+CL-0082,Julia Gil,JULIA.GIL@EXAMPLE.TEST,(+34) 647385480,TikTok,Barcelona,,,11/01/2026
+CL-0083,631465426,raul.santana@example.test,631 465 426,Google,Sevilla,granted,13/01/2026,13/01/2026
+CL-0084,Víctor Herrera,VICTOR.HERRERA@EXAMPLE.TEST,+34 773 706 891,direct,Valencia,granted,16/01/2026,16/01/2026
+CL-0085,alba iglesias,alba.iglesias@example.test,0034637621644,Instagram,Barcelona,,,18/01/2026
+CL-0086,Gonzalo Ibáñez,gonzalo.ibanez@example.test,(+34) 678383178,Instagram,Madrid,withdrawn,11/04/2026,18/01/2026
+CL-0087,Marcos Durán,,6123,Google,Madrid,,,05/02/2026
+CL-0088,Iván  Durán,ivan.duran@example.test ,631-66-61-67,Instagram,Barcelona,granted,06/02/2026,06/02/2026
+CL-0089,Álvaro Ibáñez,alvaro.ibanez@example.test,641 408 990,direct,Barcelona,granted,19/02/2026,19/02/2026
+CL-0090,Sofía Campos,sofia.campos@example.test,+34 682 917 234,,Valencia,granted,25/02/2026,25/02/2026
+CL-0091,Lucas Pardo,lucas.pardo@example.test,0034735415576,referral,Barcelona,granted,26/02/2026,26/02/2026
+CL-0092,Iván Rey,ivan.rey@example.test,(+34) 648496399,referral,Barcelona,withdrawn,02/06/2026,01/03/2026
+CL-0093,Cristina Rey,cristina.rey@example.test ,645-01-60-48,direct,Sevilla,granted,03/03/2026,03/03/2026
+CL-0094,Gonzalo Molina, gonzalo.molina@example.test ,687 294 612,,Barcelona,granted,04/03/2026,04/03/2026
+CL-0095,Marta Rubio,MARTA.RUBIO@EXAMPLE.TEST,650 835 145,other,Madrid,withdrawn,11/05/2026,05/03/2026
+CL-0096,IRENE CORTÉS, irene.cortes@example.test ,629-68-52-37,Google,Barcelona,granted,06/03/2026,06/03/2026
+CL-0097,sergio pena,Sergio.Pena@Example.Test,779-46-61-46,email,Bilbao,granted,07/03/2026,07/03/2026
+CL-0098,Jorge Núñez,jorge.nunez@example.test,+34 639 227 048,Instagram,Madrid,granted,07/03/2026,07/03/2026
+CL-0099,ALBA GIMÉNEZ,alba.gimenez@example.test,+34 797 939 043,Instagram,Madrid,granted,20/03/2026,20/03/2026
+CL-0100,Sergio Calvo,sergio.calvo@example.test,719792450,Instagram,Valencia,granted,31/03/2026,31/03/2026
+CL-0101,Laura Soto ,laura.soto@example.test,744 247 421,direct,Albacete,granted,04/04/2026,04/04/2026
+CL-0102,Lorena Lara,Lorena.Lara@Example.Test,774-46-76-12,,Madrid,granted,06/04/2026,06/04/2026
+CL-0103,Pablo  Castro,pablo.castro@example.test,770-83-51-45,Google,Valencia,granted,14/04/2026,14/04/2026
+CL-0104,Julia Prieto,julia.prieto@example.test,+34 798 182 805,Google,Madrid,granted,23/04/2026,23/04/2026
+CL-0105,Andrés Prieto,andres.prieto@example.test,(+34) 656390174,other,Barcelona,granted,24/04/2026,24/04/2026
+CL-0106,Rocío Rubio,rocio.rubio@example.test,793-13-06-54,email,Valencia,granted,04/05/2026,04/05/2026
+CL-0107,Cristina Pardo,cristina.pardo@example.test,670 543 830,direct,Barcelona,granted,08/05/2026,08/05/2026
+CL-0108,Laura Romero,laura.romero@example.test,628 955 675,Instagram,Barcelona,granted,11/05/2026,11/05/2026
+CL-0109,LORENA VIDAL,Lorena.Vidal@Example.Test,+34 641 145 624,Instagram,Madrid,granted,13/05/2026,13/05/2026
+CL-0110,RAÚL RAMOS,raul.ramos@example.test,+34 766 966 588,referral,Barcelona,granted,24/05/2026,24/05/2026
+CL-0111,Óscar Romero,oscar.romero@example.test,+34 653 753 268,Instagram,Valencia,withdrawn,16/08/2026,09/06/2026
+CL-0112,Ismael Durán,ismael.duran@example.test,680-04-08-84,other,Madrid,granted,13/06/2026,13/06/2026
+CL-0113,Clara Román,clara.roman@example.test,690515163,Instagram,Valencia,granted,21/06/2026,21/06/2026
+CL-0114,Ismael Aguilar, ismael.aguilar@example.test ,632 892 177,Instagram,Barcelona,,,22/06/2026
+CL-0115,Noelia  Rey,noelia.rey@example.test,0034665398090,direct,Barcelona,granted,22/06/2026,22/06/2026
+CL-0116,662630408,Marcos.Prieto@Example.Test,662630408,referral,Madrid,granted,23/06/2026,23/06/2026
+CL-0117,Álvaro Mora,alvaro.mora@example.test,6123,Instagram,Madrid,granted,03/07/2026,03/07/2026
+CL-0118,Mario Mora,mario.mora@example.test,674 126 877,TikTok,Madrid,withdrawn,31/10/2026,06/07/2026
+CL-0119,Álvaro Durán,alvaro.duran@example.test,0034636372460,Instagram,Valencia,granted,16/07/2026,16/07/2026
+CL-0120,PAULA NÚÑEZ,PAULA.NUNEZ@EXAMPLE.TEST,+34 633 318 186,Google,Sevilla,,,20/07/2026
+CL-0121,Beatriz Herrera,beatriz.herrera@example.test,+34 720 941 623,TikTok,Valencia,granted,29/07/2026,29/07/2026
+CL-0122,Víctor Núñez,victor.nunez@example.test,712095574,TikTok,Valencia,granted,01/08/2026,01/08/2026
+CL-0123,Rocío Rey,rocio.rey@example.test,0034753680002,TikTok,Valencia,granted,12/08/2026,12/08/2026
+CL-0124,Adrián Delgado,adrian.delgado@example.test,0034647817702,,Valencia,granted,17/08/2026,17/08/2026
+CL-0125,Nuria Ibáñez,nuria.ibanez@example.test,611-26-02-78,,Albacete,granted,23/08/2026,23/08/2026
+CL-0126,Álvaro Lozano,,669 082 035,Instagram,Bilbao,granted,26/08/2026,26/08/2026
+CL-0127,Elena Pardo,elena.pardo@example.test ,0034714028016,email,Sevilla,granted,05/09/2026,05/09/2026
+CL-0128,mario castro,Mario.Castro@Example.Test,630426020,other,Barcelona,granted,10/09/2026,10/09/2026
+CL-0129,Jorge Santos,jorge.santos@example.test,673-75-90-11,Google,Barcelona,granted,26/09/2026,26/09/2026
+CL-0130,Adrián Campos,adrian.campos@example.test,699 344 192,Google,Sevilla,granted,26/09/2026,26/09/2026
+CL-0131,GONZALO HIDALGO,Gonzalo.Hidalgo@Example.Test,+34 657 030 224,Google,Bilbao,granted,26/09/2026,26/09/2026
+CL-0132,Lorena Ortega,lorena.ortega@example.test,+34 744 508 540,Instagram,Madrid,granted,01/10/2026,01/10/2026
+CL-0133,Rubén  Blanco,ruben.blanco@example.test,611937709,,Barcelona,granted,03/10/2026,03/10/2026
+CL-0134,Paula Lara,paula.lara@example.test,+34 650 355 113,referral,Valencia,granted,04/10/2026,04/10/2026
+CL-0135,Rocío Moreno,rocio.moreno@example.test,628735014,referral,Madrid,granted,05/10/2026,05/10/2026
+CL-0136,Diego Navarro,Diego.Navarro@Example.Test,641 006 731,Google,Madrid,granted,09/10/2026,09/10/2026
+CL-0137,Teresa  Nieto,teresa.nieto@example.test,+44 7700 900123,direct,Sevilla,,,12/10/2026
+CL-0117,Álvaro Mora,alvaro.mora@example.test,6123,Instagram,Madrid,granted,03/07/2026,03/07/2026
+CL-0138,Raúl  Fuentes,Raul.Fuentes@Example.Test,648 950 370,direct,Albacete,granted,12/10/2026,12/10/2026
+CL-0139,Patricia  Rubio,patricia.rubio@example.test,623607678,email,Bilbao,withdrawn,03/12/2026,17/10/2026
+CL-0140,Julia Calvo ,julia.calvo@example.test,+34 690 122 835,direct,Barcelona,granted,24/10/2026,24/10/2026
+CL-0141,Víctor Gil ,victor.gil@example.test,711 680 983,TikTok,Madrid,granted,30/11/2026,30/11/2026

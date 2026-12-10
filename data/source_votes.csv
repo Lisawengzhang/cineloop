@@ -1,0 +1,85 @@
+vote_id,mobile,movie,preferred_cinema,city,voted_at
+VT-0001,+34 669 955 356,Blade Runner,CineLoop Albacete Centro,Albacete,12/04/2026
+VT-0002,746 232 749,Interstellar,CineLoop Barcelona Diagonal,Barcelona,2026-04-15
+VT-0003,(+34) 696056840,Amelie,CineLoop Madrid Centro,Madrid,2026-04-22
+VT-0004,0034769866657,Interstellar,CineLoop Albacete Centro,Albacete,23/04/2026
+VT-0005,(+34) 741372646,Interstellar,CineLoop Madrid Centro,Madrid,2026-04-26
+VT-0006,761226435,El Padrino,CineLoop Albacete Centro,Albacete,2026-05-01
+VT-0007,+34 643 764 074,Blade Runner,CineLoop Albacete Centro,Albacete,2026-05-02
+VT-0008,+34 767 679 493,El Padrino,CineLoop Madrid Norte,Madrid,2026-05-04
+VT-0009,+34 720 941 623,Matrix,CineLoop Valencia Puerto,Valencia,2026-05-05
+VT-0010,+34 680 017 925,Amelie,CineLoop Barcelona Diagonal,Barcelona,2026-05-10
+VT-0011,(+34) 647817702,Amelie,CineLoop Valencia Puerto,Valencia,2026-05-12
+VT-0012,757790945,Origen,CineLoop Madrid Centro,Madrid,2026-05-12
+VT-0013,664 038 536,Blade Runner,CineLoop Madrid Norte,Madrid,2026-05-14
+VT-0014,+44 7700 900123,Amelie,CineLoop Bilbao Abando,Bilbao,2026-05-15
+VT-0015,741372646,Blade Runner,CineLoop Madrid Centro,Madrid,2026-05-17
+VT-0016,652107725,Regreso al futuro,CineLoop Madrid Norte,Madrid,2026-05-23
+VT-0017,646406643,Blade Runner,CineLoop Valencia Puerto,Valencia,2026-05-24
+VT-0018,752 468 789,Amelie,CineLoop Madrid Centro,Madrid,2026-05-24
+VT-0019,615-02-74-00,Interstellar,CineLoop Madrid Norte,Madrid,2026-06-01
+VT-0020,797545809,El Padrino,CineLoop Albacete Centro,Albacete,2026-06-02
+VT-0021,(+34) 652107725,Amelie,CineLoop Madrid Norte,Madrid,2026-06-03
+VT-0022,664038536,El Padrino,CineLoop Madrid Norte,Madrid,2026-06-05
+VT-0023,649 087 433,Matrix,CineLoop Barcelona Diagonal,Barcelona,2026-06-06
+VT-0024,+34 712 095 574,Blade Runner,CineLoop Valencia Puerto,Valencia,2026-06-07
+VT-0025,669 082 035,Amelie,CineLoop Bilbao Abando,Bilbao,2026-06-11
+VT-0026,645772555,Gladiator,CineLoop Barcelona Diagonal,Barcelona,2026-06-11
+VT-0027,(+34) 636642497,El Padrino,CineLoop Barcelona Diagonal,Barcelona,2026-06-14
+VT-0028,623040462,Amelie,CineLoop Valencia Puerto,Valencia,2026-06-15
+VT-0029,628 955 675,Blade Runner,CineLoop Barcelona Diagonal,Barcelona,2026-06-18
+VT-0030,no tiene,Interstellar,CineLoop Madrid Norte,Madrid,2026-06-26
+VT-0031,+34 685 015 140,Gladiator,CineLoop Albacete Centro,Albacete,2026-06-30
+VT-0032,628 612 155,Regreso al futuro,CineLoop Barcelona Diagonal,Barcelona,2026-07-04
+VT-0033,0034613832221,El Padrino,CineLoop Madrid Centro,Madrid,2026-07-06
+VT-0034,+34 753 680 002,Blade Runner,CineLoop Valencia Puerto,Valencia,2026-07-10
+VT-0035,0034770835145,Blade Runner,CineLoop Valencia Puerto,Valencia,2026-07-13
+VT-0036,669 955 356,El Padrino,CineLoop Albacete Centro,Albacete,2026-07-18
+VT-0037,779596478,Origen,CineLoop Barcelona Diagonal,Barcelona,2026-07-19
+VT-0014,+44 7700 900123,Amelie,CineLoop Bilbao Abando,Bilbao,2026-05-15
+VT-0038,650 855 577,Origen,CineLoop Bilbao Abando,Bilbao,2026-07-19
+VT-0039,730 284 208,Regreso al futuro,CineLoop Madrid Norte,Madrid,2026-07-21
+VT-0040,748027354,Blade Runner,CineLoop Barcelona Diagonal,Barcelona,2026-07-24
+VT-0041,660 093 196,Origen,CineLoop Valencia Puerto,Valencia,2026-07-24
+VT-0042,663 608 727,Blade Runner,CineLoop Valencia Puerto,Valencia,2026-07-24
+VT-0043,+34 682 571 374,Blade Runner,CineLoop Madrid Norte,Madrid,31/07/2026
+VT-0044,798182805,Regreso al futuro,CineLoop Madrid Norte,Madrid,2026-08-05
+VT-0045,912 345 678,Amelie,CineLoop Valencia Puerto,Valencia,2026-08-05
+VT-0046,691 216 156,Origen,CineLoop Madrid Norte,Madrid,2026-08-07
+VT-0047,6123,Origen,CineLoop Sevilla Nervion,Sevilla,2026-08-11
+VT-0048,+34 639 905 751,El Padrino,CineLoop Madrid Centro,Madrid,2026-08-15
+VT-0049,746 232 749,Amelie,CineLoop Barcelona Diagonal,Barcelona,2026-08-16
+VT-0050,+34 734 665 691,Matrix,CineLoop Bilbao Abando,Bilbao,2026-08-26
+VT-0051,0034774467612,Matrix,CineLoop Madrid Centro,Madrid,2026-08-28
+VT-0052,737-20-64-16,Blade Runner,CineLoop Madrid Centro,Madrid,2026-09-01
+VT-0053,674 303 589,Regreso al futuro,CineLoop Madrid Centro,Madrid,01/09/2026
+VT-0054,(+34) 615027400,Regreso al futuro,CineLoop Madrid Norte,Madrid,2026-09-07
+VT-0055,+34 656 390 174,Interstellar,CineLoop Barcelona Diagonal,Barcelona,2026-09-14
+VT-0056,+34 763 653 003,Regreso al futuro,CineLoop Barcelona Diagonal,Barcelona,2026-09-15
+VT-0057,+34 626 583 609,Origen,CineLoop Barcelona Diagonal,Barcelona,2026-09-16
+VT-0058,698-72-18-18,Origen,CineLoop Valencia Puerto,Valencia,2026-09-19
+VT-0059,754107529,Origen,CineLoop Sevilla Nervion,Sevilla,2026-09-26
+VT-0060,0034624717444,Amelie,CineLoop Madrid Centro,Madrid,27/09/2026
+VT-0061,(+34) 651889759,Interstellar,CineLoop Albacete Centro,Albacete,2026-09-28
+VT-0058,698-72-18-18,Origen,CineLoop Valencia Puerto,Valencia,2026-09-19
+VT-0062,645 772 555,Amelie,CineLoop Barcelona Diagonal,Barcelona,2026-10-04
+VT-0063,745 257 306,Matrix,CineLoop Madrid Norte,Madrid,2026-10-06
+VT-0064,,Amelie,CineLoop Madrid Norte,Madrid,2026-10-09
+VT-0026,645772555,Gladiator,CineLoop Barcelona Diagonal,Barcelona,2026-06-11
+VT-0065,647 614 096,Regreso al futuro,CineLoop Madrid Norte,Madrid,2026-10-12
+VT-0066,682-91-72-34,El Padrino,CineLoop Valencia Puerto,Valencia,2026-10-19
+VT-0067,(+34) 611-222-333,Interstellar,CineLoop Madrid Centro,Madrid,2026-10-20
+VT-0068,679 217 790,Gladiator,CineLoop Madrid Norte,Madrid,2026-10-22
+VT-0069,647385480,Origen,CineLoop Barcelona Diagonal,Barcelona,2026-10-22
+VT-0070,741028879,El Padrino,CineLoop Barcelona Diagonal,Barcelona,2026-10-26
+VT-0071,790-76-11-13,Matrix,CineLoop Madrid Centro,Madrid,2026-10-26
+VT-0072,610-16-37-46,Origen,CineLoop Albacete Centro,Albacete,2026-10-27
+VT-0073,617-85-08-39,El Padrino,CineLoop Valencia Puerto,Valencia,2026-10-28
+VT-0074,+34 757 790 945,Origen,CineLoop Madrid Centro,Madrid,31/10/2026
+VT-0075,+34 690 170 286,Matrix,CineLoop Sevilla Nervion,Sevilla,2026-11-01
+VT-0076,(+34) 752468789,Interstellar,CineLoop Madrid Centro,Madrid,2026-11-07
+VT-0077,(+34) 612191326,Blade Runner,CineLoop Madrid Norte,Madrid,2026-11-24
+VT-0078,+34 632 892 177,Matrix,CineLoop Barcelona Diagonal,Barcelona,2026-11-30
+VT-0079,661 333 950,Interstellar,CineLoop Barcelona Diagonal,Barcelona,2026-12-01
+VT-0080,645016048,Origen,CineLoop Sevilla Nervion,Sevilla,2026-12-06
+VT-0081,793130654,Regreso al futuro,CineLoop Valencia Puerto,Valencia,2026-12-06

@@ -1,0 +1,336 @@
+booking_id,customer_name,email,booked_at,cinema,city,tickets,amount_eur,status
+BK-0001,BEATRIZ NAVARRO,beatriz.navarro@example.test,2025-01-17,CineLoop Albacete Centro,Albacete,3,28.50,confirmed
+BK-0002,Paula Fuentes,paula.fuentes@example.test,2025-01-17,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0003,Víctor Garrido,victor.garrido@example.test,2025-01-31,CineLoop Madrid Norte,Madrid,1,9.50,confirmed
+BK-0004,Beatriz Navarro,beatriz.navarro@example.test,2025-03-16,CineLoop Albacete Centro,Albacete,3,37.50,confirmed
+BK-0005,ANDRÉS HIDALGO,ANDRES.HIDALGO@EXAMPLE.TEST,2025-04-05,CineLoop Sevilla Nervion,Sevilla,2,17.80,confirmed
+BK-0006,Marcos Ibáñez,,2025-04-09,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0007,DIEGO PASCUAL,diego.pascual@example.test ,2025-04-10,CineLoop Valencia Puerto,Valencia,2,19.00,confirmed
+BK-0008,Jorge Nieto ,jorge.nieto@example.test ,2025-05-08,CineLoop Madrid Centro,Madrid,1,9.50,confirmed
+BK-0009,Gonzalo Pascual,GONZALO.PASCUAL@EXAMPLE.TEST,2025-05-10,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0010,Nuria Campos,nuria.campos@example.test,2025-05-14,CineLoop Albacete Centro,Albacete,2,17.80,confirmed
+BK-0011,Andrés  Hidalgo,ANDRES.HIDALGO@EXAMPLE.TEST,2025-05-20,CineLoop Sevilla Nervion,Sevilla,1,12.50,confirmed
+BK-0012,Teresa Calvo,TERESA.CALVO@EXAMPLE.TEST,2025-07-04,CineLoop Barcelona Diagonal,Barcelona,4,31.60,confirmed
+BK-0013,Raúl  Castro,raul.castro@example.test,2025-07-06,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0014,Diego Garrido,sin email,2025-07-23,CineLoop Madrid Centro,Madrid,2,25.00,confirmed
+BK-0015,Silvia Mora,silvia.mora@example.test,2025-07-24,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0016,Noelia Rubio,,2025-08-10,CineLoop Valencia Puerto,Valencia,3,37.50,confirmed
+BK-0017,Clara Montero,CLARA.MONTERO@EXAMPLE.TEST,2025-08-10,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0018,Héctor Rubio,HECTOR.RUBIO@EXAMPLE.TEST,2025-09-10,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0019,Gonzalo Montero,gonzalo.montero@example.test,2025-09-25,CineLoop Madrid Norte,Madrid,4,35.60,confirmed
+BK-0020,Natalia Montero,natalia.montero@example.test ,2025-09-29,CineLoop Barcelona Diagonal,Barcelona,1,7.90,confirmed
+BK-0021,Clara Montero,clara.montero@example.test,2025-10-12,CineLoop Madrid Norte,Madrid,2,25.00,confirmed
+BK-0022,Víctor Calvo,VICTOR.CALVO@EXAMPLE.TEST,2025-10-19,CineLoop Albacete Centro,Albacete,2,25.00,confirmed
+BK-0023,Teresa Calvo,teresa.calvo@example.test,2025-10-20,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0024,Nuria Campos,nuria.campos@example.test,2025-10-21,CineLoop Albacete Centro,Albacete,3,32.70,confirmed
+BK-0025,SOFÍA CRESPO,sofia.crespo@example.test,2025-11-26,CineLoop Valencia Puerto,Valencia,2,15.80,confirmed
+BK-0026,Ismael Lara,ismael.lara.trabajo@example.test,2025-12-28,CineLoop Valencia Puerto,Valencia,2,17.80,confirmed
+BK-0027,Silvia Fuentes,silvia.fuentes.trabajo@example.test,2025-12-29,CineLoop Sevilla Nervion,Sevilla,4,43.60,confirmed
+BK-0028,gonzalo pardo,gonzalo.pardo.trabajo@example.test ,2026-01-09,CineLoop Madrid Centro,Madrid,1,12.50,confirmed
+BK-0029,Raúl Pardo ,raul.pardo@example.test,2026-01-13,CineLoop Madrid Norte,Madrid,3,37.50,confirmed
+BK-0030,GONZALO CORTÉS,gonzalo.cortes@example.test,2026-01-20,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0031,LUCAS BRAVO,LUCAS.BRAVO@EXAMPLE.TEST,2026-01-22,CineLoop Barcelona Diagonal,Barcelona,3,23.70,cancelled
+BK-0032,Raúl Pardo,raul.pardo@example.test,2026-01-22,CineLoop Madrid Norte,Madrid,1,7.90,confirmed
+BK-0033,Lorena Soto,lorena.soto@example.test,2026-01-23,CineLoop Madrid Centro,Madrid,2,21.80,confirmed
+BK-0034,Sofía Hidalgo,SOFIA.HIDALGO@EXAMPLE.TEST,2026-01-26,CineLoop Madrid Norte,Madrid,3,23.70,confirmed
+BK-0035,Nuria Bravo,nuria.bravo@example.test,2026-01-28,CineLoop Barcelona Diagonal,Barcelona,3,28.50,confirmed
+BK-0036,sofia hidalgo,sofia.hidalgo@example.test ,2026-01-29,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0037,Raúl Vega,raul.vega@example.test,2026-02-03,CineLoop Barcelona Diagonal,Barcelona,1,7.90,confirmed
+BK-0038,Irene Ramos,IRENE.RAMOS@EXAMPLE.TEST,2026-02-06,CineLoop Madrid Norte,Madrid,2,15.80,confirmed
+BK-0039,Marcos Cortés,marcos.cortes@example.test,2026-02-08,CineLoop Barcelona Diagonal,Barcelona,3,28.50,confirmed
+BK-0040,Nuria Bravo ,nuria.bravo@example.test,2026-02-09,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0041,Carla Crespo,CARLA.CRESPO@EXAMPLE.TEST,2026-02-13,CineLoop Bilbao Abando,Bilbao,1,7.90,confirmed
+BK-0042,Raúl Pardo,raul.pardo@example.test ,2026-02-13,CineLoop Madrid Norte,Madrid,2,19.00,confirmed
+BK-0043,Lorena Soto,lorena.soto@example.test ,2026-02-15,CineLoop Madrid Centro,Madrid,2,15.80,confirmed
+BK-0044,Sofía Hidalgo,sofia.hidalgo@example.test,2026-02-15,CineLoop Madrid Norte,Madrid,2,15.80,refunded
+BK-0045,LORENA SOTO,lorena.soto@example.test,2026-02-16,CineLoop Madrid Centro,Madrid,1,10.90,confirmed
+BK-0046,PATRICIA MORA,Patricia.Mora@Example.Test,2026-02-24,CineLoop Sevilla Nervion,Sevilla,4,43.60,refunded
+BK-0047,Lorena Soto, lorena.soto@example.test ,2026-03-02,CineLoop Madrid Centro,Madrid,2,25.00,refunded
+BK-0048,Patricia Mora,patricia.mora@example.test,2026-03-02,CineLoop Sevilla Nervion,Sevilla,2,15.80,confirmed
+BK-0049,Laura Peña,laura.pena@example.test,2026-03-11,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0050,Raúl Vega ,raul.vega@example.test ,2026-03-13,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0051,Sofía Hidalgo,sofia.hidalgo@example.test,2026-03-13,CineLoop Madrid Norte,Madrid,3,28.50,confirmed
+BK-0052,GONZALO CORTÉS,gonzalo.cortes@example.test,2026-03-13,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0053,Teresa Campos,teresa.campos@example.test,2026-03-17,CineLoop Madrid Norte,Madrid,4,31.60,confirmed
+BK-0054,LUCAS BRAVO,lucas.bravo@example.test,2026-03-18,CineLoop Barcelona Diagonal,Barcelona,1,12.50,confirmed
+BK-0055,carla crespo,carla.crespo@example.test,2026-03-22,CineLoop Bilbao Abando,Bilbao,3,28.50,confirmed
+BK-0056,Raúl Vega,raul.vega@example.test,2026-03-24,CineLoop Barcelona Diagonal,Barcelona,4,43.60,confirmed
+BK-0057,SOFÍA HIDALGO,sofia.hidalgo@example.test,2026-03-24,CineLoop Madrid Norte,Madrid,2,19.00,confirmed
+BK-0058,SOFÍA HIDALGO,sofia.hidalgo@example.test,2026-03-27,CineLoop Madrid Norte,Madrid,3,37.50,confirmed
+BK-0059,Marcos Cortés ,marcos.cortes@example.test,2026-03-28,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0060,Lorena Soto,Lorena.Soto@Example.Test,2026-03-30,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0061,679 332 363,carla.crespo@example.test ,2026-03-31,CineLoop Bilbao Abando,Bilbao,2,17.80,confirmed
+BK-0062,IVÁN DURÁN,Ivan.Duran@Example.Test,2026-04-01,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0063,Alba Prieto,alba.prieto@example.test,2026-04-01,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0064,Teresa Campos,teresa.campos@example.test,2026-04-04,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0065,Marta Rubio,MARTA.RUBIO@EXAMPLE.TEST,2026-04-04,CineLoop Madrid Centro,Madrid,3,23.70,confirmed
+BK-0066,Rocío Moreno,rocio.moreno2@example.test,2026-04-04,CineLoop Madrid Norte,Madrid,1,8.90,confirmed
+BK-0067,Clara Vega,,2026-04-05,CineLoop Sevilla Nervion,Sevilla,2,19.00,confirmed
+BK-0068,RAÚL PARDO,Raul.Pardo@Example.Test,2026-04-06,CineLoop Madrid Norte,Madrid,2,15.80,confirmed
+BK-0069,Alba Prieto,alba.prieto@example.test,2026-04-06,CineLoop Barcelona Diagonal,Barcelona,1,7.90,confirmed
+BK-0070,Adrián Navarro,adrian.navarro2@example.test,2026-04-06,CineLoop Valencia Puerto,Valencia,1,9.50,confirmed
+BK-0071,Lucas Iglesias,lucas.iglesias@example.test,2026-04-08,CineLoop Sevilla Nervion,Sevilla,4,50.00,confirmed
+BK-0072,Alba Iglesias,alba.iglesias@example.test,2026-04-08,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0073,Raúl Vega,raul.vega@example.test ,2026-04-09,CineLoop Barcelona Diagonal,Barcelona,1,8.90,confirmed
+BK-0074,Andrés Herrera,andres.herrera@example.test,2026-04-09,CineLoop Valencia Puerto,Valencia,4,35.60,confirmed
+BK-0075,Lorena Soto,lorena.soto@example.test,2026-04-10,CineLoop Madrid Centro,Madrid,1,8.90,confirmed
+BK-0076,alvaro cabrera,alvaro.cabrera@example.test,2026-04-14,CineLoop Bilbao Abando,Bilbao,3,32.70,confirmed
+BK-0077,Ismael Lara,ismael.lara.trabajo@example.test,2026-04-15,CineLoop Valencia Puerto,Valencia,2,25.00,confirmed
+BK-0078,Nuria Bravo, nuria.bravo@example.test ,2026-04-16,CineLoop Barcelona Diagonal,Barcelona,3,23.70,confirmed
+BK-0079,Marta Rubio,MARTA.RUBIO@EXAMPLE.TEST,2026-04-16,CineLoop Madrid Centro,Madrid,3,26.70,confirmed
+BK-0080,Natalia Santos,natalia.santos.trabajo@example.test,2026-04-16,CineLoop Bilbao Abando,Bilbao,2,19.00,confirmed
+BK-0081,Marcos Cortés,MARCOS.CORTES@EXAMPLE.TEST,2026-04-17,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0082,Gonzalo  Ibáñez,gonzalo.ibanez@example.test,2026-04-20,CineLoop Madrid Centro,Madrid,4,38.00,confirmed
+BK-0083,Víctor Gil,victor.gil2@example.test,2026-04-21,CineLoop Madrid Norte,Madrid,2,25.00,confirmed
+BK-0084,HUGO CASTRO,hugo.castro@example.test,2026-04-22,CineLoop Albacete Centro,Albacete,2,21.80,confirmed
+BK-0085,Gonzalo Pardo,gonzalo.pardo.trabajo@example.test ,2026-04-22,CineLoop Madrid Centro,Madrid,2,21.80,confirmed
+BK-0086,Lorena  Soto,LORENA.SOTO@EXAMPLE.TEST,2026-04-23,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0087,Lucas Iglesias,lucas.iglesias@example.test,2026-04-24,CineLoop Sevilla Nervion,Sevilla,2,25.00,confirmed
+BK-0088,SOFÍA CAMPOS,sofia.campos@example.test,2026-04-24,CineLoop Valencia Puerto,Valencia,1,9.50,confirmed
+BK-0089,NATALIA PRIETO,natalia.prieto@example.test,2026-04-24,CineLoop Madrid Centro,Madrid,2,15.80,confirmed
+BK-0090,noelia navarro,Noelia.Navarro@Example.Test,2026-04-25,CineLoop Madrid Norte,Madrid,3,23.70,confirmed
+BK-0091,Irene Ramos,IRENE.RAMOS@EXAMPLE.TEST,2026-04-25,CineLoop Madrid Norte,Madrid,2,15.80,confirmed
+BK-0092,Víctor Herrera,VICTOR.HERRERA@EXAMPLE.TEST,2026-04-26,CineLoop Valencia Puerto,Valencia,2,25.00,confirmed
+BK-0093,Marta Rubio,marta.rubio@example.test,2026-04-26,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0094,Álvaro Cabrera,alvaro.cabrera@example.test,2026-04-26,CineLoop Bilbao Abando,Bilbao,2,25.00,confirmed
+BK-0095,Marta Rubio,MARTA.RUBIO@EXAMPLE.TEST,2026-04-27,CineLoop Madrid Centro,Madrid,1,7.90,cancelled
+BK-0096,carla moreno,,2026-04-27,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0097,Raúl Vega,raul.vega@example.test,2026-05-01,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0098,Iván Rey,Ivan.Rey@Example.Test,2026-05-01,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0099,Paula Carrasco,paula.carrasco@example.test,2026-05-01,CineLoop Madrid Norte,Madrid,1,7.90,confirmed
+BK-0100,Lorena Lara,lorena.lara@example.test,2026-05-02,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0101,Sofía Hidalgo,sofia.hidalgo@example.test,2026-05-02,CineLoop Madrid Norte,Madrid,2,15.80,confirmed
+BK-0102,Iván Rey , ivan.rey@example.test ,2026-05-02,CineLoop Barcelona Diagonal,Barcelona,1,8.90,confirmed
+BK-0103,Andrés Herrera,andres.herrera@example.test,2026-05-04,CineLoop Valencia Puerto,Valencia,2,25.00,confirmed
+BK-0104,Raúl Ibáñez,raul.ibanez@example.test,2026-05-05,CineLoop Albacete Centro,Albacete,4,38.00,confirmed
+BK-0105,Patricia Mora, patricia.mora@example.test ,2026-05-06,CineLoop Sevilla Nervion,Sevilla,2,17.80,confirmed
+BK-0106,Iván  Durán,ivan.duran@example.test ,2026-05-06,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0107,Nuria Navarro,NURIA.NAVARRO@EXAMPLE.TEST,2026-05-06,CineLoop Madrid Norte,Madrid,3,23.70,confirmed
+BK-0108,Gonzalo Cortés,gonzalo.cortes@example.test,2026-05-08,CineLoop Barcelona Diagonal,Barcelona,3,28.50,confirmed
+BK-0109,Marcos Cortés,marcos.cortes@example.test,2026-05-09,CineLoop Barcelona Diagonal,Barcelona,3,32.70,confirmed
+BK-0110,Pablo Cano,,2026-05-11,CineLoop Albacete Centro,Albacete,2,21.80,confirmed
+BK-0111,Marta Rubio,marta.rubio@example.test ,2026-05-13,CineLoop Madrid Centro,Madrid,2,17.80,confirmed
+BK-0112,LUCAS BRAVO,lucas.bravo@example.test,2026-05-15,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0113,Víctor Herrera,victor.herrera@example.test,2026-05-15,CineLoop Valencia Puerto,Valencia,1,7.90,cancelled
+BK-0114,Marta Ibáñez,,2026-05-16,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0115,Julia Cortés,JULIA.CORTES@EXAMPLE.TEST,2026-05-16,CineLoop Albacete Centro,Albacete,4,43.60,confirmed
+BK-0116,VÍCTOR PASCUAL,mario.pascual@example.test,2026-05-16,CineLoop Valencia Puerto,Valencia,2,21.80,confirmed
+BK-0117,Hugo  Núñez,Hugo.Nunez@Example.Test,2026-05-18,CineLoop Valencia Puerto,Valencia,1,12.50,confirmed
+BK-0118,Álvaro  Ibáñez,alvaro.ibanez@example.test,2026-05-21,CineLoop Barcelona Diagonal,Barcelona,3,32.70,confirmed
+BK-0119,Raúl Pardo,raul.pardo@example.test ,2026-05-21,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0120,Noelia Vega,noelia.vega@example.test,2026-05-22,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0121,Gonzalo  Ibáñez,Gonzalo.Ibanez@Example.Test,2026-05-23,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0122,Sofía  Carrasco,PAULA.CARRASCO@EXAMPLE.TEST,2026-05-23,CineLoop Madrid Norte,Madrid,3,28.50,confirmed
+BK-0123,Patricia Mora,patricia.mora@example.test,2026-05-25,CineLoop Sevilla Nervion,Sevilla,4,50.00,confirmed
+BK-0124,Paula Montero,paula.montero@example.test,2026-05-25,CineLoop Barcelona Diagonal,Barcelona,3,32.70,confirmed
+BK-0125,Marcos Cortés,marcos.cortes@example.test,2026-05-26,CineLoop Barcelona Diagonal,Barcelona,1,8.90,confirmed
+BK-0126,Teresa Campos,Teresa.Campos@Example.Test,2026-05-26,CineLoop Madrid Norte,Madrid,2,17.80,refunded
+BK-0127,cristina pardo,cristina.pardo@example.test,2026-05-26,CineLoop Barcelona Diagonal,Barcelona,4,50.00,confirmed
+BK-0128,Cristina Ramos,sin email,2026-05-27,CineLoop Bilbao Abando,Bilbao,3,23.70,confirmed
+BK-0129,Alba Fuentes,alba.fuentes@example.test,2026-05-27,CineLoop Albacete Centro,Albacete,2,19.00,confirmed
+BK-0130,+34 650 835 248,Gonzalo.Ramos@Example.Test,2026-05-28,CineLoop Bilbao Abando,Bilbao,2,21.80,confirmed
+BK-0131,Marcos Cortés,marcos.cortes@example.test,2026-05-29,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0132,Gonzalo Ramos,Gonzalo.Ramos@Example.Test,2026-06-03,CineLoop Bilbao Abando,Bilbao,1,10.90,confirmed
+BK-0133,Óscar Soto,,2026-06-03,CineLoop Valencia Puerto,Valencia,2,25.00,confirmed
+BK-0134,Lucas  Montero, lucas.montero2@example.test ,2026-06-03,CineLoop Valencia Puerto,Valencia,2,15.80,confirmed
+BK-0135,Cristina Rey,CRISTINA.REY@EXAMPLE.TEST,2026-06-04,CineLoop Sevilla Nervion,Sevilla,1,10.90,confirmed
+BK-0136,Alba Iglesias,alba.iglesias@example.test,2026-06-04,CineLoop Barcelona Diagonal,Barcelona,1,7.90,confirmed
+BK-0137,Gonzalo Cortés,GONZALO.CORTES@EXAMPLE.TEST,2026-06-04,CineLoop Barcelona Diagonal,Barcelona,1,9.50,confirmed
+BK-0138,Lucas Bravo ,lucas.bravo@example.test,2026-06-05,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0139,Lorena Soto ,lorena.soto@example.test,2026-06-06,CineLoop Madrid Centro,Madrid,2,25.00,confirmed
+BK-0140,Cristina Medina,n/a,2026-06-06,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0141,Nuria Romero,nuria.romero@example.test ,2026-06-06,CineLoop Valencia Puerto,Valencia,2,25.00,confirmed
+BK-0142,andres herrera,ANDRES.HERRERA@EXAMPLE.TEST,2026-06-06,CineLoop Valencia Puerto,Valencia,2,25.00,confirmed
+BK-0143,Sergio Peña,sergio.pena@example.test,2026-06-08,CineLoop Bilbao Abando,Bilbao,2,19.00,confirmed
+BK-0144,Víctor Herrera,victor.herrera@example.test,2026-06-08,CineLoop Valencia Puerto,Valencia,4,43.60,confirmed
+BK-0145,sergio ortega,sergio.ortega.trabajo@example.test,2026-06-08,CineLoop Valencia Puerto,Valencia,3,32.70,confirmed
+BK-0146,Noelia Navarro,Noelia.Navarro@Example.Test,2026-06-10,CineLoop Madrid Norte,Madrid,2,25.00,confirmed
+BK-0147,Laura  Peña,LAURA.PENA@EXAMPLE.TEST,2026-06-11,CineLoop Barcelona Diagonal,Barcelona,3,23.70,confirmed
+BK-0148,Raúl Vega,raul.vega@example.test,2026-06-13,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0149,Marta Rubio ,marta.rubio@example.test ,2026-06-15,CineLoop Madrid Centro,Madrid,4,43.60,confirmed
+BK-0150,Noelia Vega, noelia.vega@example.test ,2026-06-15,CineLoop Barcelona Diagonal,Barcelona,3,32.70,confirmed
+BK-0151,Marcos Cortés ,marcos.cortes@example.test,2026-06-19,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0152,Julia Cortés,julia.cortes@example.test,2026-06-19,CineLoop Albacete Centro,Albacete,2,21.80,confirmed
+BK-0153,Pablo Castro,pablo.castro@example.test,2026-06-21,CineLoop Valencia Puerto,Valencia,2,19.00,confirmed
+BK-0154,Nuria  Navarro,nuria.navarro@example.test,2026-06-22,CineLoop Madrid Norte,Madrid,4,43.60,confirmed
+BK-0155,LUCAS LARA,Lucas.Lara@Example.Test,2026-06-22,CineLoop Valencia Puerto,Valencia,4,50.00,cancelled
+BK-0156,Iván Durán,ivan.duran@example.test ,2026-06-23,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0157,Sergio Calvo,sergio.calvo@example.test,2026-06-24,CineLoop Valencia Puerto,Valencia,2,17.80,confirmed
+BK-0158,Sofía  Campos,sofia.campos@example.test,2026-06-27,CineLoop Valencia Puerto,Valencia,2,19.00,confirmed
+BK-0159,Nuria Bravo,nuria.bravo@example.test,2026-06-27,CineLoop Barcelona Diagonal,Barcelona,2,17.80,cancelled
+BK-0160,Teresa Campos,teresa.campos@example.test,2026-06-28,CineLoop Madrid Norte,Madrid,3,26.70,confirmed
+BK-0161,Raúl Ramos,raul.ramos@example.test,2026-06-28,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0162,alba fuentes,alba.fuentes@example.test,2026-06-28,CineLoop Albacete Centro,Albacete,3,37.50,confirmed
+BK-0163,Patricia Mora ,patricia.mora@example.test,2026-06-30,CineLoop Sevilla Nervion,Sevilla,2,17.80,confirmed
+BK-0164,Rocío Soto,maria.lopez@,2026-06-30,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0165,Natalia Ortega,natalia.ortega@example.test,2026-06-30,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0166,Sergio Nieto,sergio.nieto@example.test,2026-06-30,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0167,ALBA GIMÉNEZ,ALBA.GIMENEZ@EXAMPLE.TEST,2026-07-01,CineLoop Madrid Norte,Madrid,3,28.50,confirmed
+BK-0168,Clara Pascual,clara.pascual@example.test,2026-07-01,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0169,Raúl Pardo,raul.pardo@example.test,2026-07-01,CineLoop Madrid Norte,Madrid,2,15.80,confirmed
+BK-0170,gonzalo cortes,gonzalo.cortes@example.test,2026-07-02,CineLoop Barcelona Diagonal,Barcelona,3,37.50,confirmed
+BK-0171,Ismael Durán ,ismael.duran@example.test,2026-07-03,CineLoop Madrid Norte,Madrid,4,35.60,confirmed
+BK-0172,Laura Peña,laura.pena@example.test ,2026-07-03,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0173,Carla Mora, carla.mora@example.test ,2026-07-04,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0174,Nuria Romero,nuria.romero@example.test,2026-07-06,CineLoop Valencia Puerto,Valencia,2,19.00,confirmed
+BK-0175,Raúl Vega,raul.vega@example.test,2026-07-08,CineLoop Barcelona Diagonal,Barcelona,1,9.50,confirmed
+BK-0176,Noelia Rey ,noelia.rey@example.test,2026-07-08,CineLoop Barcelona Diagonal,Barcelona,3,37.50,confirmed
+BK-0177,Nuria  Bravo,nuria.bravo@example.test,2026-07-09,CineLoop Barcelona Diagonal,Barcelona,4,31.60,confirmed
+BK-0178,Irene Ramos ,Irene.Ramos@Example.Test,2026-07-09,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0179,Alba Iglesias,alba.iglesias@example.test,2026-07-09,CineLoop Barcelona Diagonal,Barcelona,4,31.60,confirmed
+BK-0180,Irene  Ramos,irene.ramos@example.test,2026-07-11,CineLoop Madrid Norte,Madrid,3,26.70,confirmed
+BK-0181,Raúl Fuentes, raul.fuentes@example.test ,2026-07-11,CineLoop Albacete Centro,Albacete,3,23.70,confirmed
+BK-0182,Rocío Rubio,Rocio.Rubio@Example.Test,2026-07-13,CineLoop Valencia Puerto,Valencia,1,7.90,confirmed
+BK-0183,Nuria Bravo,nuria.bravo@example.test,2026-07-13,CineLoop Barcelona Diagonal,Barcelona,2,15.80,cancelled
+BK-0184,Óscar Romero,oscar.romero@example.test,2026-07-13,CineLoop Valencia Puerto,Valencia,4,50.00,confirmed
+BK-0185,Lucas Bravo,lucas.bravo@example.test,2026-07-15,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0186,Laura Romero,laura.romero@example.test,2026-07-15,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0187,Raúl Ramos,raul.ramos@example.test,2026-07-15,CineLoop Barcelona Diagonal,Barcelona,3,26.70,confirmed
+BK-0076,alvaro cabrera,alvaro.cabrera@example.test,2026-04-14,CineLoop Bilbao Abando,Bilbao,3,32.70,confirmed
+BK-0188,Óscar Núñez,oscar.nunez.trabajo@example.test ,2026-07-15,CineLoop Madrid Centro,Madrid,4,35.60,confirmed
+BK-0189,gonzalo cortes,GONZALO.CORTES@EXAMPLE.TEST,2026-07-17,CineLoop Barcelona Diagonal,Barcelona,1,9.50,cancelled
+BK-0190,Marcos Cortés,marcos.cortes@example.test,2026-07-18,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0191,Mario Vega,mario.vega@example.test,2026-07-18,CineLoop Bilbao Abando,Bilbao,2,17.80,refunded
+BK-0192,teresa campos,teresa.campos@example.test,2026-07-19,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0193,Lorena Lara,lorena.lara@example.test,2026-07-19,CineLoop Madrid Centro,Madrid,4,38.00,confirmed
+BK-0194,Lorena Calvo,lorena.calvo@example.test,2026-07-19,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0195,Laura Peña,laura.pena@example.test,2026-07-19,CineLoop Barcelona Diagonal,Barcelona,3,37.50,confirmed
+BK-0196,Laura Peña,laura.pena@example.test,2026-07-21,CineLoop Barcelona Diagonal,Barcelona,4,50.00,confirmed
+BK-0197,Marcos Medina,marcos.medina2@example.test,2026-07-21,CineLoop Albacete Centro,Albacete,2,21.80,confirmed
+BK-0198,Carla Crespo,carla.crespo@example.test ,2026-07-22,CineLoop Bilbao Abando,Bilbao,2,21.80,confirmed
+BK-0199,SERGIO PEÑA, sergio.pena@example.test ,2026-07-24,CineLoop Bilbao Abando,Bilbao,2,17.80,refunded
+BK-0200,Carla Crespo,carla.crespo@example.test ,2026-07-24,CineLoop Bilbao Abando,Bilbao,3,23.70,confirmed
+BK-0201,Lucas Lara,LUCAS.LARA@EXAMPLE.TEST,2026-07-24,CineLoop Valencia Puerto,Valencia,1,10.90,confirmed
+BK-0202,Alba Fuentes,alba.fuentes@example.test,2026-07-25,CineLoop Albacete Centro,Albacete,2,17.80,confirmed
+BK-0203,Andrés Santana,andres.santana.trabajo@example.test,2026-07-25,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0204,Silvia Fuentes,silvia.fuentes.trabajo@example.test,2026-07-25,CineLoop Sevilla Nervion,Sevilla,4,31.60,confirmed
+BK-0205,Laura Peña,laura.pena@example.test,2026-07-26,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0206,Marcos Cortés,MARCOS.CORTES@EXAMPLE.TEST,2026-07-29,CineLoop Barcelona Diagonal,Barcelona,4,50.00,confirmed
+BK-0207,Irene Ramos,irene.ramos@example.test,2026-07-30,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0208,Lorena  Vidal,lorena.vidal@example.test,2026-07-30,CineLoop Madrid Norte,Madrid,1,10.90,confirmed
+BK-0209,+34 658 363 550,MARIO.IBANEZ@EXAMPLE.TEST,2026-07-31,CineLoop Madrid Norte,Madrid,1,8.90,confirmed
+BK-0210,Sofía Campos,sofia.campos@example.test,2026-08-03,CineLoop Valencia Puerto,Valencia,2,21.80,confirmed
+BK-0211,CARLA CRESPO,carla.crespo@example.test ,2026-08-03,CineLoop Bilbao Abando,Bilbao,3,37.50,confirmed
+BK-0212,Laura Peña, laura.pena@example.test ,2026-08-03,CineLoop Barcelona Diagonal,Barcelona,3,23.70,confirmed
+BK-0213,oscar pena,oscar.pena2@example.test,2026-08-04,CineLoop Sevilla Nervion,Sevilla,1,12.50,confirmed
+BK-0214,Raúl Pardo,raul.pardo@example.test,2026-08-05,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0215,julia cortes,JULIA.CORTES@EXAMPLE.TEST,2026-08-05,CineLoop Albacete Centro,Albacete,2,15.80,confirmed
+BK-0216,Julia Prieto, julia.prieto@example.test ,2026-08-06,CineLoop Madrid Norte,Madrid,1,8.90,confirmed
+BK-0217,carla crespo,carla.crespo@example.test,2026-08-06,CineLoop Bilbao Abando,Bilbao,1,12.50,confirmed
+BK-0218,Lucas Bravo,Lucas.Bravo@Example.Test,2026-08-07,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0219,Raúl  Vega,raul.vega@example.test ,2026-08-08,CineLoop Barcelona Diagonal,Barcelona,1,9.50,confirmed
+BK-0220,Ismael Aguilar,ismael.aguilar@example.test,2026-08-08,CineLoop Barcelona Diagonal,Barcelona,1,12.50,refunded
+BK-0221,Alba Prieto,Alba.Prieto@Example.Test,2026-08-08,CineLoop Barcelona Diagonal,Barcelona,2,25.00,cancelled
+BK-0222,ROCÍO NÚÑEZ,JORGE.NUNEZ@EXAMPLE.TEST,2026-08-08,CineLoop Madrid Norte,Madrid,2,25.00,confirmed
+BK-0223,Óscar Romero,Oscar.Romero@Example.Test,2026-08-12,CineLoop Valencia Puerto,Valencia,2,21.80,confirmed
+BK-0224,Víctor Ortega,n/a,2026-08-14,CineLoop Madrid Norte,Madrid,4,43.60,confirmed
+BK-0225,Andrés Durán,andres.duran@example.test,2026-08-15,CineLoop Madrid Centro,Madrid,1,9.50,confirmed
+BK-0226,Nuria Bravo,nuria.bravo@example.test,2026-08-17,CineLoop Barcelona Diagonal,Barcelona,2,19.00,cancelled
+BK-0227,Lucas Lara,lucas.lara@example.test,2026-08-17,CineLoop Valencia Puerto,Valencia,1,12.50,confirmed
+BK-0228,Rocío Rey,rocio.rey@example.test,2026-08-18,CineLoop Valencia Puerto,Valencia,1,7.90,refunded
+BK-0229,victor nunez,victor.nunez@example.test,2026-08-19,CineLoop Valencia Puerto,Valencia,4,31.60,confirmed
+BK-0230,Andrés Prieto,andres.prieto@example.test,2026-08-19,CineLoop Barcelona Diagonal,Barcelona,3,28.50,refunded
+BK-0231,Patricia Mora,PATRICIA.MORA@EXAMPLE.TEST,2026-08-19,CineLoop Sevilla Nervion,Sevilla,4,31.60,confirmed
+BK-0232,Patricia Mora,patricia.mora@example.test,2026-08-20,CineLoop Sevilla Nervion,Sevilla,2,15.80,confirmed
+BK-0233,Patricia Mora,patricia.mora@example.test,2026-08-21,CineLoop Sevilla Nervion,Sevilla,2,17.80,confirmed
+BK-0234,Elena Durán,andres.duran@example.test ,2026-08-21,CineLoop Madrid Centro,Madrid,2,21.80,confirmed
+BK-0235,Irene Ramos,irene.ramos@example.test,2026-08-22,CineLoop Madrid Norte,Madrid,1,9.50,confirmed
+BK-0236,Rocío Rubio,rocio.rubio@example.test,2026-08-23,CineLoop Valencia Puerto,Valencia,1,7.90,confirmed
+BK-0237,Irene Ramos ,irene.ramos@example.test,2026-08-23,CineLoop Madrid Norte,Madrid,3,37.50,confirmed
+BK-0021,Clara Montero,clara.montero@example.test,2025-10-12,CineLoop Madrid Norte,Madrid,2,25.00,confirmed
+BK-0238,Laura Romero,laura.romero@example.test,2026-08-26,CineLoop Barcelona Diagonal,Barcelona,3,26.70,confirmed
+BK-0239,gonzalo cortes,gonzalo.cortes@example.test,2026-08-27,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0240,Marta Fuentes,raul.fuentes@example.test,2026-08-27,CineLoop Albacete Centro,Albacete,2,17.80,confirmed
+BK-0241,Sergio Peña ,sergio.pena@example.test,2026-08-29,CineLoop Bilbao Abando,Bilbao,1,9.50,confirmed
+BK-0242,Patricia Lara,patricia.lara@example.test,2026-08-29,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0243,Mario Pascual,mario.pascual@example.test,2026-08-29,CineLoop Valencia Puerto,Valencia,2,15.80,confirmed
+BK-0244,Irene Ramos,irene.ramos@example.test,2026-08-31,CineLoop Madrid Norte,Madrid,3,32.70,confirmed
+BK-0245,Lorena Vidal,lorena.vidal@example.test,2026-08-31,CineLoop Madrid Norte,Madrid,1,9.50,confirmed
+BK-0246,Julia Prieto,julia.prieto@example.test,2026-09-02,CineLoop Madrid Norte,Madrid,4,31.60,confirmed
+BK-0247,Hugo Núñez,hugo.nunez@example.test,2026-09-02,CineLoop Valencia Puerto,Valencia,2,15.80,confirmed
+BK-0248,Gonzalo Cortés,gonzalo.cortes@example.test,2026-09-03,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0165,Natalia Ortega,natalia.ortega@example.test,2026-06-30,CineLoop Barcelona Diagonal,Barcelona,2,25.00,confirmed
+BK-0249,Iván  Herrera,Ivan.Herrera@Example.Test,2026-09-03,CineLoop Barcelona Diagonal,Barcelona,3,28.50,confirmed
+BK-0250,Teresa Campos ,teresa.campos@example.test,2026-09-05,CineLoop Madrid Norte,Madrid,2,19.00,confirmed
+BK-0251,Marta Rubio,MARTA.RUBIO@EXAMPLE.TEST,2026-09-08,CineLoop Madrid Centro,Madrid,2,17.80,confirmed
+BK-0252,Mario Ibáñez,mario.ibanez@example.test,2026-09-08,CineLoop Madrid Norte,Madrid,4,35.60,refunded
+BK-0253,Lucas Iglesias,lucas.iglesias@example.test,2026-09-09,CineLoop Sevilla Nervion,Sevilla,1,12.50,confirmed
+BK-0254,Noelia Vega,Noelia.Vega@Example.Test,2026-09-10,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0255,Raúl Pardo,raul.pardo@example.test,2026-09-10,CineLoop Madrid Norte,Madrid,3,32.70,confirmed
+BK-0256,Raúl Ramos, raul.ramos@example.test ,2026-09-13,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0257,noelia rey,noelia.rey@example.test,2026-09-14,CineLoop Barcelona Diagonal,Barcelona,1,7.90,confirmed
+BK-0258,Alba Prieto,alba.prieto@example.test,2026-09-14,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0259,Elena Pardo,elena.pardo2@example.test,2026-09-14,CineLoop Sevilla Nervion,Sevilla,2,15.80,confirmed
+BK-0260,Alba  Giménez,ALBA.GIMENEZ@EXAMPLE.TEST,2026-09-19,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0261,Adrián Rubio,adrian.rubio.trabajo@example.test,2026-09-20,CineLoop Bilbao Abando,Bilbao,2,21.80,confirmed
+BK-0262,RAÚL RAMOS, raul.ramos@example.test ,2026-09-21,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0263,mario ibanez,mario.ibanez@example.test,2026-09-22,CineLoop Madrid Norte,Madrid,3,26.70,confirmed
+BK-0264,Pablo Cortés,pablo.cortes2@example.test,2026-09-22,CineLoop Madrid Centro,Madrid,1,9.50,confirmed
+BK-0265,RAÚL VEGA,Raul.Vega@Example.Test,2026-09-23,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0266,ISMAEL AGUILAR,ismael.aguilar@example.test,2026-09-23,CineLoop Barcelona Diagonal,Barcelona,1,8.90,confirmed
+BK-0211,CARLA CRESPO,carla.crespo@example.test ,2026-08-03,CineLoop Bilbao Abando,Bilbao,3,37.50,confirmed
+BK-0267,Mario Vega,mario.vega@example.test ,2026-09-25,CineLoop Bilbao Abando,Bilbao,2,15.80,confirmed
+BK-0268,PAULA NÚÑEZ,paula.nunez@example.test,2026-09-26,CineLoop Sevilla Nervion,Sevilla,2,25.00,confirmed
+BK-0269,Laura Núñez,,2026-09-26,CineLoop Valencia Puerto,Valencia,2,15.80,confirmed
+BK-0270,TERESA CAMPOS,teresa.campos@example.test,2026-09-28,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0271,RAÚL PARDO,raul.pardo@example.test,2026-10-03,CineLoop Madrid Norte,Madrid,1,9.50,confirmed
+BK-0272,Lucas Crespo,lucas.crespo.trabajo@example.test,2026-10-03,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0273,LUCAS BRAVO,lucas.bravo@example.test ,2026-10-05,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0274,ÁLVARO VIDAL,n/a,2026-10-05,CineLoop Valencia Puerto,Valencia,1,12.50,confirmed
+BK-0275,Jorge Núñez,jorge.nunez@example.test,2026-10-05,CineLoop Madrid Norte,Madrid,2,19.00,confirmed
+BK-0276,Lorena Vidal, lorena.vidal@example.test ,2026-10-07,CineLoop Madrid Norte,Madrid,4,50.00,confirmed
+BK-0277,Nuria Navarro ,nuria.navarro@example.test,2026-10-09,CineLoop Madrid Norte,Madrid,2,21.80,confirmed
+BK-0278,Alba Prieto,alba.prieto@example.test,2026-10-17,CineLoop Barcelona Diagonal,Barcelona,1,10.90,confirmed
+BK-0279,Lorena Soto,lorena.soto@example.test ,2026-10-18,CineLoop Madrid Centro,Madrid,4,38.00,confirmed
+BK-0280,Laura Peña,laura.pena@example.test,2026-10-18,CineLoop Barcelona Diagonal,Barcelona,2,21.80,cancelled
+BK-0281,Alba Prieto,Alba.Prieto@Example.Test,2026-10-18,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0282,Irene Ramos,irene.ramos@example.test ,2026-10-19,CineLoop Madrid Norte,Madrid,3,28.50,confirmed
+BK-0283,CARLA CRESPO,carla.crespo@example.test,2026-10-20,CineLoop Bilbao Abando,Bilbao,2,25.00,confirmed
+BK-0284,Víctor Núñez, victor.nunez@example.test ,2026-10-24,CineLoop Valencia Puerto,Valencia,2,21.80,confirmed
+BK-0285,Clara Román,clara.roman2@example.test,2026-10-26,CineLoop Valencia Puerto,Valencia,2,17.80,confirmed
+BK-0254,Noelia Vega,Noelia.Vega@Example.Test,2026-09-10,CineLoop Barcelona Diagonal,Barcelona,2,17.80,confirmed
+BK-0286,Marta  Rubio,Marta.Rubio@Example.Test,2026-10-28,CineLoop Madrid Centro,Madrid,2,17.80,confirmed
+BK-0287,Alba Prieto,alba.prieto@example.test,2026-10-28,CineLoop Barcelona Diagonal,Barcelona,2,15.80,confirmed
+BK-0288,Raúl  Vega, raul.vega@example.test ,2026-10-29,CineLoop Barcelona Diagonal,Barcelona,3,23.70,refunded
+BK-0289,diego navarro, diego.navarro@example.test ,2026-10-29,CineLoop Madrid Norte,Madrid,2,17.80,confirmed
+BK-0290,julia calvo,JULIA.CALVO@EXAMPLE.TEST,2026-11-02,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0291,Rubén  Blanco,ruben.blanco@example.test,2026-11-02,CineLoop Barcelona Diagonal,Barcelona,2,21.80,refunded
+BK-0292,ADRIÁN CAMPOS,Adrian.Campos@Example.Test,2026-11-03,CineLoop Sevilla Nervion,Sevilla,2,21.80,confirmed
+BK-0293,MARIO MORA,mario.mora@example.test,2026-11-03,CineLoop Madrid Centro,Madrid,2,17.80,confirmed
+BK-0294,Paula Lara,paula.lara@example.test,2026-11-04,CineLoop Valencia Puerto,Valencia,2,15.80,confirmed
+BK-0295,Cristina Pardo ,cristina.pardo@example.test,2026-11-04,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0296,Hugo Carrasco,HUGO.CARRASCO@EXAMPLE.TEST,2026-11-04,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0297,Nuria Ibáñez,nuria.ibanez@example.test ,2026-11-05,CineLoop Albacete Centro,Albacete,3,28.50,confirmed
+BK-0298,LORENA ORTEGA,lorena.ortega@example.test,2026-11-05,CineLoop Madrid Norte,Madrid,2,21.80,refunded
+BK-0299,ANA GARCÍA,  ANA.Garcia@Example.test ,2026-11-06,CineLoop Madrid Centro,Madrid,2,19.00,confirmed
+BK-0300,Álvaro Durán,alvaro.duran@example.test,2026-11-07,CineLoop Valencia Puerto,Valencia,2,19.00,confirmed
+BK-0301,PATRICIA RUBIO,patricia.rubio@example.test,2026-11-07,CineLoop Bilbao Abando,Bilbao,4,38.00,confirmed
+BK-0302,Clara Ortega,Clara.Ortega@Example.Test,2026-11-07,CineLoop Bilbao Abando,Bilbao,2,19.00,confirmed
+BK-0303,Jorge Santos,jorge.santos@example.test,2026-11-08,CineLoop Barcelona Diagonal,Barcelona,3,26.70,confirmed
+BK-0304,Sergio Calvo,sergio.calvo@example.test,2026-11-08,CineLoop Valencia Puerto,Valencia,2,19.00,confirmed
+BK-0305,Gonzalo  Hidalgo,gonzalo.hidalgo@example.test,2026-11-09,CineLoop Bilbao Abando,Bilbao,3,26.70,confirmed
+BK-0306,Raúl Ramos,raul.ramos@example.test,2026-11-09,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0307,LAURA PEÑA,laura.pena@example.test,2026-11-10,CineLoop Barcelona Diagonal,Barcelona,3,28.50,confirmed
+BK-0308,marta rubio,marta.rubio@example.test,2026-11-11,CineLoop Madrid Centro,Madrid,1,10.90,confirmed
+BK-0309,Raúl Ramos,raul.ramos@example.test,2026-11-12,CineLoop Barcelona Diagonal,Barcelona,4,50.00,confirmed
+BK-0310,Sofía Hidalgo,sofia.hidalgo@example.test,2026-11-13,CineLoop Madrid Norte,Madrid,2,19.00,refunded
+BK-0311,Marta Rubio,marta.rubio@example.test ,2026-11-14,CineLoop Madrid Centro,Madrid,2,17.80,confirmed
+BK-0312,gonzalo cortes,gonzalo.cortes@example.test,2026-11-14,CineLoop Barcelona Diagonal,Barcelona,3,26.70,confirmed
+BK-0313,Alba Prieto,alba.prieto@example.test,2026-11-14,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0314,RAÚL RAMOS,raul.ramos@example.test,2026-11-19,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0315,Patricia Mora,PATRICIA.MORA@EXAMPLE.TEST,2026-11-25,CineLoop Sevilla Nervion,Sevilla,4,43.60,confirmed
+BK-0316,Raúl Pardo,raul.pardo@example.test,2026-11-25,CineLoop Madrid Norte,Madrid,2,25.00,refunded
+BK-0317,Sofía Hidalgo ,sofia.hidalgo@example.test,2026-11-26,CineLoop Madrid Norte,Madrid,1,12.50,confirmed
+BK-0318,Raúl Vega,raul.vega@example.test,2026-11-27,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0319,Laura Peña,LAURA.PENA@EXAMPLE.TEST,2026-11-27,CineLoop Barcelona Diagonal,Barcelona,2,21.80,confirmed
+BK-0320,Raúl Pardo,raul.pardo@example.test,2026-11-28,CineLoop Madrid Norte,Madrid,2,25.00,confirmed
+BK-0321,Marcos Cortés,marcos.cortes@example.test,2026-11-29,CineLoop Barcelona Diagonal,Barcelona,4,35.60,confirmed
+BK-0322,Teresa  Campos,teresa.campos@example.test,2026-11-29,CineLoop Madrid Norte,Madrid,4,38.00,confirmed
+BK-0323,IRENE RAMOS,irene.ramos@example.test,2026-11-29,CineLoop Madrid Norte,Madrid,3,37.50,confirmed
+BK-0324,LORENA SOTO, lorena.soto@example.test ,2026-11-30,CineLoop Madrid Centro,Madrid,2,15.80,confirmed
+BK-0325,Lucas Bravo,lucas.bravo@example.test,2026-12-01,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0326,Nuria Bravo,Nuria.Bravo@Example.Test,2026-12-01,CineLoop Barcelona Diagonal,Barcelona,2,19.00,confirmed
+BK-0327,Irene Ramos,irene.ramos@example.test ,2026-12-03,CineLoop Madrid Norte,Madrid,1,9.50,confirmed
+BK-0328,Carla Crespo,carla.crespo@example.test,2026-12-03,CineLoop Bilbao Abando,Bilbao,2,25.00,confirmed
+BK-0329,RAÚL RAMOS, raul.ramos@example.test ,2026-12-06,CineLoop Barcelona Diagonal,Barcelona,1,9.50,confirmed
+BK-0330,Marta Rubio,marta.rubio@example.test,2026-12-07,CineLoop Madrid Centro,Madrid,4,50.00,confirmed

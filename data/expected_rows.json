@@ -1,0 +1,2762 @@
+{
+ "bookings:BK-0001": {
+  "label": "p1_email",
+  "contact_key": "E:beatriz.navarro@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0002": {
+  "label": "p1_email",
+  "contact_key": "E:paula.fuentes@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0003": {
+  "label": "p1_email",
+  "contact_key": "E:victor.garrido@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0004": {
+  "label": "p1_email",
+  "contact_key": "E:beatriz.navarro@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0005": {
+  "label": "p1_email",
+  "contact_key": "E:andres.hidalgo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0006": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0006",
+  "group": "G5"
+ },
+ "bookings:BK-0007": {
+  "label": "p1_email",
+  "contact_key": "E:diego.pascual@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0008": {
+  "label": "p1_email",
+  "contact_key": "E:jorge.nieto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0009": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.pascual@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0010": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.campos@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0011": {
+  "label": "p1_email",
+  "contact_key": "E:andres.hidalgo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0012": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.calvo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0013": {
+  "label": "p1_email",
+  "contact_key": "E:raul.castro@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0014": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0014",
+  "group": "G5"
+ },
+ "bookings:BK-0015": {
+  "label": "p1_email",
+  "contact_key": "E:silvia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0016": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0016",
+  "group": "G5"
+ },
+ "bookings:BK-0017": {
+  "label": "p1_email",
+  "contact_key": "E:clara.montero@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0018": {
+  "label": "p1_email",
+  "contact_key": "E:hector.rubio@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0019": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.montero@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0020": {
+  "label": "p1_email",
+  "contact_key": "E:natalia.montero@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0021": {
+  "label": "p1_email",
+  "contact_key": "E:clara.montero@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0022": {
+  "label": "p1_email",
+  "contact_key": "E:victor.calvo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0023": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.calvo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0024": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.campos@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0025": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0026": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:ismael.lara.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0027": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:silvia.fuentes.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0028": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:gonzalo.pardo.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0029": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0030": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0031": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0032": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0033": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0034": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0035": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0036": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0037": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0038": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0039": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0040": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0041": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0042": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0043": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0044": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0045": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0046": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0047": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0048": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0049": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0050": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0051": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0052": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0053": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0054": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0055": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0056": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0057": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0058": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0059": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0060": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0061": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0062": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.duran@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0063": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0064": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0065": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0066": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.moreno2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0067": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0067",
+  "group": "G5"
+ },
+ "bookings:BK-0068": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0069": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0070": {
+  "label": "p1_email",
+  "contact_key": "E:adrian.navarro2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0071": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.iglesias@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0072": {
+  "label": "p1_email",
+  "contact_key": "E:alba.iglesias@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0073": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0074": {
+  "label": "p1_email",
+  "contact_key": "E:andres.herrera@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0075": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0076": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.cabrera@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0077": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:ismael.lara.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0078": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0079": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0080": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:natalia.santos.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0081": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0082": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.ibanez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0083": {
+  "label": "p1_email",
+  "contact_key": "E:victor.gil2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0084": {
+  "label": "p1_email",
+  "contact_key": "E:hugo.castro@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0085": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:gonzalo.pardo.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0086": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0087": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.iglesias@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0088": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0089": {
+  "label": "p1_email",
+  "contact_key": "E:natalia.prieto@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0090": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.navarro@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0091": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0092": {
+  "label": "p1_email",
+  "contact_key": "E:victor.herrera@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0093": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0094": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.cabrera@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0095": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0096": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0096",
+  "group": "G5"
+ },
+ "bookings:BK-0097": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0098": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.rey@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0099": {
+  "label": "q_shared_email",
+  "contact_key": "Q:paula.carrasco@example.test:paula carrasco",
+  "group": "G10"
+ },
+ "bookings:BK-0100": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.lara@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0101": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0102": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.rey@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0103": {
+  "label": "p1_email",
+  "contact_key": "E:andres.herrera@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0104": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ibanez@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0105": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0106": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.duran@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0107": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.navarro@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0108": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0109": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0110": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0110",
+  "group": "G5"
+ },
+ "bookings:BK-0111": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0112": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0113": {
+  "label": "p1_email",
+  "contact_key": "E:victor.herrera@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0114": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0114",
+  "group": "G5"
+ },
+ "bookings:BK-0115": {
+  "label": "p1_email",
+  "contact_key": "E:julia.cortes@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0116": {
+  "label": "q_shared_email",
+  "contact_key": "Q:mario.pascual@example.test:victor pascual",
+  "group": "G10"
+ },
+ "bookings:BK-0117": {
+  "label": "p1_email",
+  "contact_key": "E:hugo.nunez@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0118": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.ibanez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0119": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0120": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.vega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0121": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.ibanez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0122": {
+  "label": "q_shared_email",
+  "contact_key": "Q:paula.carrasco@example.test:sofia carrasco",
+  "group": "G10"
+ },
+ "bookings:BK-0123": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0124": {
+  "label": "p1_email",
+  "contact_key": "E:paula.montero@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0125": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0126": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0127": {
+  "label": "p1_email",
+  "contact_key": "E:cristina.pardo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0128": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0128",
+  "group": "G5"
+ },
+ "bookings:BK-0129": {
+  "label": "p1_email",
+  "contact_key": "E:alba.fuentes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0130": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.ramos@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0131": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0132": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.ramos@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0133": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0133",
+  "group": "G5"
+ },
+ "bookings:BK-0134": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.montero2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0135": {
+  "label": "p1_email",
+  "contact_key": "E:cristina.rey@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0136": {
+  "label": "p1_email",
+  "contact_key": "E:alba.iglesias@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0137": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0138": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0139": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0140": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0140",
+  "group": "G5"
+ },
+ "bookings:BK-0141": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.romero@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0142": {
+  "label": "p1_email",
+  "contact_key": "E:andres.herrera@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0143": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.pena@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0144": {
+  "label": "p1_email",
+  "contact_key": "E:victor.herrera@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0145": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:sergio.ortega.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0146": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.navarro@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0147": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0148": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0149": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0150": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.vega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0151": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0152": {
+  "label": "p1_email",
+  "contact_key": "E:julia.cortes@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0153": {
+  "label": "p1_email",
+  "contact_key": "E:pablo.castro@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0154": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.navarro@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0155": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.lara@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0156": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.duran@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0157": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.calvo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0158": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0159": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0160": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0161": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0162": {
+  "label": "p1_email",
+  "contact_key": "E:alba.fuentes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0163": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0164": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0164",
+  "group": "G5"
+ },
+ "bookings:BK-0165": {
+  "label": "p1_email",
+  "contact_key": "E:natalia.ortega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0166": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.nieto@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0167": {
+  "label": "p1_email",
+  "contact_key": "E:alba.gimenez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0168": {
+  "label": "p1_email",
+  "contact_key": "E:clara.pascual@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0169": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0170": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0171": {
+  "label": "p1_email",
+  "contact_key": "E:ismael.duran@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0172": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0173": {
+  "label": "p1_email",
+  "contact_key": "E:carla.mora@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0174": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.romero@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0175": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0176": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.rey@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0177": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0178": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0179": {
+  "label": "p1_email",
+  "contact_key": "E:alba.iglesias@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0180": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0181": {
+  "label": "q_shared_email",
+  "contact_key": "Q:raul.fuentes@example.test:raul fuentes",
+  "group": "G10"
+ },
+ "bookings:BK-0182": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.rubio@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0183": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0184": {
+  "label": "p1_email",
+  "contact_key": "E:oscar.romero@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0185": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0186": {
+  "label": "p1_email",
+  "contact_key": "E:laura.romero@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0187": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0188": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:oscar.nunez.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0189": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0190": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0191": {
+  "label": "p1_email",
+  "contact_key": "E:mario.vega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0192": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0193": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.lara@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0194": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.calvo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0195": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0196": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0197": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.medina2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0198": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0199": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.pena@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0200": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0201": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.lara@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0202": {
+  "label": "p1_email",
+  "contact_key": "E:alba.fuentes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0203": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:andres.santana.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0204": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:silvia.fuentes.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0205": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0206": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0207": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0208": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.vidal@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0209": {
+  "label": "p1_email",
+  "contact_key": "E:mario.ibanez@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0210": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0211": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0212": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0213": {
+  "label": "p1_email",
+  "contact_key": "E:oscar.pena2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0214": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0215": {
+  "label": "p1_email",
+  "contact_key": "E:julia.cortes@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0216": {
+  "label": "p1_email",
+  "contact_key": "E:julia.prieto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0217": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0218": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0219": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0220": {
+  "label": "p1_email",
+  "contact_key": "E:ismael.aguilar@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0221": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0222": {
+  "label": "q_shared_email",
+  "contact_key": "Q:jorge.nunez@example.test:rocio nunez",
+  "group": "G10"
+ },
+ "bookings:BK-0223": {
+  "label": "p1_email",
+  "contact_key": "E:oscar.romero@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0224": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0224",
+  "group": "G5"
+ },
+ "bookings:BK-0225": {
+  "label": "q_shared_email",
+  "contact_key": "Q:andres.duran@example.test:andres duran",
+  "group": "G10"
+ },
+ "bookings:BK-0226": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0227": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.lara@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0228": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.rey@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0229": {
+  "label": "p1_email",
+  "contact_key": "E:victor.nunez@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0230": {
+  "label": "p1_email",
+  "contact_key": "E:andres.prieto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0231": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0232": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0233": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0234": {
+  "label": "q_shared_email",
+  "contact_key": "Q:andres.duran@example.test:elena duran",
+  "group": "G10"
+ },
+ "bookings:BK-0235": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0236": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.rubio@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0237": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0238": {
+  "label": "p1_email",
+  "contact_key": "E:laura.romero@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0239": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0240": {
+  "label": "q_shared_email",
+  "contact_key": "Q:raul.fuentes@example.test:marta fuentes",
+  "group": "G10"
+ },
+ "bookings:BK-0241": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.pena@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0242": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.lara@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0243": {
+  "label": "q_shared_email",
+  "contact_key": "Q:mario.pascual@example.test:mario pascual",
+  "group": "G10"
+ },
+ "bookings:BK-0244": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0245": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.vidal@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0246": {
+  "label": "p1_email",
+  "contact_key": "E:julia.prieto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0247": {
+  "label": "p1_email",
+  "contact_key": "E:hugo.nunez@example.test",
+  "group": "G7"
+ },
+ "bookings:BK-0248": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0249": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.herrera@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0250": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0251": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0252": {
+  "label": "p1_email",
+  "contact_key": "E:mario.ibanez@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0253": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.iglesias@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0254": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.vega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0255": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0256": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0257": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.rey@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0258": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0259": {
+  "label": "p1_email",
+  "contact_key": "E:elena.pardo2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0260": {
+  "label": "p1_email",
+  "contact_key": "E:alba.gimenez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0261": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:adrian.rubio.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0262": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0263": {
+  "label": "p1_email",
+  "contact_key": "E:mario.ibanez@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0264": {
+  "label": "p1_email",
+  "contact_key": "E:pablo.cortes2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0265": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0266": {
+  "label": "p1_email",
+  "contact_key": "E:ismael.aguilar@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0267": {
+  "label": "p1_email",
+  "contact_key": "E:mario.vega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0268": {
+  "label": "p1_email",
+  "contact_key": "E:paula.nunez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0269": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0269",
+  "group": "G5"
+ },
+ "bookings:BK-0270": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0271": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0272": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:lucas.crespo.trabajo@example.test",
+  "group": "G8"
+ },
+ "bookings:BK-0273": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0274": {
+  "label": "p5_unique",
+  "contact_key": "U:bookings:BK-0274",
+  "group": "G5"
+ },
+ "bookings:BK-0275": {
+  "label": "q_shared_email",
+  "contact_key": "Q:jorge.nunez@example.test:jorge nunez",
+  "group": "G10"
+ },
+ "bookings:BK-0276": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.vidal@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0277": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.navarro@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0278": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0279": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0280": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0281": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0282": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0283": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0284": {
+  "label": "p1_email",
+  "contact_key": "E:victor.nunez@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0285": {
+  "label": "p1_email",
+  "contact_key": "E:clara.roman2@example.test",
+  "group": "G11"
+ },
+ "bookings:BK-0286": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0287": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0288": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0289": {
+  "label": "p1_email",
+  "contact_key": "E:diego.navarro@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0290": {
+  "label": "p1_email",
+  "contact_key": "E:julia.calvo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0291": {
+  "label": "p1_email",
+  "contact_key": "E:ruben.blanco@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0292": {
+  "label": "p1_email",
+  "contact_key": "E:adrian.campos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0293": {
+  "label": "p1_email",
+  "contact_key": "E:mario.mora@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0294": {
+  "label": "p1_email",
+  "contact_key": "E:paula.lara@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0295": {
+  "label": "p1_email",
+  "contact_key": "E:cristina.pardo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0296": {
+  "label": "p1_email",
+  "contact_key": "E:hugo.carrasco@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0297": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.ibanez@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0298": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.ortega@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0299": {
+  "label": "p1_email",
+  "contact_key": "E:ana.garcia@example.test",
+  "group": "G0"
+ },
+ "bookings:BK-0300": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.duran@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0301": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0302": {
+  "label": "p1_email",
+  "contact_key": "E:clara.ortega@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0303": {
+  "label": "p1_email",
+  "contact_key": "E:jorge.santos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0304": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.calvo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0305": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0306": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0307": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0308": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0309": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0310": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0311": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0312": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.cortes@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0313": {
+  "label": "p1_email",
+  "contact_key": "E:alba.prieto@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0314": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0315": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0316": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0317": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0318": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0319": {
+  "label": "p1_email",
+  "contact_key": "E:laura.pena@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0320": {
+  "label": "p1_email",
+  "contact_key": "E:raul.pardo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0321": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0322": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0323": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0324": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0325": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "bookings:BK-0326": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0327": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0328": {
+  "label": "p1_email",
+  "contact_key": "E:carla.crespo@example.test",
+  "group": "G5"
+ },
+ "bookings:BK-0329": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "bookings:BK-0330": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "club:CL-0001": {
+  "label": "p2_phone",
+  "contact_key": "T:+34657388215",
+  "group": "G4"
+ },
+ "club:CL-0002": {
+  "label": "p1_email",
+  "contact_key": "E:hector.molina@example.test",
+  "group": "G3"
+ },
+ "club:CL-0003": {
+  "label": "p1_email",
+  "contact_key": "E:oscar.pena@example.test",
+  "group": "G11"
+ },
+ "club:CL-0004": {
+  "label": "p2_phone",
+  "contact_key": "T:+34775726281",
+  "group": "G4"
+ },
+ "club:CL-0005": {
+  "label": "p2_phone",
+  "contact_key": "T:+34641897196",
+  "group": "G4"
+ },
+ "club:CL-0006": {
+  "label": "p1_email",
+  "contact_key": "E:ruben.crespo@example.test",
+  "group": "G4"
+ },
+ "club:CL-0007": {
+  "label": "p1_email",
+  "contact_key": "E:marta.cano@example.test",
+  "group": "G9"
+ },
+ "club:CL-0008": {
+  "label": "p1_email",
+  "contact_key": "E:pablo.marin@example.test",
+  "group": "G3"
+ },
+ "club:CL-0009": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.ortega@example.test",
+  "group": "G8"
+ },
+ "club:CL-0010": {
+  "label": "p2_phone",
+  "contact_key": "T:+34770359762",
+  "group": "G4"
+ },
+ "club:CL-0011": {
+  "label": "p1_email",
+  "contact_key": "E:adrian.rubio@example.test",
+  "group": "G8"
+ },
+ "club:CL-0012": {
+  "label": "p1_email",
+  "contact_key": "E:paula.fuentes@example.test",
+  "group": "G2"
+ },
+ "club:CL-0013": {
+  "label": "p1_email",
+  "contact_key": "E:natalia.santos@example.test",
+  "group": "G8"
+ },
+ "club:CL-0014": {
+  "label": "p2_phone",
+  "contact_key": "T:+34730284208",
+  "group": "G3"
+ },
+ "club:CL-0015": {
+  "label": "p1_email",
+  "contact_key": "E:cristina.garrido@example.test",
+  "group": "G3"
+ },
+ "club:CL-0016": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.leon@example.test",
+  "group": "G3"
+ },
+ "club:CL-0017": {
+  "label": "p1_email",
+  "contact_key": "E:beatriz.navarro@example.test",
+  "group": "G1"
+ },
+ "club:CL-0018": {
+  "label": "p1_email",
+  "contact_key": "E:jorge.nieto@example.test",
+  "group": "G1"
+ },
+ "club:CL-0019": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.pascual@example.test",
+  "group": "G2"
+ },
+ "club:CL-0020": {
+  "label": "p1_email",
+  "contact_key": "E:victor.garrido@example.test",
+  "group": "G2"
+ },
+ "club:CL-0021": {
+  "label": "p1_email",
+  "contact_key": "E:ismael.lara@example.test",
+  "group": "G8"
+ },
+ "club:CL-0022": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:sergio.ortega.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0023": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.pardo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0024": {
+  "label": "p1_email",
+  "contact_key": "E:jorge.rey@example.test",
+  "group": "G9"
+ },
+ "club:CL-0025": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.crespo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0026": {
+  "label": "p1_email",
+  "contact_key": "E:victor.blanco@example.test",
+  "group": "G4"
+ },
+ "club:CL-0027": {
+  "label": "p1_email",
+  "contact_key": "E:diego.pascual@example.test",
+  "group": "G2"
+ },
+ "club:CL-0028": {
+  "label": "p1_email",
+  "contact_key": "E:paula.hidalgo@example.test",
+  "group": "G3"
+ },
+ "club:CL-0029": {
+  "label": "p1_email",
+  "contact_key": "E:paula.bravo@example.test",
+  "group": "G9"
+ },
+ "club:CL-0030": {
+  "label": "p1_email",
+  "contact_key": "E:raul.castro@example.test",
+  "group": "G2"
+ },
+ "club:CL-0031": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:adrian.rubio.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0032": {
+  "label": "p1_email",
+  "contact_key": "E:andres.santana@example.test",
+  "group": "G8"
+ },
+ "club:CL-0033": {
+  "label": "p1_email",
+  "contact_key": "E:pablo.cortes@example.test",
+  "group": "G11"
+ },
+ "club:CL-0034": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.calvo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0035": {
+  "label": "p1_email",
+  "contact_key": "E:diego.cortes@example.test",
+  "group": "G3"
+ },
+ "club:CL-0036": {
+  "label": "p2_phone",
+  "contact_key": "T:+34653465201",
+  "group": "G4"
+ },
+ "club:CL-0037": {
+  "label": "p1_email",
+  "contact_key": "E:laura.rey@example.test",
+  "group": "G9"
+ },
+ "club:CL-0038": {
+  "label": "p1_email",
+  "contact_key": "E:oscar.nunez@example.test",
+  "group": "G8"
+ },
+ "club:CL-0039": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.navarro@example.test",
+  "group": "G3"
+ },
+ "club:CL-0040": {
+  "label": "q_shared_email",
+  "contact_key": "Q:mario.pascual@example.test:mario pascual",
+  "group": "G10"
+ },
+ "club:CL-0041": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:natalia.santos.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0042": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.soto@example.test",
+  "group": "G4"
+ },
+ "club:CL-0043": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:lucas.crespo.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0044": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:ismael.lara.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0045": {
+  "label": "p1_email",
+  "contact_key": "E:silvia.mora@example.test",
+  "group": "G1"
+ },
+ "club:CL-0046": {
+  "label": "p1_email",
+  "contact_key": "E:silvia.fuentes@example.test",
+  "group": "G8"
+ },
+ "club:CL-0047": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.suarez@example.test",
+  "group": "G4"
+ },
+ "club:CL-0048": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.medina@example.test",
+  "group": "G11"
+ },
+ "club:CL-0049": {
+  "label": "p1_email",
+  "contact_key": "E:irene.bravo@example.test",
+  "group": "G9"
+ },
+ "club:CL-0050": {
+  "label": "p1_email",
+  "contact_key": "E:hector.rubio@example.test",
+  "group": "G1"
+ },
+ "club:CL-0051": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:oscar.nunez.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0052": {
+  "label": "p2_phone",
+  "contact_key": "T:+34639774305",
+  "group": "G4"
+ },
+ "club:CL-0053": {
+  "label": "q_shared_email",
+  "contact_key": "Q:andres.duran@example.test:andres duran",
+  "group": "G10"
+ },
+ "club:CL-0054": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.montero@example.test",
+  "group": "G1"
+ },
+ "club:CL-0055": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:gonzalo.pardo.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0056": {
+  "label": "p1_email",
+  "contact_key": "E:natalia.montero@example.test",
+  "group": "G2"
+ },
+ "club:CL-0057": {
+  "label": "p1_email",
+  "contact_key": "E:ana.garcia@example.test",
+  "group": "G0"
+ },
+ "club:CL-0058": {
+  "label": "p1_email",
+  "contact_key": "E:victor.calvo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0059": {
+  "label": "p1_email",
+  "contact_key": "E:elena.cano@example.test",
+  "group": "G3"
+ },
+ "club:CL-0060": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.hidalgo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0061": {
+  "label": "p1_email",
+  "contact_key": "E:irene.ramos@example.test",
+  "group": "G2"
+ },
+ "club:CL-0062": {
+  "label": "p1_email",
+  "contact_key": "E:alba.cortes@example.test",
+  "group": "G4"
+ },
+ "club:CL-0063": {
+  "label": "p1_email",
+  "contact_key": "E:adrian.navarro@example.test",
+  "group": "G11"
+ },
+ "club:CL-0064": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.bravo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0065": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "club:CL-0066": {
+  "label": "p1_email",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "club:CL-0067": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.gil@example.test",
+  "group": "G4"
+ },
+ "club:CL-0068": {
+  "label": "p5_unique",
+  "contact_key": "U:club:CL-0068",
+  "group": "G4"
+ },
+ "club:CL-0069": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:andres.santana.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0070": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "club:CL-0071": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "club:CL-0072": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.montero@example.test",
+  "group": "G11"
+ },
+ "club:CL-0073": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "club:CL-0074": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.cano@example.test",
+  "group": "G9"
+ },
+ "club:CL-0075": {
+  "label": "q_shared_email",
+  "contact_key": "Q:paula.carrasco@example.test:paula carrasco",
+  "group": "G10"
+ },
+ "club:CL-0076": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.iglesias@example.test",
+  "group": "G1"
+ },
+ "club:CL-0077": {
+  "label": "p1_email",
+  "contact_key": "E:elena.medina@example.test",
+  "group": "G4"
+ },
+ "club:CL-0078": {
+  "label": "p3_phone_diff_email",
+  "contact_key": "E:silvia.fuentes.trabajo@example.test",
+  "group": "G8"
+ },
+ "club:CL-0079": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "club:CL-0080": {
+  "label": "p1_email",
+  "contact_key": "E:pablo.hidalgo@example.test",
+  "group": "G3"
+ },
+ "club:CL-0081": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.navarro@example.test",
+  "group": "G1"
+ },
+ "club:CL-0082": {
+  "label": "p1_email",
+  "contact_key": "E:julia.gil@example.test",
+  "group": "G3"
+ },
+ "club:CL-0083": {
+  "label": "p1_email",
+  "contact_key": "E:raul.santana@example.test",
+  "group": "G4"
+ },
+ "club:CL-0084": {
+  "label": "p1_email",
+  "contact_key": "E:victor.herrera@example.test",
+  "group": "G2"
+ },
+ "club:CL-0085": {
+  "label": "p1_email",
+  "contact_key": "E:alba.iglesias@example.test",
+  "group": "G2"
+ },
+ "club:CL-0086": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.ibanez@example.test",
+  "group": "G2"
+ },
+ "club:CL-0087": {
+  "label": "p5_unique",
+  "contact_key": "U:club:CL-0087",
+  "group": "G4"
+ },
+ "club:CL-0088": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.duran@example.test",
+  "group": "G2"
+ },
+ "club:CL-0089": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.ibanez@example.test",
+  "group": "G2"
+ },
+ "club:CL-0090": {
+  "label": "p1_email",
+  "contact_key": "E:sofia.campos@example.test",
+  "group": "G1"
+ },
+ "club:CL-0091": {
+  "label": "p1_email",
+  "contact_key": "E:lucas.pardo@example.test",
+  "group": "G4"
+ },
+ "club:CL-0092": {
+  "label": "p1_email",
+  "contact_key": "E:ivan.rey@example.test",
+  "group": "G2"
+ },
+ "club:CL-0093": {
+  "label": "p1_email",
+  "contact_key": "E:cristina.rey@example.test",
+  "group": "G1"
+ },
+ "club:CL-0094": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.molina@example.test",
+  "group": "G4"
+ },
+ "club:CL-0095": {
+  "label": "p1_email",
+  "contact_key": "E:marta.rubio@example.test",
+  "group": "G2"
+ },
+ "club:CL-0096": {
+  "label": "p1_email",
+  "contact_key": "E:irene.cortes@example.test",
+  "group": "G4"
+ },
+ "club:CL-0097": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.pena@example.test",
+  "group": "G2"
+ },
+ "club:CL-0098": {
+  "label": "q_shared_email",
+  "contact_key": "Q:jorge.nunez@example.test:jorge nunez",
+  "group": "G10"
+ },
+ "club:CL-0099": {
+  "label": "p1_email",
+  "contact_key": "E:alba.gimenez@example.test",
+  "group": "G2"
+ },
+ "club:CL-0100": {
+  "label": "p1_email",
+  "contact_key": "E:sergio.calvo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0101": {
+  "label": "p1_email",
+  "contact_key": "E:laura.soto@example.test",
+  "group": "G4"
+ },
+ "club:CL-0102": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.lara@example.test",
+  "group": "G1"
+ },
+ "club:CL-0103": {
+  "label": "p1_email",
+  "contact_key": "E:pablo.castro@example.test",
+  "group": "G1"
+ },
+ "club:CL-0104": {
+  "label": "p1_email",
+  "contact_key": "E:julia.prieto@example.test",
+  "group": "G1"
+ },
+ "club:CL-0105": {
+  "label": "p1_email",
+  "contact_key": "E:andres.prieto@example.test",
+  "group": "G1"
+ },
+ "club:CL-0106": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.rubio@example.test",
+  "group": "G1"
+ },
+ "club:CL-0107": {
+  "label": "p1_email",
+  "contact_key": "E:cristina.pardo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0108": {
+  "label": "p1_email",
+  "contact_key": "E:laura.romero@example.test",
+  "group": "G1"
+ },
+ "club:CL-0109": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.vidal@example.test",
+  "group": "G2"
+ },
+ "club:CL-0110": {
+  "label": "p1_email",
+  "contact_key": "E:raul.ramos@example.test",
+  "group": "G2"
+ },
+ "club:CL-0111": {
+  "label": "p1_email",
+  "contact_key": "E:oscar.romero@example.test",
+  "group": "G2"
+ },
+ "club:CL-0112": {
+  "label": "p1_email",
+  "contact_key": "E:ismael.duran@example.test",
+  "group": "G2"
+ },
+ "club:CL-0113": {
+  "label": "p1_email",
+  "contact_key": "E:clara.roman@example.test",
+  "group": "G11"
+ },
+ "club:CL-0114": {
+  "label": "p1_email",
+  "contact_key": "E:ismael.aguilar@example.test",
+  "group": "G1"
+ },
+ "club:CL-0115": {
+  "label": "p1_email",
+  "contact_key": "E:noelia.rey@example.test",
+  "group": "G2"
+ },
+ "club:CL-0116": {
+  "label": "p1_email",
+  "contact_key": "E:marcos.prieto@example.test",
+  "group": "G4"
+ },
+ "club:CL-0117": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.mora@example.test",
+  "group": "G4"
+ },
+ "club:CL-0118": {
+  "label": "p1_email",
+  "contact_key": "E:mario.mora@example.test",
+  "group": "G2"
+ },
+ "club:CL-0119": {
+  "label": "p1_email",
+  "contact_key": "E:alvaro.duran@example.test",
+  "group": "G2"
+ },
+ "club:CL-0120": {
+  "label": "p1_email",
+  "contact_key": "E:paula.nunez@example.test",
+  "group": "G2"
+ },
+ "club:CL-0121": {
+  "label": "p1_email",
+  "contact_key": "E:beatriz.herrera@example.test",
+  "group": "G3"
+ },
+ "club:CL-0122": {
+  "label": "p1_email",
+  "contact_key": "E:victor.nunez@example.test",
+  "group": "G1"
+ },
+ "club:CL-0123": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.rey@example.test",
+  "group": "G1"
+ },
+ "club:CL-0124": {
+  "label": "p1_email",
+  "contact_key": "E:adrian.delgado@example.test",
+  "group": "G3"
+ },
+ "club:CL-0125": {
+  "label": "p1_email",
+  "contact_key": "E:nuria.ibanez@example.test",
+  "group": "G2"
+ },
+ "club:CL-0126": {
+  "label": "p2_phone",
+  "contact_key": "T:+34669082035",
+  "group": "G3"
+ },
+ "club:CL-0127": {
+  "label": "p1_email",
+  "contact_key": "E:elena.pardo@example.test",
+  "group": "G11"
+ },
+ "club:CL-0128": {
+  "label": "p1_email",
+  "contact_key": "E:mario.castro@example.test",
+  "group": "G4"
+ },
+ "club:CL-0129": {
+  "label": "p1_email",
+  "contact_key": "E:jorge.santos@example.test",
+  "group": "G2"
+ },
+ "club:CL-0130": {
+  "label": "p1_email",
+  "contact_key": "E:adrian.campos@example.test",
+  "group": "G2"
+ },
+ "club:CL-0131": {
+  "label": "p1_email",
+  "contact_key": "E:gonzalo.hidalgo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0132": {
+  "label": "p1_email",
+  "contact_key": "E:lorena.ortega@example.test",
+  "group": "G2"
+ },
+ "club:CL-0133": {
+  "label": "p1_email",
+  "contact_key": "E:ruben.blanco@example.test",
+  "group": "G2"
+ },
+ "club:CL-0134": {
+  "label": "p1_email",
+  "contact_key": "E:paula.lara@example.test",
+  "group": "G2"
+ },
+ "club:CL-0135": {
+  "label": "p1_email",
+  "contact_key": "E:rocio.moreno@example.test",
+  "group": "G11"
+ },
+ "club:CL-0136": {
+  "label": "p1_email",
+  "contact_key": "E:diego.navarro@example.test",
+  "group": "G2"
+ },
+ "club:CL-0137": {
+  "label": "p1_email",
+  "contact_key": "E:teresa.nieto@example.test",
+  "group": "G4"
+ },
+ "club:CL-0138": {
+  "label": "q_shared_email",
+  "contact_key": "Q:raul.fuentes@example.test:raul fuentes",
+  "group": "G10"
+ },
+ "club:CL-0139": {
+  "label": "p1_email",
+  "contact_key": "E:patricia.rubio@example.test",
+  "group": "G2"
+ },
+ "club:CL-0140": {
+  "label": "p1_email",
+  "contact_key": "E:julia.calvo@example.test",
+  "group": "G2"
+ },
+ "club:CL-0141": {
+  "label": "p1_email",
+  "contact_key": "E:victor.gil@example.test",
+  "group": "G11"
+ },
+ "votes:VT-0001": {
+  "label": "p2_phone",
+  "contact_key": "T:+34669955356",
+  "group": "G6"
+ },
+ "votes:VT-0002": {
+  "label": "p2_phone",
+  "contact_key": "T:+34746232749",
+  "group": "G6"
+ },
+ "votes:VT-0003": {
+  "label": "p2_phone",
+  "contact_key": "E:jorge.nieto@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0004": {
+  "label": "p2_phone",
+  "contact_key": "T:+34769866657",
+  "group": "G6"
+ },
+ "votes:VT-0005": {
+  "label": "p2_phone",
+  "contact_key": "T:+34741372646",
+  "group": "G6"
+ },
+ "votes:VT-0006": {
+  "label": "p2_phone",
+  "contact_key": "E:hector.molina@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0007": {
+  "label": "p2_phone",
+  "contact_key": "T:+34643764074",
+  "group": "G7"
+ },
+ "votes:VT-0008": {
+  "label": "p2_phone",
+  "contact_key": "T:+34767679493",
+  "group": "G7"
+ },
+ "votes:VT-0009": {
+  "label": "p2_phone",
+  "contact_key": "E:beatriz.herrera@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0010": {
+  "label": "p2_phone",
+  "contact_key": "E:pablo.hidalgo@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0011": {
+  "label": "p2_phone",
+  "contact_key": "E:adrian.delgado@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0012": {
+  "label": "p2_phone",
+  "contact_key": "T:+34757790945",
+  "group": "G6"
+ },
+ "votes:VT-0013": {
+  "label": "p2_phone",
+  "contact_key": "T:+34664038536",
+  "group": "G6"
+ },
+ "votes:VT-0014": {
+  "label": "p5_unique",
+  "contact_key": "U:votes:VT-0014",
+  "group": "G6"
+ },
+ "votes:VT-0015": {
+  "label": "p2_phone",
+  "contact_key": "T:+34741372646",
+  "group": "G6"
+ },
+ "votes:VT-0016": {
+  "label": "p2_phone",
+  "contact_key": "T:+34652107725",
+  "group": "G6"
+ },
+ "votes:VT-0017": {
+  "label": "p2_phone",
+  "contact_key": "E:noelia.leon@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0018": {
+  "label": "p2_phone",
+  "contact_key": "T:+34752468789",
+  "group": "G6"
+ },
+ "votes:VT-0019": {
+  "label": "p2_phone",
+  "contact_key": "T:+34615027400",
+  "group": "G6"
+ },
+ "votes:VT-0020": {
+  "label": "p2_phone",
+  "contact_key": "T:+34797545809",
+  "group": "G7"
+ },
+ "votes:VT-0021": {
+  "label": "p2_phone",
+  "contact_key": "T:+34652107725",
+  "group": "G6"
+ },
+ "votes:VT-0022": {
+  "label": "p2_phone",
+  "contact_key": "T:+34664038536",
+  "group": "G6"
+ },
+ "votes:VT-0023": {
+  "label": "p2_phone",
+  "contact_key": "E:lucas.bravo@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0024": {
+  "label": "p2_phone",
+  "contact_key": "E:victor.nunez@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0025": {
+  "label": "p2_phone",
+  "contact_key": "T:+34669082035",
+  "group": "G3"
+ },
+ "votes:VT-0026": {
+  "label": "p2_phone",
+  "contact_key": "T:+34645772555",
+  "group": "G6"
+ },
+ "votes:VT-0027": {
+  "label": "p2_phone",
+  "contact_key": "T:+34636642497",
+  "group": "G7"
+ },
+ "votes:VT-0028": {
+  "label": "q_ambiguous_phone",
+  "contact_key": "A:votes:VT-0028",
+  "group": "G8"
+ },
+ "votes:VT-0029": {
+  "label": "p2_phone",
+  "contact_key": "E:laura.romero@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0030": {
+  "label": "p5_unique",
+  "contact_key": "U:votes:VT-0030",
+  "group": "G6"
+ },
+ "votes:VT-0031": {
+  "label": "p2_phone",
+  "contact_key": "E:cristina.garrido@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0032": {
+  "label": "p2_phone",
+  "contact_key": "T:+34628612155",
+  "group": "G6"
+ },
+ "votes:VT-0033": {
+  "label": "p2_phone",
+  "contact_key": "E:sofia.navarro@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0034": {
+  "label": "p2_phone",
+  "contact_key": "E:rocio.rey@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0035": {
+  "label": "p2_phone",
+  "contact_key": "E:pablo.castro@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0036": {
+  "label": "p2_phone",
+  "contact_key": "T:+34669955356",
+  "group": "G6"
+ },
+ "votes:VT-0037": {
+  "label": "p2_phone",
+  "contact_key": "E:diego.cortes@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0038": {
+  "label": "p2_phone",
+  "contact_key": "E:paula.hidalgo@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0039": {
+  "label": "p2_phone",
+  "contact_key": "T:+34730284208",
+  "group": "G3"
+ },
+ "votes:VT-0040": {
+  "label": "p2_phone",
+  "contact_key": "E:hector.rubio@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0041": {
+  "label": "p2_phone",
+  "contact_key": "T:+34660093196",
+  "group": "G7"
+ },
+ "votes:VT-0042": {
+  "label": "p2_phone",
+  "contact_key": "T:+34663608727",
+  "group": "G7"
+ },
+ "votes:VT-0043": {
+  "label": "p2_phone",
+  "contact_key": "T:+34682571374",
+  "group": "G6"
+ },
+ "votes:VT-0044": {
+  "label": "p2_phone",
+  "contact_key": "E:julia.prieto@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0045": {
+  "label": "p5_unique",
+  "contact_key": "U:votes:VT-0045",
+  "group": "G6"
+ },
+ "votes:VT-0046": {
+  "label": "p2_phone",
+  "contact_key": "T:+34691216156",
+  "group": "G6"
+ },
+ "votes:VT-0047": {
+  "label": "p5_unique",
+  "contact_key": "U:votes:VT-0047",
+  "group": "G6"
+ },
+ "votes:VT-0048": {
+  "label": "p2_phone",
+  "contact_key": "E:silvia.mora@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0049": {
+  "label": "p2_phone",
+  "contact_key": "T:+34746232749",
+  "group": "G6"
+ },
+ "votes:VT-0050": {
+  "label": "p2_phone",
+  "contact_key": "T:+34734665691",
+  "group": "G6"
+ },
+ "votes:VT-0051": {
+  "label": "p2_phone",
+  "contact_key": "E:lorena.lara@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0052": {
+  "label": "p2_phone",
+  "contact_key": "E:lorena.soto@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0053": {
+  "label": "p2_phone",
+  "contact_key": "T:+34674303589",
+  "group": "G6"
+ },
+ "votes:VT-0054": {
+  "label": "p2_phone",
+  "contact_key": "T:+34615027400",
+  "group": "G6"
+ },
+ "votes:VT-0055": {
+  "label": "p2_phone",
+  "contact_key": "E:andres.prieto@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0056": {
+  "label": "p2_phone",
+  "contact_key": "E:elena.cano@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0057": {
+  "label": "q_ambiguous_phone",
+  "contact_key": "A:votes:VT-0057",
+  "group": "G8"
+ },
+ "votes:VT-0058": {
+  "label": "p2_phone",
+  "contact_key": "T:+34698721818",
+  "group": "G6"
+ },
+ "votes:VT-0059": {
+  "label": "p2_phone",
+  "contact_key": "E:patricia.mora@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0060": {
+  "label": "p2_phone",
+  "contact_key": "T:+34624717444",
+  "group": "G6"
+ },
+ "votes:VT-0061": {
+  "label": "p2_phone",
+  "contact_key": "T:+34651889759",
+  "group": "G6"
+ },
+ "votes:VT-0062": {
+  "label": "p2_phone",
+  "contact_key": "T:+34645772555",
+  "group": "G6"
+ },
+ "votes:VT-0063": {
+  "label": "p2_phone",
+  "contact_key": "E:noelia.navarro@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0064": {
+  "label": "p5_unique",
+  "contact_key": "U:votes:VT-0064",
+  "group": "G6"
+ },
+ "votes:VT-0065": {
+  "label": "p2_phone",
+  "contact_key": "E:teresa.campos@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0066": {
+  "label": "p2_phone",
+  "contact_key": "E:sofia.campos@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0067": {
+  "label": "p2_phone",
+  "contact_key": "E:ana.garcia@example.test",
+  "group": "G0"
+ },
+ "votes:VT-0068": {
+  "label": "p2_phone",
+  "contact_key": "E:gonzalo.montero@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0069": {
+  "label": "p2_phone",
+  "contact_key": "E:julia.gil@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0070": {
+  "label": "p2_phone",
+  "contact_key": "E:raul.vega@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0071": {
+  "label": "p2_phone",
+  "contact_key": "T:+34790761113",
+  "group": "G7"
+ },
+ "votes:VT-0072": {
+  "label": "p2_phone",
+  "contact_key": "E:beatriz.navarro@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0073": {
+  "label": "p2_phone",
+  "contact_key": "T:+34617850839",
+  "group": "G7"
+ },
+ "votes:VT-0074": {
+  "label": "p2_phone",
+  "contact_key": "T:+34757790945",
+  "group": "G6"
+ },
+ "votes:VT-0075": {
+  "label": "p2_phone",
+  "contact_key": "E:lucas.iglesias@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0076": {
+  "label": "p2_phone",
+  "contact_key": "T:+34752468789",
+  "group": "G6"
+ },
+ "votes:VT-0077": {
+  "label": "p2_phone",
+  "contact_key": "E:pablo.marin@example.test",
+  "group": "G3"
+ },
+ "votes:VT-0078": {
+  "label": "p2_phone",
+  "contact_key": "E:ismael.aguilar@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0079": {
+  "label": "p2_phone",
+  "contact_key": "E:marcos.cortes@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0080": {
+  "label": "p2_phone",
+  "contact_key": "E:cristina.rey@example.test",
+  "group": "G1"
+ },
+ "votes:VT-0081": {
+  "label": "p2_phone",
+  "contact_key": "E:rocio.rubio@example.test",
+  "group": "G1"
+ }
+}

@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "generated_by": "scripts/generate-data.mjs",
+    "seed": 20261208,
+    "as_of_date": "2026-12-08",
+    "rules_version": "v1",
+    "note": "Datos 100% ficticios (example.test). Los teléfonos son aleatorios; no pertenecen a nadie a propósito."
+  },
+  "rules": {
+    "normalization": {
+      "email": "trim + minúsculas; null si vacío o inválido; NO se quitan puntos ni +tags",
+      "phone": "solo móviles españoles 6xx/7xx; se aceptan +34, 0034, 34, espacios, guiones, paréntesis; resultado +34XXXXXXXXX; null si no",
+      "name": "trim, minúsculas, sin acentos, espacios colapsados; null si parece un teléfono",
+      "date": "dd/mm/yyyy o yyyy-mm-dd; null si no es una fecha real"
+    },
+    "name_compatibility": "dos nombres son compatibles si su nombre normalizado es idéntico",
+    "passes": [
+      "p1_email: mismo email normalizado -> un contacto. Si el grupo tiene nombres incompatibles -> NO se une: un contacto por nombre, sin email, y entra en revisión (q_shared_email)",
+      "p2_phone: fila sin email con móvil: 1 candidato -> se une; 0 -> contacto nuevo por móvil; >1 -> contacto propio y revisión (q_ambiguous_phone)",
+      "p3_phone_diff_email: contactos con email que comparten móvil: nombres compatibles -> se fusionan en el de menor contact_id (sus filas pasan a p3); incompatibles -> revisión",
+      "p4 name_city_only: mismo nombre y ciudad sin email ni móvil en común -> revisión, NO se fusiona",
+      "p5_unique: sin email ni móvil utilizable -> contacto propio"
+    ],
+    "contact_id_order": "los contactos se crean recorriendo las filas por fuente (club, bookings, votes) y por id ascendente",
+    "duplicates": "una línea idéntica (mismo id y mismo contenido) se carga una sola vez; el recuento de filas cargadas excluye esas líneas",
+    "consent": "solo cuenta como válido el estado granted/withdrawn con fecha válida; el último evento por fecha manda, y a igualdad de fecha gana withdrawn; sin eventos válidos = sin permiso",
+    "lifecycle": "compra válida = estado confirmed. prospect: 0; lapsed: última compra válida hace más de 270 días; repeat: 2+ compras válidas; customer: 1",
+    "segment_1": "prospect + al menos un voto + permiso de email vigente + email utilizable",
+    "segment_2": "exactamente 1 compra válida, hecha entre 36 y 30 días antes de as_of_date, con permiso de email vigente y email utilizable"
+  },
+  "people_in_ground_truth": 217,
+  "files": {
+    "club": {
+      "csv": "source_club.csv",
+      "lines_in_file": 145,
+      "duplicate_lines": 4,
+      "loaded_rows": 141
+    },
+    "bookings": {
+      "csv": "source_bookings.csv",
+      "lines_in_file": 335,
+      "duplicate_lines": 5,
+      "loaded_rows": 330
+    },
+    "votes": {
+      "csv": "source_votes.csv",
+      "lines_in_file": 84,
+      "duplicate_lines": 3,
+      "loaded_rows": 81
+    }
+  },
+  "total_lines_in_files": 564,
+  "total_loaded_rows": 552,
+  "injected_defects": {
+    "bookings_email_blank": 8,
+    "bookings_email_malformed": 6,
+    "club_email_blank": 7,
+    "club_email_malformed": 3,
+    "club_phone_unusable": 6,
+    "votes_phone_unusable": 5,
+    "name_is_phone_bookings": 3,
+    "name_is_phone_club": 3,
+    "consent_date_invalid": 4,
+    "votes_dmy_dates": 6,
+    "exact_duplicate_lines": {
+      "club": 4,
+      "bookings": 5,
+      "votes": 3
+    },
+    "emails_with_case_or_spaces": 161,
+    "phones_not_in_canonical_form": 211,
+    "names_with_case_accent_or_space_noise": 29
+  },
+  "expected_nulls_after_normalization": {
+    "club": {
+      "email": 10,
+      "phone": 6,
+      "name": 3,
+      "consent_date_with_status": 4,
+      "signup_date": 0
+    },
+    "bookings": {
+      "email": 14,
+      "name": 3,
+      "date": 0
+    },
+    "votes": {
+      "phone": 5,
+      "date": 0
+    }
+  },
+  "resolution": {
+    "rows_by_label": {
+      "p2_phone": 82,
+      "p1_email": 411,
+      "p3_phone_diff_email": 21,
+      "q_shared_email": 15,
+      "p5_unique": 21,
+      "q_ambiguous_phone": 2
+    },
+    "review_items": {
+      "shared_email": 5,
+      "ambiguous_phone": 2,
+      "shared_phone_incompatible_names": 3,
+      "name_city_only": 6
+    },
+    "contacts": {
+      "created": 236,
+      "merged_away": 9,
+      "active": 227
+    }
+  },
+  "interactions": {
+    "total": 552,
+    "by_source": {
+      "club": 141,
+      "bookings": 330,
+      "votes": 81
+    }
+  },
+  "consents": {
+    "club_rows_with_status": 129,
+    "invalid_date": 4
+  },
+  "segments": {
+    "segment_1": {
+      "count": 8,
+      "emails": [
+        "adrian.delgado@example.test",
+        "andres.prieto@example.test",
+        "beatriz.herrera@example.test",
+        "cristina.garrido@example.test",
+        "diego.cortes@example.test",
+        "hector.molina@example.test",
+        "paula.hidalgo@example.test",
+        "rocio.rey@example.test"
+      ]
+    },
+    "segment_2": {
+      "count": 7,
+      "emails": [
+        "adrian.campos@example.test",
+        "alvaro.duran@example.test",
+        "ana.garcia@example.test",
+        "jorge.santos@example.test",
+        "julia.calvo@example.test",
+        "nuria.ibanez@example.test",
+        "paula.lara@example.test"
+      ],
+      "note": "El grupo de control (p. ej. 10 %) lo asigna tu app con un hash de contact_id; su tamaño no es fijo."
+    }
+  },
+  "cases": {
+    "ana": {
+      "email": "ana.garcia@example.test",
+      "rows": [
+        {
+          "row": "club:CL-0057",
+          "label": "p1_email"
+        },
+        {
+          "row": "bookings:BK-0299",
+          "label": "p1_email"
+        },
+        {
+          "row": "votes:VT-0067",
+          "label": "p2_phone"
+        }
+      ],
+      "expected_profile": {
+        "sources": 3,
+        "valid_purchases": 1,
+        "tickets": 2,
+        "votes": 1,
+        "lifecycle": "customer",
+        "in_segment_2": true,
+        "in_segment_1": false
+      }
+    },
+    "g8_pass3_merges": 9,
+    "g8_with_contradictory_consent": 2,
+    "g10_shared_email_groups": 5,
+    "g11_name_city_pairs": 6,
+    "g11_homonym_other_city_decoys": 3
+  },
+  "known_limitations": [
+    "8 personas (grupo G7) compraron con email y votaron solo con móvil sin estar en el club: la regla no puede unirlas y quedan como 2 contactos",
+    "2 votos de personas con dos emails y un mismo móvil quedan en revisión (q_ambiguous_phone), porque el paso 2 se ejecuta antes que el 3",
+    "Los emails compartidos con nombres distintos no se guardan en ningún contacto hasta que alguien los revise"
+  ],
+  "derived_by_reference": {
+    "source": "calculado por scripts/verify-reference.mjs (no por construcción)",
+    "lifecycle_counts": {
+      "prospect": 90,
+      "customer": 67,
+      "repeat": 50,
+      "lapsed": 20
+    },
+    "data_quality": {
+      "denominator_contacts": 227,
+      "denominator_rows": 552,
+      "contacts_with_usable_email": 160,
+      "contacts_with_consent": 101,
+      "rows_collapsed_into_existing_contacts": 325,
+      "source_rows_unresolved": 38,
+      "contacts_without_interaction_24m": 7,
+      "contacts_reachable_on_no_channel": 137,
+      "definitions": {
+        "usable_email": "email_norm no nulo",
+        "consent": "último evento válido = granted",
+        "rows_collapsed": "filas cargadas − contactos activos",
+        "unresolved": "filas en revisión (q_*) + filas sin clave utilizable (p5)",
+        "no_interaction_24m": "ninguna fila con fecha en los 730 días previos a as_of_date",
+        "unreachable": "no tiene (email utilizable y permiso vigente); solo existe permiso para email"
+      }
+    }
+  }
+}
