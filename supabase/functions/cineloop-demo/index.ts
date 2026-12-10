@@ -1,11 +1,35 @@
+function valid(c){return ['prospect','second','all'].includes(c.type) && typeof (c.channel??'')==='string' && (c.channel??'').length<=40 && Number.isInteger(Number(c.minOrders??0)) && Number(c.minOrders??0)>=0 && Number(c.minOrders??0)<=1000 && Number.isFinite(Number(c.minSpend??0)) && Number(c.minSpend??0)>=0 && Number(c.minSpend??0)<=100000;}
+function clean(c){return {type:c.type,channel:c.channel||'',minOrders:Number(c.minOrders||0),minSpend:Number(c.minSpend||0)};}
 Deno.serve(async (req) => {
- if(req.method !== 'GET') return new Response('Method not allowed',{status:405});
+ if(!['GET','POST'].includes(req.method)) return new Response('Method not allowed',{status:405});
  const url=Deno.env.get('SUPABASE_URL'),key=Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
  const read=async (table, columns)=> {
  const response=await fetch(url+'/rest/v1/'+table+'?select='+columns,{headers:{apikey:key,Authorization:'Bearer '+key}});
  if(!response.ok) throw new Error(table); return response.json();
  };
+ const action=new URL(req.url).searchParams.get('action');
+ const request=async(path,options={})=>{
+ const r=await fetch(url+'/rest/v1/'+path,{...options,headers:{apikey:key,Authorization:'Bearer '+key,'Content-Type':'application/json',...(options.headers||{})}});
+ if(!r.ok) throw new Error('Database operation failed'); return r.json();
+ };
  try {
+ if(action==='rules'){
+ if(req.method==='GET') return Response.json(await request('segment?select=segment_id,name,criteria&order=created_at.desc&limit=100'));
+ const body=await req.json(); const name=String(body.name||'').trim(); const criteria=body.criteria||{};
+ if(!name || name.length>70 || !valid(criteria)) return Response.json({error:'Invalid rule'},{status:400});
+ const existing=await request('segment?select=segment_id&limit=100');
+ if(existing.length>=100) return Response.json({error:'Demo rule limit reached'},{status:409});
+ return Response.json(await request('segment',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({name,criteria:clean(criteria)})}));
+ }
+ if(req.method!=='GET') return Response.json({error:'Method not allowed'},{status:405});
+ if(action==='quality') return Response.json(await request('rpc/cineloop_quality',{method:'POST',body:'{}'}));
+ if(action==='audience'){
+ const p=new URL(req.url).searchParams;
+ const criteria={type:p.get('type'),channel:p.get('channel')||'',minOrders:Number(p.get('minOrders')||0),minSpend:Number(p.get('minSpend')||0)};
+ if(!valid(criteria)) return Response.json({error:'Invalid criteria'},{status:400});
+ const rows=await request('rpc/cineloop_audience',{method:'POST',body:JSON.stringify({p_type:criteria.type,p_channel:criteria.channel,p_min_orders:criteria.minOrders,p_min_spend:criteria.minSpend})});
+ return Response.json(rows);
+ }
  const [contacts,links,events,club,bookings,votes,review]=await Promise.all([
  read('contact','contact_id,name,email_norm,signup_channel,merged_into,consent_email'),
  read('contact_source_link','source_name,source_row_id,contact_id,match_method'),

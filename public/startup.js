@@ -22,6 +22,7 @@ try {
   }
   await script('./crm.js');
   await script('./app.js');
+  CRM.initialize();
 } catch {
   document.querySelector('#app').textContent='CineLoop could not load its demo dataset.';
 }

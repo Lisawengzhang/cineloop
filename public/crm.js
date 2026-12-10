@@ -41,8 +41,24 @@ const CRM = (() => {
     person.reachable = person.consent && /^[^\s@]+@[^\s@]+\.test$/.test(person.email);
   }
   const rules = { 'Interested Prospects': {type:'prospect',channel:''}, 'Second Visit Opportunity': {type:'second',channel:''} };
-  let criteria = {...rules['Interested Prospects']}, queryText = '', offset = 0, selectedId = anaId;
-  let saved = JSON.parse(localStorage.getItem('cineloop-rules') || '{}');
+  let criteria = {...rules['Interested Prospects'],minOrders:0,minSpend:0}, queryText = '', offset = 0, selectedId = anaId;
+  let salesChannel='',salesPeriod='all';
+  let saved = {}, serverAudience = null, quality = null, requestId = 0, segmentMessage = '';
+  const isLive = window.cineloopSource==='Supabase';
+  async function api(action, params={}, body) {
+    const query=new URLSearchParams({action,...params});
+    const response=await fetch('/api/crm?'+query,{cache:'no-store',...(body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})});
+    if(!response.ok)throw new Error('Server request failed'); return response.json();
+  }
+  async function refreshAudience(){
+    const id=++requestId; serverAudience=null; segmentMessage='Checking consent and audience…'; render();
+    try{const result=await api('audience',criteria); if(id!==requestId)return; serverAudience=result; segmentMessage='Verified by Supabase';}
+    catch{if(id!==requestId)return; segmentMessage='Server verification unavailable. Export disabled.';}
+    render();
+  }
+  async function initialize(){
+    if(!isLive)return; try {const [r,q]=await Promise.all([api('rules'),api('quality')]); saved=Object.fromEntries(r.map(x=>[x.segment_id,{name:x.name,criteria:x.criteria}])); quality=q; render();}catch{}
+  }
   const orders = contacts.flatMap(p => p.purchases);
   const tickets = orders.reduce((sum,p) => sum + p.tickets,0);
   const money = n => new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'}).format(n);
@@ -50,9 +66,9 @@ const CRM = (() => {
   const table = (heads,rows) => '<div class="card tablewrap"><table><thead><tr>' +
     heads.map(h=>'<th>'+esc(h)+'</th>').join('') + '</tr></thead><tbody>' +
     rows.map(row=>'<tr>'+row.map(value=>'<td>'+value+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-  const people = () => contacts.filter(p => p.reachable && (!criteria.channel || p.channel === criteria.channel) &&
+  const people = () => contacts.filter(p => p.reachable && p.purchases.length>=Number(criteria.minOrders||0) && p.value>=Number(criteria.minSpend||0) && (!criteria.channel || p.channel === criteria.channel) &&
     (criteria.type === 'prospect' ? p.stage === 'Prospect' && p.votes.length :
-      p.purchases.length === 1 && p.recency >= 30 && p.recency <= 36));
+      criteria.type==='all' || p.purchases.length === 1 && p.recency >= 30 && p.recency <= 36));
   const options = (values,current) => values.map(([key,title]) =>
     '<option value="'+esc(key)+'" '+(key===current?'selected':'')+'>'+esc(title)+'</option>').join('');
   function contactsPage() {
@@ -79,7 +95,7 @@ const CRM = (() => {
   }
   function qualityPage() {
     const rows = Object.values(sources).flat().length;
-    const measures = [
+    const measures = quality ? [['Usable email',quality.usable_email,quality.active],['Email consent',quality.consent,quality.active],['Contacts merged',quality.merged,quality.created],['Unresolved source rows',quality.unresolved,quality.linked_rows],['No activity in 24 months',quality.stale,quality.active],['Reachable on no channel',quality.unreachable,quality.active]] : [
       ['Usable email',contacts.filter(p=>p.email.endsWith('.test')).length,contacts.length],
       ['Email consent',contacts.filter(p=>p.consent).length,contacts.length],
       ['Contacts merged',dataset.contacts.length-contacts.length,dataset.contacts.length],
@@ -87,67 +103,89 @@ const CRM = (() => {
       ['No activity in 24 months',contacts.filter(p=>p.events.every(e=>e.row.date<'2024-12-08')).length,contacts.length],
       ['Reachable on no channel',contacts.filter(p=>!p.reachable).length,contacts.length]
     ];
-    return '<h2>Data Quality</h2><p>Snapshot as of '+asOf+'. Original source records stay intact.</p><div class="grid">'+
+    return '<h2>Data Quality</h2><p>Snapshot as of '+asOf+'. '+(quality?'Verified SQL results from Supabase.':'Computed from loaded records.')+' Original source records stay intact.</p><div class="grid">'+
       measures.map(([title,n,d])=>card(title,'<div class="metric">'+n+' / '+d+'</div><p>'+(100*n/d).toFixed(1)+'%</p>')).join('')+
-      '</div><h3>Identity resolution</h3><p>Club enrolments establish email and mobile links before bookings and votes. Exact normalized identifiers link only when compatible. Conflicts go to review. Unknown identifiers create a new contact.</p>'+
+      '</div><h3>Identity resolution</h3><p>Exact normalized email is resolved first, followed by mobile. Shared identifiers with conflicting names are reviewed; compatible aliases can merge. Name and city alone never trigger a merge.</p>'+
       table(['Result','Rows'],Object.entries(audit.counts))+'<h3>Review queue</h3>'+
       table(['Source','Original ID','Reason'],audit.review.map(e=>[esc(e.reason),esc(e.key), 'Open']));
   }
   function segmentPage() {
-    return '<h2>Segments</h2><div class="row">'+Object.keys(rules).map((name,i)=>btn(name,'CRM.preset('+i+')','alt')).join('')+'</div>'+
+    const count=serverAudience===null?'—':serverAudience.length;
+    return '<div class="crm-heading"><h2>Audience builder</h2><p class="muted">Create reusable rules and activate only customers with valid email consent.</p></div><div class="row">'+Object.keys(rules).map((name,i)=>btn(name,'CRM.preset('+i+')','alt')).join('')+'</div>'+
       '<div class="grid space">'+card('Audience rules','<label>Lifecycle rule<select onchange="CRM.rule(\'type\',this.value)">'+
-      options([['prospect','Prospect who voted'],['second','Only purchase 30–36 days ago']],criteria.type)+
+      options([['prospect','Prospect who voted'],['second','Only purchase 30–36 days ago'],['all','All contactable customers']],criteria.type)+
       '</select></label><label>Acquisition channel<select onchange="CRM.rule(\'channel\',this.value)">'+
       options([['','All channels'],...channels.map(c=>[c,c])],criteria.channel)+
-      '</select></label><p>Every email audience requires a usable address and current permission.</p>')+
-      card('Eligible audience','<div class="metric">'+people().length+'</div><p>Contactable customers on '+asOf+'</p>'+
-      btn('Download audience CSV','CRM.exportAudience()')+'<form class="space" onsubmit="CRM.saveRule(event)"><label>Save as<input name="name" required maxlength="70"></label><button>Save rule</button></form>'+
+      '</select></label><label>Minimum purchases<input type="number" min="0" max="1000" value="'+Number(criteria.minOrders||0)+'" onchange="CRM.rule(\'minOrders\',this.value)"></label><label>Minimum net spend (€)<input type="number" min="0" max="100000" value="'+Number(criteria.minSpend||0)+'" onchange="CRM.rule(\'minSpend\',this.value)"></label><p class="muted">Consent and usable email are mandatory server-side filters.</p>')+
+      card('Eligible audience','<div class="metric">'+count+'</div><p class="muted">'+esc(segmentMessage||'Checking server…')+'</p>'+
+      (serverAudience!==null?btn('Download verified audience CSV','CRM.exportAudience()'):'<button disabled>Download audience CSV</button>')+'<form class="space" onsubmit="CRM.saveRule(event)"><label>Save rule in Supabase<input name="name" required maxlength="70" placeholder="e.g. December prospects"></label><button>Save rule</button></form>'+
       (Object.keys(saved).length?'<label>Reopen saved rule<select onchange="CRM.restore(this.value)">'+
-      options([['','Select a rule'],...Object.keys(saved).map(n=>[n,n])],'')+'</select></label>':''))+'</div>'+
-      card('Second Visit journey','<p>Trigger at day 30 after the first valid order. Exclude customers who already returned or lack email reachability. Assign a stable 20% holdout using the contact ID. Compare second purchase rates over the next 30 days.</p>'+
-      (criteria.type==='second'?table(['Contact','Assignment'],people().map(p=>[label(p.id),p.id%5===0?'Control':'Treatment'])):''));
+      options([['','Select a rule'],...Object.entries(saved).map(([id,r])=>[id,r.name])],'')+'</select></label>':'<p class="muted">No saved rules yet.</p>'))+'</div>'+
+      card('Second Visit journey','<p>Trigger at day 30 after the first valid order. Exclude customers who already returned or lack email reachability. A deterministic ID-based holdout targets 20%; compare second purchase rates over the next 30 days. This demo uses a 30–36 day monitoring window.</p>'+
+      (criteria.type==='second'&&serverAudience?table(['Contact','Assignment'],serverAudience.map(p=>[label(p.contact_id),esc(p.assignment)])):''))+
+      (serverAudience?'<h3 class="space">Audience preview</h3>'+table(['Contact','Name','Email'],serverAudience.map(p=>[label(p.contact_id),esc(p.name),esc(p.email)])):'');
   }
+  function identityPage(){
+    const steps=[['1 · Exact email','Normalize case and spaces; compatible unique email links the row. Shared email with contradictory names enters review.'],['2 · Exact mobile','Match rows without usable email to a unique normalized mobile. Ambiguous matches enter review.'],['3 · Compatible aliases','Same mobile with compatible name and different emails can merge; the losing CRM ID remains linked to the survivor.'],['4 · Name and city','Review-only signal. No automatic merge.'],['5 · No match','Create a distinct contact; keep the raw source ID and resolution method.']];
+    const merges=dataset.contacts.filter(c=>c.mergedInto);
+    return '<h2>Identity Resolution</h2><p>One person, one permanent CRM ID. Source records and match reasons remain traceable.</p><div class="grid">'+steps.map(([a,b])=>card(a,b)).join('')+'</div><h3 class="space">Resolution results</h3>'+table(['Method','Linked source rows'],Object.entries(audit.counts))+'<h3 class="space">Merge history</h3>'+table(['Retired ID','Surviving ID'],merges.map(c=>[label(c.id),label(c.mergedInto)]))+'<h3 class="space">Review queue</h3>'+table(['Reason','Reference','Status'],audit.review.map(e=>[esc(e.reason),esc(e.key),'Open']))+btn('Open Ana’s example','CRM.select('+anaId+')');
+  }
+  function overviewPage(){
+    const lifecycle=['Prospect','Customer','Repeat','Lapsed'].map(stage=>[stage,contacts.filter(p=>p.stage===stage).length]);
+    return '<div class="crm-heading"><div class="eyebrow">CINELOOP · BUSINESS INTELLIGENCE</div><h2>Executive overview</h2><p>Academic dataset · '+asOf+' · '+esc(window.cineloopSource)+'</p></div><div class="grid kpi-grid">'+card('Unique contacts','<div class="metric">'+contacts.length+'</div>')+card('Source interactions','<div class="metric">'+dataset.rows.length+'</div>')+card('Tickets sold','<div class="metric">'+tickets+'</div>')+card('Net ticket revenue','<div class="metric">'+money(contacts.reduce((n,p)=>n+p.value,0))+'</div>')+'</div><div class="grid space">'+card('Customer lifecycle',bars(lifecycle,contacts.length))+card('Acquisition channels',bars(channels.map(c=>[c,contacts.filter(p=>p.channel===c).length]),contacts.length))+'</div><div class="grid">'+card('Identity and data quality',btn('Review identity',"go(\'business\',\'Identity Resolution\')"))+card('Activate audiences',btn('Build an audience',"go(\'business\',\'Segments\')"))+card('Commercial performance',btn('Sales & acquisition',"go(\'business\',\'Sales & Acquisition\')"))+'</div><p class="muted">Customer View and guided demo use a separate interactive simulation.</p>';
+  }
+  function bars(items,total){return items.map(([name,n])=>'<div class="chart-row"><div class="row"><span>'+esc(name)+'</span><strong>'+n+'</strong></div><div class="bar"><i style="width:'+Math.min(100,total?100*n/total:0)+'%"></i></div></div>').join('');}
   function salesPage() {
-    const cohorts = channels.map(channel => {
+    const selected=contacts.filter(p=>!salesChannel||p.channel===salesChannel);
+    const periodStart=salesPeriod==='all'?'':new Date(Date.parse(asOf)-Number(salesPeriod)*86400000+86400000).toISOString().slice(0,10);
+    const filtered=selected.flatMap(p=>p.purchases).filter(o=>!periodStart||o.date>=periodStart);
+    const sold=filtered.reduce((n,o)=>n+o.tickets,0);
+    const monthly={}; filtered.forEach(o=>monthly[o.date.slice(0,7)]=(monthly[o.date.slice(0,7)]||0)+o.tickets);
+    const cohorts = channels.filter(c=>!salesChannel||c===salesChannel).map(channel => {
       const members = contacts.filter(p=>p.channel===channel && p.signupDate && elapsed(p.signupDate)>=30 &&
         !p.purchases.some(order=>order.date<p.signupDate));
       const converted = members.filter(p=>p.purchases.some(order=>elapsed(p.signupDate)-elapsed(order.date)<=30)).length;
       return [channel,members.length,converted,members.length?(100*converted/members.length).toFixed(1)+'%':'—'];
     });
-    const first = orders.map(p=>p.date).sort()[0];
-    return '<h2>Sales &amp; Acquisition</h2><p>Valid orders exclude fully refunded purchases. Demo sales period '+first+' to '+asOf+'.</p><div class="grid">'+
-      card('Tickets sold',tickets)+card('Valid orders',orders.length)+card('Average tickets per order',(tickets/orders.length).toFixed(2))+
-      card('Average daily tickets',(tickets/(elapsed(first)+1)).toFixed(2))+
-      card('Net ticket revenue',money(orders.reduce((sum,p)=>sum+p.gross-p.refunded,0)))+'</div>'+
-      '<h3>First purchase within 30 days of club enrolment</h3><p>Includes mature cohorts without prior purchases. Acquisition channel is recorded at enrolment.</p>'+
+    const first = periodStart||filtered.map(p=>p.date).sort()[0]||asOf;
+    return '<h2>Sales &amp; Acquisition</h2><p>Confirmed orders only. Sales period '+first+' to '+asOf+'.</p><div class="row filter-row"><label>Acquisition channel<select onchange="CRM.salesFilter(\'channel\',this.value)">'+options([['','All channels'],...channels.map(c=>[c,c])],salesChannel)+'</select></label><label>Sales period<select onchange="CRM.salesFilter(\'period\',this.value)">'+options([['all','All history'],['365','Last 365 days'],['90','Last 90 days'],['30','Last 30 days']],salesPeriod)+'</select></label></div><div class="grid kpi-grid">'+
+      card('Tickets sold','<div class="metric">'+sold+'</div>')+card('Valid orders','<div class="metric">'+filtered.length+'</div>')+card('Average tickets per order',filtered.length?(sold/filtered.length).toFixed(2):'—')+
+      card('Average daily tickets',(sold/(elapsed(first)+1)).toFixed(2))+
+      card('Net ticket revenue',money(filtered.reduce((sum,p)=>sum+p.gross-p.refunded,0)))+'</div>'+
+      '<div class="card space"><h3>Tickets sold by month</h3>'+bars(Object.entries(monthly).sort(),Math.max(1,...Object.values(monthly)))+'</div><h3>First purchase within 30 days of club enrolment</h3><p>Includes mature cohorts without prior purchases. Acquisition channel is recorded at enrolment.</p>'+
       table(['Acquisition channel','Eligible enrolments','First buyers','Conversion'],cohorts);
   }
   return {
-    routes:['Customer Database','Customer 360','Segments','Data Quality','Sales & Acquisition'],
+    routes:['Overview','Identity Resolution','Customer Database','Customer 360','Segments','Data Quality','Sales & Acquisition'],
     open(page) {
-      return ({'Customer Database':contactsPage,'Customer 360':detailPage,Segments:segmentPage,
+      if(page==='Segments'&&serverAudience===null&&!segmentMessage) queueMicrotask(refreshAudience);
+      return ({'Overview':overviewPage,'Identity Resolution':identityPage,'Customer Database':contactsPage,'Customer 360':detailPage,Segments:segmentPage,
         'Data Quality':qualityPage,'Sales & Acquisition':salesPage})[page]();
     },
     select(id) { selectedId=id; go('business','Customer 360'); },
     search(event) {event.preventDefault(); queryText=String(new FormData(event.target).get('query')).trim(); offset=0; render();},
     paginate(delta) {offset+=delta; render();},
-    rule(key,value) {criteria[key]=value; render();},
-    preset(index) {criteria={...Object.values(rules)[index]}; render();},
-    saveRule(event) {
+    rule(key,value) {criteria[key]=value; refreshAudience();},
+    salesFilter(key,value){if(key==='channel')salesChannel=value;else salesPeriod=value;render();},
+    preset(index) {criteria={...Object.values(rules)[index],minOrders:0,minSpend:0}; refreshAudience();},
+    async saveRule(event) {
       event.preventDefault();
       const name=String(new FormData(event.target).get('name')).trim();
-      if (!name) return;
-      saved={...saved,[name]:{...criteria}};
-      localStorage.setItem('cineloop-rules',JSON.stringify(saved));
-      render();
+      if(!name)return;
+      try {await api('rules',{}, {name,criteria}); const list=await api('rules'); saved=Object.fromEntries(list.map(x=>[x.segment_id,{name:x.name,criteria:x.criteria}])); toast('Rule saved in Supabase'); render();}
+      catch {toast('Unable to save rule. Try again.');}
     },
-    restore(name) {if (Object.hasOwn(saved,name)) {criteria={...saved[name]}; render();}},
-    exportAudience() {
-      const csv=['contact_id,email',...people().map(p=>label(p.id)+','+p.email)].join('\r\n');
-      const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-      const link=document.createElement('a'); link.href=url; link.download='cineloop-audience.csv';
-      link.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+    restore(id) {if(Object.hasOwn(saved,id)){criteria={...saved[id].criteria};refreshAudience();}},
+    async exportAudience() {
+      try{
+        const current=await api('audience',criteria);
+        serverAudience=current; render();
+        const csv=['contact_id,email',...current.map(p=>label(p.contact_id)+','+p.email)].join('\r\n');
+        const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+        const link=document.createElement('a'); link.href=url; link.download='cineloop-audience.csv'; link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+      }catch{toast('Export blocked: could not verify consent.');}
     },
+    initialize,
     verify() {return {contacts, audit, sources, cohorts:Object.values(rules).map(rule=>{
       criteria={...rule}; const size=people().length; criteria={...rules['Interested Prospects']}; return size;
     })};}
