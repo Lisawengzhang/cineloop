@@ -1,0 +1,4 @@
+-- Restrict Data API access to the server role. RLS remains enabled.
+grant usage on schema public to service_role; grant select on public.contact, public.contact_source_link, public.interaction, public.source_club, public.source_bookings, public.source_votes, public.review_queue to service_role;
+-- Backfill the acquisition channel from the earliest linked club signup.
+update public.contact c set signup_channel = s.signup_channel from (select distinct on (l.contact_id) l.contact_id, sc.signup_channel from public.contact_source_link l join public.source_club sc on sc.member_id=l.source_row_id join public.interaction i on i.source_name=l.source_name and i.source_row_id=l.source_row_id where l.source_name='club' and nullif(trim(sc.signup_channel),'') is not null order by l.contact_id,i.occurred_at,l.source_row_id) s where c.contact_id=s.contact_id and c.merged_into is null;
