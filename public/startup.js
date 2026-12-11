@@ -21,6 +21,7 @@ try {
     window.cineloopSource='Bundled preview';
   }
   await script('./analytics.js');
+  await script('./demo-model.js');
   await script('./crm.js');
   await script('./app.js');
   CRM.initialize();
