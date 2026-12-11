@@ -20,6 +20,7 @@ try {
     window.cineloopDataset=await load('./crm-data.json');
     window.cineloopSource='Bundled preview';
   }
+  await script('./analytics.js');
   await script('./crm.js');
   await script('./app.js');
   CRM.initialize();

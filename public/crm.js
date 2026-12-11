@@ -67,7 +67,7 @@ const CRM = (() => {
   const money = n => new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'}).format(n);
   const label = id => 'CL-' + String(id).padStart(4,'0');
   const table = (heads,rows) => '<div class="card tablewrap"><table aria-label="CRM data table"><thead><tr>' +
-    heads.map(h=>'<th>'+esc(h)+'</th>').join('') + '</tr></thead><tbody>' +
+    heads.map(h=>'<th scope="col">'+esc(h)+'</th>').join('') + '</tr></thead><tbody>' +
     rows.map(row=>'<tr>'+row.map(value=>'<td>'+value+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
   const people = () => contacts.filter(p => p.reachable && p.purchases.length>=Number(criteria.minOrders||0) && p.value>=Number(criteria.minSpend||0) && (!criteria.channel || p.channel === criteria.channel) &&
     (criteria.type === 'prospect' ? p.stage === 'Prospect' && p.votes.length :
@@ -108,7 +108,7 @@ const CRM = (() => {
     ];
     return '<h2>Data Quality</h2><p>Snapshot as of '+asOf+'. '+(quality?'Verified SQL results from Supabase.':'Computed from loaded records.')+' Original source records stay intact.</p><div class="grid">'+
       measures.map(([title,n,d])=>card(title,'<div class="metric">'+n+' / '+d+'</div><p>'+(100*n/d).toFixed(1)+'%</p>')).join('')+
-      '</div><h3>Identity resolution</h3><p>Exact normalized email is resolved first, followed by mobile. Shared identifiers with conflicting names are reviewed; compatible aliases can merge. Name and city alone never trigger a merge.</p>'+
+      '</div>'+Analytics.quality(contacts,measures,asOf,!!quality)+'<h3>Identity resolution</h3><p>Exact normalized email is resolved first, followed by mobile. Shared identifiers with conflicting names are reviewed; compatible aliases can merge. Name and city alone never trigger a merge.</p>'+
       table(['Result','Rows'],Object.entries(audit.counts))+'<h3>Review queue</h3>'+
       table(['Reason','Reference','Details'],audit.review.map((e,i)=>[esc(e.reason),esc(e.key),btn('Inspect','CRM.review('+i+')','small alt')]));
   }
@@ -143,7 +143,8 @@ const CRM = (() => {
     const lifecycle=['Prospect','Customer','Repeat','Lapsed'].map(stage=>[stage,contacts.filter(p=>p.stage===stage).length]);
     return '<div class="crm-heading"><div class="eyebrow">CINELOOP · BUSINESS INTELLIGENCE</div><h2>Executive overview</h2><p>Academic dataset · '+asOf+' · '+esc(window.cineloopSource)+'</p></div><div class="grid kpi-grid">'+card('Unique contacts','<div class="metric">'+contacts.length+'</div>')+card('Source interactions','<div class="metric">'+dataset.rows.length+'</div>')+card('Tickets sold','<div class="metric">'+tickets+'</div>')+card('Net ticket revenue','<div class="metric">'+money(contacts.reduce((n,p)=>n+p.value,0))+'</div>')+'</div><div class="grid space">'+card('Customer lifecycle',bars(lifecycle,contacts.length))+card('Acquisition channels',bars(channels.map(c=>[c,contacts.filter(p=>p.channel===c).length]),contacts.length)+'<p class="muted">Unknown: '+contacts.filter(p=>p.channel==='Unknown').length+' / '+contacts.length+' contacts. Only club enrolment records identify acquisition; missing attribution is not redistributed.</p>')+'</div><div class="grid">'+card('Identity and data quality',btn('Review identity',"go(\'business\',\'Identity Resolution\')"))+card('Activate audiences',btn('Build an audience',"go(\'business\',\'Segments\')"))+card('Commercial performance',btn('Sales & acquisition',"go(\'business\',\'Sales & Acquisition\')"))+'</div><p class="muted">Customer View and guided demo use a separate interactive simulation.</p>';
   }
-  function bars(items,total){return items.map(([name,n])=>'<div class="chart-row"><div class="row"><span>'+esc(name)+'</span><strong>'+n+'</strong></div><div class="bar"><i style="width:'+Math.min(100,total?100*n/total:0)+'%"></i></div></div>').join('');}
+  function oldBars(items,total){return items.map(([name,n])=>'<div class="chart-row"><div class="row"><span>'+esc(name)+'</span><strong>'+n+'</strong></div><div class="bar"><i style="width:'+Math.min(100,total?100*n/total:0)+'%"></i></div></div>').join('');}
+  function bars(items,total){return Analytics.chart('Distribution',items,'Contacts');}
   function timeChart(monthly){
     const keys=Object.keys(monthly).sort(); if(!keys.length)return '<p>No confirmed sales in this period.</p>';
     const start=new Date(keys[0]+'-01T00:00:00Z'),end=keys.at(-1),months=[];
@@ -169,7 +170,7 @@ const CRM = (() => {
       card('Average daily tickets',(sold/(elapsed(first)+1)).toFixed(2))+
       card('Net ticket revenue',money(filtered.reduce((sum,p)=>sum+p.gross-p.refunded,0)))+'</div>'+
       '<div class="card space"><h3>Tickets sold by month</h3>'+timeChart(monthly)+'</div><h3>First purchase within 30 days of club enrolment</h3><p>Includes mature cohorts without prior purchases. Acquisition channel is recorded at enrolment.</p>'+
-      table(['Acquisition channel','Eligible enrolments','First buyers','Conversion'],cohorts)+'<p class="insight">A zero conversion rate means no qualifying first purchase in the 30-day window, not that the channel is ineffective. Small synthetic cohorts are not representative; compare volume and attribution coverage before investing.</p>'+card('Acquisition funnel',bars([['Eligible enrolments',cohorts.reduce((n,c)=>n+c[1],0)],['First buyers ≤30 days',cohorts.reduce((n,c)=>n+c[2],0)]],cohorts.reduce((n,c)=>n+c[1],0)));
+      table(['Acquisition channel','Eligible enrolments','First buyers','Conversion'],cohorts)+'<p class="insight">A zero conversion rate means no qualifying first purchase in the 30-day window, not that the channel is ineffective. Small synthetic cohorts are not representative; compare volume and attribution coverage before investing.</p>'+card('Acquisition funnel',bars([['Eligible enrolments',cohorts.reduce((n,c)=>n+c[1],0)],['First buyers ≤30 days',cohorts.reduce((n,c)=>n+c[2],0)]],cohorts.reduce((n,c)=>n+c[1],0)))+Analytics.academic(selected,asOf);
   }
   return {
     routes:['Overview','Film Demand Intelligence','Identity Resolution','Customer Database','Customer 360','Segments','Data Quality','Sales & Acquisition'],
