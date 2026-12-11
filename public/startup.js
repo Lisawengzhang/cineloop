@@ -19,8 +19,6 @@ try {
   } catch {
     window.cineloopDataset=await load('./crm-data.json');
     window.cineloopSource='Bundled preview';
-    await script('./demo-fallback.js');
-    window.cineloopDataset.engagement=window.cineloopFallbackProfiles;
   }
   await script('./crm.js');
   await script('./app.js');

@@ -6,7 +6,9 @@ erDiagram
   CONTACT ||--o{ CONTACT_SOURCE_LINK : resolves
   CONTACT ||--o{ INTERACTION : records
   CONTACT ||--o{ CONSENT_EVENT : controls
-  CONTACT_SOURCE_LINK }o--|| SOURCE_RECORD : references
+  CONTACT_SOURCE_LINK }o--|| SOURCE_CLUB : club_reference
+  CONTACT_SOURCE_LINK }o--|| SOURCE_BOOKINGS : booking_reference
+  CONTACT_SOURCE_LINK }o--|| SOURCE_VOTES : vote_reference
   CONTACT ||--o{ CONTACT : merged_into
   SEGMENT {
     bigint segment_id PK

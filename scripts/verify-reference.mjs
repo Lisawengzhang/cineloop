@@ -66,7 +66,7 @@ for (const [email, rs] of groups) {
     const byName = new Map();
     for (const r of rs) { if (!r.name) throw new Error('fila sin nombre en grupo en conflicto: ' + r.key); if (!byName.has(r.name)) byName.set(r.name, []); byName.get(r.name).push(r); }
     for (const [, g] of byName) { const c = newContact(); c.queued = true; g.forEach((r) => attach(c, r, 'q_shared_email')); }
-    review.push({ reason: 'shared_email', key: email });
+    review.push({ reason: 'shared_email', key: email, candidates:rs.map(r=>r.created), evidence:rs });
   }
 }
 // Paso 2: sin email, con móvil
@@ -75,7 +75,7 @@ for (const r of ordered) {
   const cands = contacts.filter((c) => c.phones.has(r.phone));
   if (cands.length === 1) attach(cands[0], r, 'p2_phone');
   else if (cands.length === 0) attach(newContact(), r, 'p2_phone');
-  else { const c = newContact(); c.queued = true; c.rows.push(r); r.created = c; r.label = 'q_ambiguous_phone'; review.push({ reason: 'ambiguous_phone', key: r.key }); }
+  else { const c = newContact(); c.queued = true; c.rows.push(r); r.created = c; r.label = 'q_ambiguous_phone'; review.push({ reason: 'ambiguous_phone', key: r.key, candidates:[c,...cands], evidence:[r,...cands.flatMap(x=>x.rows)] }); }
 }
 // Paso 3: mismo móvil, emails distintos
 const phoneMap = new Map();
@@ -87,7 +87,7 @@ for (const [phone, cs] of [...phoneMap].sort()) {
   if (names.size <= 1) {
     const win = live.reduce((a, b) => (a.id < b.id ? a : b));
     for (const c of live) if (c !== win) { c.mergedInto = win; c.rows.forEach((r) => (r.label = 'p3_phone_diff_email')); }
-  } else review.push({ reason: 'shared_phone_incompatible_names', key: phone });
+  } else review.push({ reason: 'shared_phone_incompatible_names', key: phone, candidates:live, evidence:live.flatMap(c=>c.rows) });
 }
 // Paso 4: mismo nombre y ciudad, sin identificadores comunes -> revisión
 const nc = new Map();
@@ -95,7 +95,7 @@ for (const c of contacts) if (!c.mergedInto && !c.queued && c.names.size === 1 &
 for (const [k, cs] of nc) {
   if (cs.length < 2) continue;
   const share = cs.some((a, i) => cs.some((b, j) => i < j && ((a.email && a.email === b.email) || [...a.phones].some((p) => b.phones.has(p)))));
-  if (!share) review.push({ reason: 'name_city_only', key: k });
+  if (!share) review.push({ reason: 'name_city_only', key: k, candidates:cs, evidence:cs.flatMap(c=>c.rows) });
 }
 // Paso 5: sin clave utilizable
 for (const r of ordered) if (!r.label) attach(newContact(), r, 'p5_unique');
@@ -178,18 +178,21 @@ if (process.argv.includes('--write-derived')) { exp.derived_by_reference = deriv
 console.log(fails ? `\n${fails} comprobaciones FALLAN` : '\nTodas las comprobaciones pasan');
 
 if (process.argv.includes('--export') && !fails) {
+  const cleanDisplay = value => String(value||'').trim().replace(/\s+/g,' ').toLocaleLowerCase('es').replace(/(^|[\s-])\p{L}/gu,m=>m.toLocaleUpperCase('es'));
+  const rawName = r => r.file === 'club' ? club.recs.find(x=>x.member_id===r.id).full_name : r.file === 'bookings' ? bookings.recs.find(x=>x.booking_id===r.id).customer_name : null;
+  const score = method => ({p1_email:1,p2_phone:.9,p3_phone_diff_email:.7})[method]??null;
   const snapshot = {
-    asOf: AS_OF, duplicates: club.dup + bookings.dup + votes.dup, review,
+    asOf: AS_OF, duplicates: club.dup + bookings.dup + votes.dup, review:review.map(r=>({reason:r.reason,key:r.key,contacts:[...new Set(r.candidates.map(c=>root(c).id))],rows:[...new Set(r.evidence.map(x=>x.key))]})),
     contacts: contacts.map(c => ({
       id:c.id, email:c.email, mobile:[...c.phones][0] || null,
-      name:c.rows.map(r => r.file === 'club' ? club.recs.find(x=>x.member_id===r.id).full_name :
-        r.file === 'bookings' ? bookings.recs.find(x=>x.booking_id===r.id).customer_name : null).find(Boolean) || null,
+      name:cleanDisplay((D.get(c)?.rows||c.rows).filter(r=>r.name).map(rawName).find(Boolean))||'Unnamed prospect',
       city:[...c.cities][0] || null, mergedInto:c.mergedInto?.id || null,
-      channel:D.get(c.id)?.rows.find(r=>r.file==='club') ? club.recs.find(x=>x.member_id===D.get(c.id).rows.find(r=>r.file==='club').id).signup_channel : null
+      consent:D.get(c)?.consent??false,
+      channel:(()=>{const r=(D.get(c)?.rows||c.rows).filter(r=>r.file==='club'&&r.date&&club.recs.find(x=>x.member_id===r.id)?.signup_channel?.trim()).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id))[0];return (r&&club.recs.find(x=>x.member_id===r.id)?.signup_channel?.trim())||'Unknown'})()
     })),
     rows:ordered.map(r => ({
       source:r.file, id:r.id, contactId:root(r.created).id, viaId:r.created.mergedInto ? r.created.id : null,
-      method:r.label, date:r.date, consent:r.cstatus, consentDate:r.cdate
+      method:r.label, score:score(r.label), date:r.date, consent:r.cstatus, consentDate:r.cdate
     })),
     sources:{club:club.recs,bookings:bookings.recs,votes:votes.recs}
   };
