@@ -137,7 +137,7 @@ const CRM = (() => {
     const groups=new Map();
     for(const p of contacts)for(const vote of p.votes){const title=vote.film||'Unknown';if(!groups.has(title))groups.set(title,new Set());groups.get(title).add(p.id);}
     const rows=[...groups.entries()].map(([title,ids])=>[title,ids.size,[...ids].filter(id=>byId.get(id).reachable).length]).sort((a,b)=>b[1]-a[1]);
-    return '<h2>Film Demand Intelligence</h2><p>Unique voters by title in the academic Supabase dataset. Reachable counts use the current loaded email permission.</p>'+table(['Film','Unique voters','Contactable voters'],rows.map(r=>[esc(r[0]),r[1],r[2]]))+'<p class="muted">For the larger illustrative audience, use Poll Management or Audience Builder (Demo local).</p>';
+    return '<h2>Film Demand Intelligence</h2><p>Unique voters by title in the academic Supabase dataset. Reachable counts use the current loaded email permission.</p>'+table(['Film','Unique voters','Contactable voters'],rows.map(r=>['<div class="film-table-title">'+(typeof posterImage==='function'?posterImage(r[0],'poster-thumb'):'')+'<span>'+esc(r[0])+'</span></div>',r[1],r[2]]))+'<p class="muted">For the larger illustrative audience, use Poll Management or Audience Builder (Demo local).</p>';
   }
   function overviewPage(){
     const lifecycle=['Prospect','Customer','Repeat','Lapsed'].map(stage=>[stage,contacts.filter(p=>p.stage===stage).length]);
