@@ -181,11 +181,13 @@ if (process.argv.includes('--export') && !fails) {
   const cleanDisplay = value => String(value||'').trim().replace(/\s+/g,' ').toLocaleLowerCase('es').replace(/(^|[\s-])\p{L}/gu,m=>m.toLocaleUpperCase('es'));
   const rawName = r => r.file === 'club' ? club.recs.find(x=>x.member_id===r.id).full_name : r.file === 'bookings' ? bookings.recs.find(x=>x.booking_id===r.id).customer_name : null;
   const score = method => ({p1_email:1,p2_phone:.9,p3_phone_diff_email:.7})[method]??null;
+  // Synthetic display aliases for unresolved names; never used for resolution.
+  const aliasName=c=>{const local=(c.email||'').split('@')[0].split(/[._-]/).filter(x=>/^[a-záéíóúñ]+$/i.test(x));if(local.length>=2)return cleanDisplay(local.slice(0,2).join(' '))+' (alias)';const first=['Lucía','Daniel','Clara','Álvaro','Elena','Pablo','Marta','Nicolás','Inés','Hugo','Paula','Mateo'],last=['García','Martín','Santos','Ruiz','Herrera','Romero','Navarro','Vega','Molina','Castro','López','Rivas'];return first[c.id%first.length]+' '+last[Math.floor(c.id/first.length)%last.length]+' (alias)'};
   const snapshot = {
     asOf: AS_OF, duplicates: club.dup + bookings.dup + votes.dup, review:review.map(r=>({reason:r.reason,key:r.key,contacts:[...new Set(r.candidates.map(c=>root(c).id))],rows:[...new Set(r.evidence.map(x=>x.key))]})),
     contacts: contacts.map(c => ({
       id:c.id, email:c.email, mobile:[...c.phones][0] || null,
-      name:cleanDisplay((D.get(c)?.rows||c.rows).filter(r=>r.name).map(rawName).find(Boolean))||'Unnamed prospect',
+      name:cleanDisplay((D.get(c)?.rows||c.rows).filter(r=>r.name).map(rawName).find(Boolean))||aliasName(c),
       city:[...c.cities][0] || null, mergedInto:c.mergedInto?.id || null,
       consent:D.get(c)?.consent??false,
       channel:(()=>{const r=(D.get(c)?.rows||c.rows).filter(r=>r.file==='club'&&r.date&&club.recs.find(x=>x.member_id===r.id)?.signup_channel?.trim()).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id))[0];return (r&&club.recs.find(x=>x.member_id===r.id)?.signup_channel?.trim())||'Unknown'})()

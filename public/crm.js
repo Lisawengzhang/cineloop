@@ -7,7 +7,7 @@ const CRM = (() => {
   const raw = Object.fromEntries(Object.entries(sources).map(([source,rows])=>[
     source,new Map(rows.map(row=>[row[keys[source]],row]))
   ]));
-  const displayName = name => !name||/^\s*[+()0-9 -]{7,}\s*$/.test(name)?'Unnamed prospect':name.trim().toLocaleLowerCase('es').replace(/(^|[\s-])\p{L}/gu,m=>m.toLocaleUpperCase('es'));
+  const displayName = name => !name||/^\s*[+()0-9 -]{7,}\s*$/.test(name)?'Name unavailable':name.trim().toLocaleLowerCase('es').replace(/(^|[\s-])\p{L}/gu,m=>m.toLocaleUpperCase('es'));
   const contacts = dataset.contacts.filter(c=>!c.mergedInto).map(c=>({
     ...c,name:displayName(c.name),email:c.email||'',channel:c.channel||'Unknown',
     events:[],consent:c.consent??false

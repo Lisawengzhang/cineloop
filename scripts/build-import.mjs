@@ -44,7 +44,7 @@ publicData.engagement=engagement;
 const demoSQL=fs.readFileSync(new URL('../supabase/demo_expansion.sql',import.meta.url),'utf8');
 const marker='insert into public.demo_engagement_profile(profile_id,profile)';
 const prefix=demoSQL.slice(0,demoSQL.indexOf(marker)),suffix=demoSQL.slice(demoSQL.indexOf('-- Isolate saved segment'));
-fs.writeFileSync(new URL('../supabase/demo_expansion.sql',import.meta.url),prefix+marker+' values\n'+engagement.map(c=>'('+c.id+','+quote(JSON.stringify(c))+'::jsonb)').join(',\n')+'\non conflict(profile_id) do nothing;\n'+suffix);
+fs.writeFileSync(new URL('../supabase/demo_expansion.sql',import.meta.url),prefix+marker+' values\n'+engagement.map(c=>'('+c.id+','+quote(JSON.stringify(c))+'::jsonb)').join(',\n')+'\non conflict(profile_id) do update set profile=excluded.profile;\n'+suffix);
 
 fs.writeFileSync(new URL('../public/crm-data.json',import.meta.url),JSON.stringify(publicData));
 const updates=['begin;',...data.contacts.map(c=>'update contact set name='+quote(c.name)+',signup_channel='+quote(c.channel)+' where contact_id='+c.id+';'),...data.review.map(r=>'update review_queue set contact_ids='+quote('{'+r.contacts.join(',')+'}')+',source_rows='+quote('{'+r.rows.join(',')+'}')+' where reason='+quote(r.reason)+' and item_key='+quote(r.key)+';'),"update contact_source_link set match_score=case match_method when 'p1_email' then 1 when 'p2_phone' then .9 when 'p3_phone_diff_email' then .7 else null end;",'commit;'];
