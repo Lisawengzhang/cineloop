@@ -6,7 +6,7 @@ Aliases in the CRM (same film, one file only): **Amelie = Amélie** (`amelie.jpg
 
 ## Mapping
 
-| Film | Year | Local file | Size (px) | File size | Source |
+| Film | Year | Archivo original (fuente) | Size (px) | File size | Source |
 |---|---|---|---|---|---|
 | La La Land | 2016 | `la-la-land.jpg` | 342x513 | 40 KB | https://image.tmdb.org/t/p/w342/rHPe2VX6ol7mLVr3m8fNpnFG0BL.jpg |
 | Past Lives | 2023 | `past-lives.jpg` | 1000x1500 | 266 KB | https://image.tmdb.org/t/p/original/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg |
@@ -98,7 +98,7 @@ None — all 30 films have an official poster (for the 2026 unreleased films the
 
 ## How to use in CineLoop
 
-Copy the `posters/` files into the project (e.g. `public/posters/`) and map each film title to its slug filename instead of the gradient placeholder. Suggested mapping keys: use the film title as stored in the CRM, with the aliases above pointing to the same file.
+The original JPEGs were supplied in the archive; the deployed files use the same stems with .webp in public/posters/. Copy the `posters/` files into the project (e.g. `public/posters/`) and map each film title to its slug filename instead of the gradient placeholder. Mapping keys: use the film title as stored in the CRM, with the aliases above pointing to the same file.
 
 ## Integrated web assets
 The 30 supplied images are resized to a maximum of 430 × 690 pixels and compressed as WebP for browsing. The Dune: Part Three and Avengers: Doomsday assets use the revised images provided directly by Lisa. Film title variants (including Matrix) resolve to the same asset; poster artwork is used for this educational prototype. The CRM's film IDs and datasets have not been changed.
