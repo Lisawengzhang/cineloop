@@ -17,3 +17,5 @@
 - Embudo: visitas simuladas (eventos), registros, primeros compradores y segundos compradores (perfiles únicos).
 - Demanda por ciudad y género: votos por ciudad del perfil y género de película, no aforo ni previsión de asistencias.
 - Los campos generados de frecuencia, nivel, cine preferido, fecha/canal de permiso y adquisición se añaden mediante un modelo determinista en la interfaz Demo; no se modifican los contactos académicos.
+
+La distribución ponderada de ciudades, géneros y campos de perfil se materializa también en Supabase mediante demo_profile_fields.sql; las fechas, sesiones y eventos de campañas se simulan en el navegador. Para evitar que todos los compradores sean repetidores, un subconjunto determinista del historial inicial conserva una sola compra; los nuevos eventos del usuario se preservan. Las sesiones agrupan reservas por película, ciudad y fecha y usan aforos de 48, 72, 96 o 120 plazas.
