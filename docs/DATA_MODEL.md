@@ -1,6 +1,6 @@
-# CineLoop Data Model
+# Modelo de datos CineLoop
 
-## Data model
+## Modelo de datos
 ```mermaid
 erDiagram
   CONTACT ||--o{ CONTACT_SOURCE_LINK : resolves
@@ -16,9 +16,8 @@ erDiagram
     text browser_scope
   }
 ```
-The three physical source tables are source_club, source_bookings and source_votes. The source link uses a unique pair of source_name and source_row_id. Contact IDs are permanent; a retired ID points to its surviving ID. Review cases remain separate. Interactions and consent events are derived from the source records. Segment stores the rule JSON rather than a frozen audience.
+Las tres tablas físicas de origen son source_club, source_bookings y source_votes. El vínculo usa un par único source_name y source_row_id. Los IDs de contacto son permanentes; un ID retirado apunta al superviviente. Los casos de revisión conservan las evidencias. Las interacciones y eventos de permiso se derivan de las fuentes. Segment guarda JSON de criterios, no una audiencia congelada.
 
-Identity passes: exact normalized email (shared contradictory names remain in review); unique normalized mobile for rows without email; compatible alias merges; name and city review only; a new contact if no match. Re-running the fixed dataset produces the same links and does not duplicate source keys.
+Resolución: email exacto normalizado; móvil único para filas sin email; fusión de alias compatibles; nombre y ciudad solo para revisar; contacto nuevo si no hay coincidencia. La reimportación del conjunto fijo no duplica claves. Los pesos 1, 0,9 y 0,7 son heurísticos, no probabilidades calibradas.
 
-
-The engagement demo table stores 480 separate synthetic profiles; it does not participate in the identity resolution fixture.
+La tabla demo_engagement_profile almacena 480 perfiles ficticios independientes. El modelo determinista de simulación añade atributos y eventos comerciales sin participar en la resolución académica. Véase KPI_DEFINITIONS.md.

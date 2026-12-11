@@ -46,7 +46,7 @@ const CRM = (() => {
   const rules = { 'Interested Prospects': {type:'prospect',channel:''}, 'Second Visit Opportunity': {type:'second',channel:''} };
   let criteria = {...rules['Interested Prospects'],minOrders:0,minSpend:0}, queryText = '', offset = 0, selectedId = anaId;
   let salesChannel='',salesPeriod='all';
-  let saved = {}, serverAudience = null, quality = null, requestId = 0, segmentMessage = '';
+  let saved = {}, serverAudience = null, quality = null, qualityHistory = [], requestId = 0, segmentMessage = '';
   const isLive = window.cineloopSource==='Supabase';
   async function api(action, params={}, body) {
     const query=new URLSearchParams({action,...params});
@@ -60,7 +60,7 @@ const CRM = (() => {
     render();
   }
   async function initialize(){
-    if(!isLive)return; try {const [r,q]=await Promise.all([api('rules'),api('quality')]); saved=Object.fromEntries(r.map(x=>[x.segment_id,{name:x.name,criteria:x.criteria}])); quality=q; render();}catch{}
+    if(!isLive)return; try {const [r,q]=await Promise.all([api('rules'),api('quality')]); saved=Object.fromEntries(r.map(x=>[x.segment_id,{name:x.name,criteria:x.criteria}])); quality=q; render(); try{qualityHistory=await api('quality_history');render();}catch{}}catch{}
   }
   const orders = contacts.flatMap(p => p.purchases);
   const tickets = orders.reduce((sum,p) => sum + p.tickets,0);
@@ -108,7 +108,7 @@ const CRM = (() => {
     ];
     return '<h2>Data Quality</h2><p>Snapshot as of '+asOf+'. '+(quality?'Verified SQL results from Supabase.':'Computed from loaded records.')+' Original source records stay intact.</p><div class="grid">'+
       measures.map(([title,n,d])=>card(title,'<div class="metric">'+n+' / '+d+'</div><p>'+(100*n/d).toFixed(1)+'%</p>')).join('')+
-      '</div>'+Analytics.quality(contacts,measures,asOf,!!quality)+'<h3>Identity resolution</h3><p>Exact normalized email is resolved first, followed by mobile. Shared identifiers with conflicting names are reviewed; compatible aliases can merge. Name and city alone never trigger a merge.</p>'+
+      '</div>'+Analytics.quality(contacts,measures,asOf,!!quality,qualityHistory)+'<h3>Identity resolution</h3><p>Exact normalized email is resolved first, followed by mobile. Shared identifiers with conflicting names are reviewed; compatible aliases can merge. Name and city alone never trigger a merge.</p>'+
       table(['Result','Rows'],Object.entries(audit.counts))+'<h3>Review queue</h3>'+
       table(['Reason','Reference','Details'],audit.review.map((e,i)=>[esc(e.reason),esc(e.key),btn('Inspect','CRM.review('+i+')','small alt')]));
   }
@@ -123,7 +123,7 @@ const CRM = (() => {
       card('Eligible audience','<div class="metric">'+count+'</div><p class="muted">'+esc(segmentMessage||'Checking server…')+'</p>'+
       (serverAudience!==null?btn('Download verified audience CSV','CRM.exportAudience()'):'<button disabled>Download audience CSV</button>')+'<form class="space" onsubmit="CRM.saveRule(event)"><label>Save rule in Supabase<input name="name" required maxlength="70" placeholder="e.g. December prospects"></label><button>Save rule</button></form>'+
       (Object.keys(saved).length?'<label>Reopen saved rule<select onchange="CRM.restore(this.value)">'+
-      options([['','Select a rule'],...Object.entries(saved).map(([id,r])=>[id,r.name])],'')+'</select></label>':'<p class="muted">No saved rules yet.</p>'))+'</div>'+
+      options([['','Select a rule'],...Object.entries(saved).map(([id,r])=>[id,r.name])],'')+'</select></label><div class="row">'+Object.entries(saved).map(([id,r])=>btn('Delete '+esc(r.name),'CRM.deleteRule('+Number(id)+')','alt small')).join('')+'</div>':'<p class="muted">No saved rules yet.</p>'))+'</div>'+
       card('Second Visit journey','<p>Trigger at day 30 after the first valid order. Exclude customers who already returned or lack email reachability. A deterministic ID-based holdout targets 20% in larger samples; this small fixture has 2/7 controls (28.6%) for Second Visit and 3/8 (37.5%) for Prospects; compare second purchase rates over the next 30 days. This demo uses a 30–36 day monitoring window.</p>'+
       (criteria.type==='second'&&serverAudience?table(['Contact','Assignment'],serverAudience.map(p=>[label(p.contact_id),esc(p.assignment)])):''))+
       (serverAudience?'<h3 class="space">Audience preview</h3>'+table(['Contact','Name','Email'],serverAudience.map(p=>[label(p.contact_id),esc(p.name),esc(p.email)])):'');
@@ -192,6 +192,7 @@ const CRM = (() => {
       try {await api('rules',{}, {name,criteria}); const list=await api('rules'); saved=Object.fromEntries(list.map(x=>[x.segment_id,{name:x.name,criteria:x.criteria}])); toast('Rule saved in Supabase'); render();}
       catch {toast('Unable to save rule. Try again.');}
     },
+    async deleteRule(id){if(!Object.hasOwn(saved,id)||!confirm('Delete this saved rule?'))return;try{const r=await api('rules',{}, {operation:'delete',segment_id:Number(id)});if(r.deleted!==1)throw Error('Not deleted');delete saved[id];render();toast('Rule deleted');}catch{toast('Unable to delete rule.');}},
     restore(id) {if(Object.hasOwn(saved,id)){criteria={...saved[id].criteria};refreshAudience();}},
     async exportAudience() {
       try{

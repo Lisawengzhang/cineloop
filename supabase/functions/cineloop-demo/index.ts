@@ -17,7 +17,7 @@ Deno.serve(async (req) => {
  const scope=req.headers.get('x-demo-scope'); if(!scope||!/^[a-f0-9-]{36}$/i.test(scope))return Response.json({error:'Missing browser scope'},{status:403});
  const own='&browser_scope=eq.'+encodeURIComponent(scope);
  if(req.method==='GET') return Response.json(await request('segment?select=segment_id,name,criteria&order=created_at.desc&limit=30'+own));
- const body=await req.json(); const name=String(body.name||'').trim(); const criteria=body.criteria||{};
+ const body=await req.json(); if(body.operation==='delete'){const id=Number(body.segment_id); if(!Number.isSafeInteger(id)||id<1)return Response.json({error:'Invalid rule ID'},{status:400});const removed=await request('segment?segment_id=eq.'+id+own,{method:'DELETE',headers:{Prefer:'return=representation'}});return Response.json({deleted:removed.length});} const name=String(body.name||'').trim(); const criteria=body.criteria||{};
  if(!name || name.length>70 || !valid(criteria)) return Response.json({error:'Invalid rule'},{status:400});
  const existing=await request('segment?select=segment_id&limit=30'+own);
  if(existing.length>=30) return Response.json({error:'Demo rule limit reached'},{status:409});
@@ -25,6 +25,7 @@ Deno.serve(async (req) => {
  }
  if(req.method!=='GET') return Response.json({error:'Method not allowed'},{status:405});
  if(action==='quality') return Response.json(await request('rpc/cineloop_quality',{method:'POST',body:'{}'}));
+ if(action==='quality_history'){const q=await request('rpc/cineloop_quality',{method:'POST',body:'{}'});const month=new Date().toISOString().slice(0,7)+'-01';await request('quality_monthly_snapshot?on_conflict=month',{method:'POST',headers:{Prefer:'resolution=ignore-duplicates,return=representation'},body:JSON.stringify({month,metrics:q})});return Response.json(await request('quality_monthly_snapshot?select=month,observed_at,reference_date,metrics&order=month.asc&limit=120'));}
  if(action==='audience'){
  const p=new URL(req.url).searchParams;
  const criteria={type:p.get('type'),channel:p.get('channel')||'',minOrders:Number(p.get('minOrders')||0),minSpend:Number(p.get('minSpend')||0)};
