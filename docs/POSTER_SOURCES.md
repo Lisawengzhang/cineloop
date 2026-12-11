@@ -1,43 +1,43 @@
 # CineLoop — Movie posters
 
-30 official poster images for the films used in CineLoop, to replace the generic gradient posters (`CINELOOP / FILM`). All files are JPEG, verified as real image bytes with `file`.
+30 official poster images for the films used in CineLoop, to replace the generic gradient posters (`CINELOOP / FILM`). Original supplied files are JPEG; deployed assets are WebP, verified as real image bytes with `file`.
 
-Aliases in the CRM (same film, one file only): **Amelie = Amélie** (`amelie.jpg`); **Origen = Inception** (`inception.jpg`); **El Padrino = The Godfather** (`the-godfather.jpg`); **Regreso al futuro = Back to the Future** (`back-to-the-future.jpg`).
+Aliases in the CRM (same film, one file only): **Amelie = Amélie** (`amelie.webp`); **Origen = Inception** (`inception.webp`); **El Padrino = The Godfather** (`the-godfather.webp`); **Regreso al futuro = Back to the Future** (`back-to-the-future.webp`).
 
 ## Mapping
 
-| Film | Year | Archivo original (fuente) | Size (px) | File size | Source |
+| Film | Year | Archivo desplegado (public/posters) | Size (px) | File size | Source |
 |---|---|---|---|---|---|
-| La La Land | 2016 | `la-la-land.jpg` | 342x513 | 40 KB | https://image.tmdb.org/t/p/w342/rHPe2VX6ol7mLVr3m8fNpnFG0BL.jpg |
-| Past Lives | 2023 | `past-lives.jpg` | 1000x1500 | 266 KB | https://image.tmdb.org/t/p/original/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg |
-| Interstellar | 2014 | `interstellar.jpg` | 500x750 | 101 KB | https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg |
-| Amélie | 2001 | `amelie.jpg` | 2000x3000 | 616 KB | https://image.tmdb.org/t/p/original/hmdH2A3qHlFCyu8OhUO5XzzQ09L.jpg |
-| The Grand Budapest Hotel | 2014 | `the-grand-budapest-hotel.jpg` | 500x750 | 121 KB | https://image.tmdb.org/t/p/w500/jBR4qjHn4fnZWgpgBtkKvj6QcfO.jpg |
-| Inception | 2010 | `inception.jpg` | 2000x3000 | 921 KB | https://image.tmdb.org/t/p/original/pg4Q5CGD06jdkQQTi3Yz2TSzrU6.jpg |
-| The Greatest Showman | 2017 | `the-greatest-showman.jpg` | 342x513 | 49 KB | https://image.tmdb.org/t/p/w342/rGhTu0YtwwqrhelAZcmIQ4HyUGF.jpg |
-| Barbie | 2023 | `barbie.jpg` | 807x1211 | 113 KB | https://image.tmdb.org/t/p/original/aRtwKz6yLjZDHIMn2eeRlEIYsNx.jpg |
-| Oppenheimer | 2023 | `oppenheimer.jpg` | 2000x3000 | 1496 KB | https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg |
-| Moonlight | 2016 | `moonlight.jpg` | 350x470 | 28 KB | https://movs.ge/wp-content/uploads/2026/07/qLnfEmPrDjJfPyyddLJPkXmshkp-350x470.jpg |
-| Cinema Paradiso | 1988 | `cinema-paradiso.jpg` | 1400x2100 | 429 KB | https://image.tmdb.org/t/p/original/hHwsr3t5n7VVUbPyU8VZswn0jkL.jpg |
-| Pride & Prejudice | 2005 | `pride-and-prejudice.jpg` | 500x750 | 88 KB | https://image.tmdb.org/t/p/w500/sGjIvtVvTlWnia2zfJfHz81pZ9Q.jpg |
-| Whiplash | 2014 | `whiplash.jpg` | 1400x2100 | 186 KB | https://image.tmdb.org/t/p/original/7fn624j5lj3xTme2SgiLCeuedmO.jpg |
-| Spirited Away | 2001 | `spirited-away.jpg` | 500x701 | 76 KB | https://image.tmdb.org/t/p/w500/9tqpaQfIPfnNnu4zDuDFyzlTh3I.jpg |
-| The Substance | 2024 | `the-substance.jpg` | 967x1433 | 231 KB | https://all.web.img.acsta.net/img/49/51/49513c6d4fa56e85a40705375f1a5d66.jpg |
-| The Hunger Games: Sunrise on the Reaping | 2026 | `the-hunger-games-sunrise-on-the-reaping.jpg` | 1080x1920 | 361 KB | https://img1.wsimg.com/isteam/ip/ba9873b8-ff03-4d61-8640-bdf0a5cd76f7/PM1351_US_Tsr_Pstr_1080x1920_D_UR.jpg/:/ |
-| Dune: Part Three | 2026 | `dune-part-three.jpg` | 345x500 | 13 KB | https://imgproxy-production.palace-cinemas.workers.dev/insecure/rs:fill:0:570/q:0/plain/https://storage.googleapis.com/production-cms-storage-bucket/Dune%20Part%203%20345x500.jpg |
-| Avengers: Doomsday | 2026 | `avengers-doomsday.jpg` | 320x480 | 49 KB | https://lumiere-a.akamaihd.net/v1/images/image_1b850b86.jpeg?region=0,0,540,810&width=320 |
-| The Odyssey | 2026 | `the-odyssey.jpg` | 340x480 | 25 KB | https://filmkikk.no/posters/The%20Odyssey_1784227551.jpg |
-| Spider-Man: Brand New Day | 2026 | `spider-man-brand-new-day.jpg` | 2000x3000 | 1802 KB | https://image.tmdb.org/t/p/original/bNyjsNlDlsTjn4iApLw6GsjcisP.jpg |
-| Toy Story 5 | 2026 | `toy-story-5.jpg` | 540x762 | 121 KB | https://www.kinobourbaki.ch/files/media/s540x0/cdb7e5d96c4fbe14440b7fa9bf366805/510_04_-_OV_1-Sheet_2160x3050p |
-| Project Hail Mary | 2026 | `project-hail-mary.jpg` | 500x750 | 122 KB | https://poster.gsc.com.my/2025/250628_ProjectHailMary_big.jpg |
-| Harry Potter and the Philosopher's Stone | 2001 | `harry-potter-and-the-philosophers-stone.jpg` | 1000x1500 | 348 KB | https://image.tmdb.org/t/p/original/2IugWFBUtiGZ16ntqdAnESVqybS.jpg |
-| The Lord of the Rings: The Fellowship of the Ring | 2001 | `the-lord-of-the-rings-the-fellowship-of-the-ring.jpg` | 300x450 | 46 KB | https://image.tmdb.org/t/p/w300/6rxCJP0juXsGQ567x46CcfjY8rt.jpg |
-| Twilight | 2008 | `twilight.jpg` | 300x444 | 25 KB | https://posters.movieposterdb.com/09_03/2008/1099212/l_1099212_eaaee9ee.jpg |
-| Blade Runner | 1982 | `blade-runner.jpg` | 1000x1500 | 292 KB | https://image.tmdb.org/t/p/original/8c0SxszysYN9wVtWH887nr37t0c.jpg |
-| The Godfather | 1972 | `the-godfather.jpg` | 1066x1600 | 515 KB | https://i0.wp.com/aplusposters.com/wp-content/uploads/imported/7/The-Godfather-1972-Movie-POSTER-24-X-36-INCH-Sweet-126707986017.jpg?w=1066&ssl=1 |
-| Back to the Future | 1985 | `back-to-the-future.jpg` | 867x1300 | 332 KB | https://cdn.europosters.eu/image/1300/76125.jpg |
-| The Matrix | 1999 | `the-matrix.jpg` | 2000x3000 | 1046 KB | https://image.tmdb.org/t/p/original/aOIuZAjPaRIE6CMzbazvcHuHXDc.jpg |
-| Gladiator | 2000 | `gladiator.jpg` | 1008x1500 | 410 KB | https://image.tmdb.org/t/p/original/ht9wVLllBOFddV20RMTU2zKYZkz.jpg |
+| La La Land | 2016 | `la-la-land.webp` | 342x513 | 40 KB | https://image.tmdb.org/t/p/w342/rHPe2VX6ol7mLVr3m8fNpnFG0BL.jpg |
+| Past Lives | 2023 | `past-lives.webp` | 1000x1500 | 266 KB | https://image.tmdb.org/t/p/original/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg |
+| Interstellar | 2014 | `interstellar.webp` | 500x750 | 101 KB | https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg |
+| Amélie | 2001 | `amelie.webp` | 2000x3000 | 616 KB | https://image.tmdb.org/t/p/original/hmdH2A3qHlFCyu8OhUO5XzzQ09L.jpg |
+| The Grand Budapest Hotel | 2014 | `the-grand-budapest-hotel.webp` | 500x750 | 121 KB | https://image.tmdb.org/t/p/w500/jBR4qjHn4fnZWgpgBtkKvj6QcfO.jpg |
+| Inception | 2010 | `inception.webp` | 2000x3000 | 921 KB | https://image.tmdb.org/t/p/original/pg4Q5CGD06jdkQQTi3Yz2TSzrU6.jpg |
+| The Greatest Showman | 2017 | `the-greatest-showman.webp` | 342x513 | 49 KB | https://image.tmdb.org/t/p/w342/rGhTu0YtwwqrhelAZcmIQ4HyUGF.jpg |
+| Barbie | 2023 | `barbie.webp` | 807x1211 | 113 KB | https://image.tmdb.org/t/p/original/aRtwKz6yLjZDHIMn2eeRlEIYsNx.jpg |
+| Oppenheimer | 2023 | `oppenheimer.webp` | 2000x3000 | 1496 KB | https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg |
+| Moonlight | 2016 | `moonlight.webp` | 350x470 | 28 KB | https://movs.ge/wp-content/uploads/2026/07/qLnfEmPrDjJfPyyddLJPkXmshkp-350x470.jpg |
+| Cinema Paradiso | 1988 | `cinema-paradiso.webp` | 1400x2100 | 429 KB | https://image.tmdb.org/t/p/original/hHwsr3t5n7VVUbPyU8VZswn0jkL.jpg |
+| Pride & Prejudice | 2005 | `pride-and-prejudice.webp` | 500x750 | 88 KB | https://image.tmdb.org/t/p/w500/sGjIvtVvTlWnia2zfJfHz81pZ9Q.jpg |
+| Whiplash | 2014 | `whiplash.webp` | 1400x2100 | 186 KB | https://image.tmdb.org/t/p/original/7fn624j5lj3xTme2SgiLCeuedmO.jpg |
+| Spirited Away | 2001 | `spirited-away.webp` | 500x701 | 76 KB | https://image.tmdb.org/t/p/w500/9tqpaQfIPfnNnu4zDuDFyzlTh3I.jpg |
+| The Substance | 2024 | `the-substance.webp` | 967x1433 | 231 KB | https://all.web.img.acsta.net/img/49/51/49513c6d4fa56e85a40705375f1a5d66.jpg |
+| The Hunger Games: Sunrise on the Reaping | 2026 | `the-hunger-games-sunrise-on-the-reaping.webp` | 1080x1920 | 361 KB | https://img1.wsimg.com/isteam/ip/ba9873b8-ff03-4d61-8640-bdf0a5cd76f7/PM1351_US_Tsr_Pstr_1080x1920_D_UR.jpg/:/ |
+| Dune: Part Three | 2026 | `dune-part-three.webp` | 345x500 | 13 KB | https://imgproxy-production.palace-cinemas.workers.dev/insecure/rs:fill:0:570/q:0/plain/https://storage.googleapis.com/production-cms-storage-bucket/Dune%20Part%203%20345x500.jpg |
+| Avengers: Doomsday | 2026 | `avengers-doomsday.webp` | 320x480 | 49 KB | https://lumiere-a.akamaihd.net/v1/images/image_1b850b86.jpeg?region=0,0,540,810&width=320 |
+| The Odyssey | 2026 | `the-odyssey.webp` | 340x480 | 25 KB | https://filmkikk.no/posters/The%20Odyssey_1784227551.jpg |
+| Spider-Man: Brand New Day | 2026 | `spider-man-brand-new-day.webp` | 2000x3000 | 1802 KB | https://image.tmdb.org/t/p/original/bNyjsNlDlsTjn4iApLw6GsjcisP.jpg |
+| Toy Story 5 | 2026 | `toy-story-5.webp` | 540x762 | 121 KB | https://www.kinobourbaki.ch/files/media/s540x0/cdb7e5d96c4fbe14440b7fa9bf366805/510_04_-_OV_1-Sheet_2160x3050p |
+| Project Hail Mary | 2026 | `project-hail-mary.webp` | 500x750 | 122 KB | https://poster.gsc.com.my/2025/250628_ProjectHailMary_big.jpg |
+| Harry Potter and the Philosopher's Stone | 2001 | `harry-potter-and-the-philosophers-stone.webp` | 1000x1500 | 348 KB | https://image.tmdb.org/t/p/original/2IugWFBUtiGZ16ntqdAnESVqybS.jpg |
+| The Lord of the Rings: The Fellowship of the Ring | 2001 | `the-lord-of-the-rings-the-fellowship-of-the-ring.webp` | 300x450 | 46 KB | https://image.tmdb.org/t/p/w300/6rxCJP0juXsGQ567x46CcfjY8rt.jpg |
+| Twilight | 2008 | `twilight.webp` | 300x444 | 25 KB | https://posters.movieposterdb.com/09_03/2008/1099212/l_1099212_eaaee9ee.jpg |
+| Blade Runner | 1982 | `blade-runner.webp` | 1000x1500 | 292 KB | https://image.tmdb.org/t/p/original/8c0SxszysYN9wVtWH887nr37t0c.jpg |
+| The Godfather | 1972 | `the-godfather.webp` | 1066x1600 | 515 KB | https://i0.wp.com/aplusposters.com/wp-content/uploads/imported/7/The-Godfather-1972-Movie-POSTER-24-X-36-INCH-Sweet-126707986017.jpg?w=1066&ssl=1 |
+| Back to the Future | 1985 | `back-to-the-future.webp` | 867x1300 | 332 KB | https://cdn.europosters.eu/image/1300/76125.jpg |
+| The Matrix | 1999 | `the-matrix.webp` | 2000x3000 | 1046 KB | https://image.tmdb.org/t/p/original/aOIuZAjPaRIE6CMzbazvcHuHXDc.jpg |
+| Gladiator | 2000 | `gladiator.webp` | 1008x1500 | 410 KB | https://image.tmdb.org/t/p/original/ht9wVLllBOFddV20RMTU2zKYZkz.jpg |
 
 ## Source pages
 

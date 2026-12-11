@@ -17,7 +17,7 @@ Frontend estático en Vercel, proxy de API en servidor y función Edge de Supaba
 6. Para instalaciones previas, repair_derived.sql corrige nombres, canales y evidencias sin modificar las asignaciones de identidad.
 
 ## Datos y métricas
-El selector Academic / Simulation / Compare separa la referencia académica de los 480 perfiles de simulación. Compare muestra poblaciones separadas, no suma indicadores incompatibles. La simulación se inicializa desde data/engagement.json, que incluye atributos, reservas fechadas, visitas y envíos ficticios. El modelo del navegador calcula indicadores a partir de esos registros; sus acciones no modifican las tablas académicas. Las propuestas de revisión son locales; modificar identidad compartida requiere un operador autenticado, no un visitante anónimo. Las reglas de segmentos se guardan y eliminan solo dentro del token de navegador. El historial de calidad persiste la primera observación de cada mes en Supabase cuando se utiliza la web, sin inventar meses históricos.
+El selector Academic / Simulation / Compare separa la referencia académica de los 480 perfiles de simulación. Compare muestra poblaciones separadas, no suma indicadores incompatibles. La simulación se inicializa desde data/engagement.json, que incluye atributos, reservas fechadas, visitas y envíos ficticios. El modelo del navegador calcula indicadores a partir de esos registros; sus acciones no modifican las tablas académicas. La cola admite decisiones persistentes de operadores autorizados; se registra una propuesta de fusión o descarte sin modificar las identidades académicas congeladas. La cuenta de operador se debe provisionar en Auth con app_metadata.role = cineloop_operator; no existe una cuenta configurada al cierre de esta revisión. Las reglas de segmentos se guardan y eliminan solo dentro del token de navegador. El historial de calidad persiste la primera observación de cada mes en Supabase cuando se utiliza la web, sin inventar meses históricos.
 
 ## Entrega
 - [Modelo de datos](docs/DATA_MODEL.md)
@@ -26,3 +26,5 @@ El selector Academic / Simulation / Compare separa la referencia académica de l
 - [Registro de IA](docs/AI_LOG.md)
 - [Notas y guion de entrega](docs/DELIVERY.md)
 - [Descripción de los datos](DATA_README.md)
+
+Para habilitar revisiones en una instalación nueva, aplicar supabase/operator_review.sql. El acceso requiere una cuenta de operador autorizada y no expone la clave service_role.
