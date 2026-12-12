@@ -119,9 +119,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .section{background:#16131d;color:var(--text);border-bottom:1px solid #342a3b}
 .section.dark{background:radial-gradient(ellipse at 75% 40%,#233f4a65,transparent 55%),#100e15}
 .section:nth-of-type(2){background:radial-gradient(ellipse at 90% 0%,#b5203e22,transparent 45%),#16131d}
-.section .card:nth-child(3n+1){border-top-color:#fa4a60}
-.section .card:nth-child(3n+2){border-top-color:#eeb97c}
-.section .card:nth-child(3n+3){border-top-color:#68d4db}
 .card,.dark .card{background:linear-gradient(145deg,#241f2d,#1b1923);color:var(--text);border:1px solid var(--line);border-radius:11px;box-shadow:0 8px 30px #0002}
 aside{color:#d6cbd7}
 aside .eyebrow{color:var(--amber)}
@@ -222,7 +219,6 @@ button.alt:hover{border-color:#d4b37b}
 .card p{color:var(--muted)}
 .section,.section.dark{background:#141112;color:var(--text);border-color:#3b2c29}
 .section .card{border-top:1px solid #886c50}
-.section .card:nth-child(n){border-top-color:#886c50}
 .layout{background:#141112}
 aside{background:#121011;border-right:1px solid #3f3430}
 aside button{border-radius:2px;color:#c9bdb4}
@@ -275,3 +271,11 @@ dialog::backdrop{background:#0b0909d9}
   .film-detail{grid-template-columns:100px 1fr}
   .filmname{font-size:16px}
 }
+
+.analytics-section,.analytics-section .grid>*{min-width:0}
+.analytics-section .tablewrap{max-width:100%;box-sizing:border-box}
+.analytics-section .risk .metric{color:#ff8590!important}
+.analytics-section .positive .metric{color:#85dcc1!important}
+.analytics-section .risk .card{height:100%;box-sizing:border-box}
+.analytics-section h4{font:normal 1.3rem Georgia,serif;margin:1.6rem 0 .5rem}
+@media(max-width:520px){.analytics-section .kpi-grid{grid-template-columns:1fr}}

@@ -10,3 +10,7 @@ Cuarta revisión: indicadores de segunda compra, repetición, recuperación, RFM
 Retoques finales: datos de simulación materializados en un fichero canónico, campañas con variación reproducible por canal y 36 alias de presentación ficticios, explícitamente marcados, para contactos sin nombre válido. No se alteraron las identidades, sus fuentes o los recuentos. La rotación de la clave legacy continúa pendiente; no se afirma que haya ocurrido.
 
 Se implementó la revisión persistente mediante autorización por rol y políticas RLS; las propuestas no ejecutan fusiones del conjunto fijo. No se provisionó una cuenta de operador, por lo que la prueba autenticada queda pendiente.
+
+### 12/12/2026 · Indicadores del Dashboard
+
+Con ayuda de IA se añadieron los bloques de clientes, campañas, fidelidad, demanda y calidad, las fórmulas y dos gráficos SVG accesibles. Se revisó el coste del vale (400 puntos). Las bajas, fallos de entrega y canjes previos se simularon con semilla fija, sin modificar las fuentes académicas. El recuento del archivo es de 1.059 reservas, frente a las 1.441 del encargo. Se comprobó la referencia académica y la separación de los tres modos.
