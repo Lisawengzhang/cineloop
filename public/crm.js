@@ -21,7 +21,7 @@ const CRM = (() => {
     audit.counts[link.method] = (audit.counts[link.method]||0)+1;
     const source = {club:'Club',bookings:'Bookings',votes:'Votes'}[link.source];
     const gross = Number(row.amount_eur)||0;
-    person.events.push({source,method:link.method,score:link.score,row:{id:link.id,date:link.date||'',film:row.movie,
+    person.events.push({original:window.fixtureRows[link.source+':'+link.id],source,method:link.method,score:link.score,row:{id:link.id,date:link.date||'',film:row.movie,
       tickets:Number(row.tickets)||0,gross,refunded:row.status==='confirmed'?0:gross,channel:row.signup_channel}});
     if(source==='Club' && link.date && (!person.signupDate || link.date<person.signupDate)){person.signupDate=link.date; }
     if(source==='Club' && link.consentDate && ['granted','withdrawn'].includes(link.consent) &&
@@ -94,8 +94,9 @@ const CRM = (() => {
       card('Orders',p.purchases.length)+card('Tickets',p.purchases.reduce((n,r)=>n+r.tickets,0))+
       card('Net ticket revenue',money(p.value))+card('Re-release votes',p.votes.length)+
       card('Email permission',(p.reachable?'Reachable':'Unavailable')+' · Email · '+(p.consentDate||'No dated permission'))+'</div><h3 class="space">Unified timeline and source links</h3><p class="muted">Match scores are fixed rule weights, not calibrated probabilities.</p>'+
-      table(['Date','Source','Original ID','Match reason','Rule weight','Activity'],[...p.events].sort((a,b)=>b.row.date.localeCompare(a.row.date)).map(e=>[
-        e.row.date,e.source,esc(e.row.id),e.method,e.score==null?'Review / unscored':Number(e.score).toFixed(2),esc(e.row.film || (e.row.tickets?e.row.tickets+' tickets':e.row.channel))]));
+      table(['Date','Source','Original ID','Match reason','Rule weight','Activity','Original fields · synthetic CSV'],[...p.events].sort((a,b)=>b.row.date.localeCompare(a.row.date)).map(e=>[
+        e.row.date,e.source,esc(e.row.id),e.method,e.score==null?'Review / unscored':Number(e.score).toFixed(2),esc(e.row.film || (e.row.tickets?e.row.tickets+' tickets':e.row.channel)),
+        '<details><summary>View source row</summary><pre style="white-space:pre-wrap;min-width:16rem">'+esc(JSON.stringify(e.original,null,2))+'</pre></details>']));
   }
   function qualityPage() {
     const rows = Object.values(sources).flat().length;

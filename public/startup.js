@@ -24,6 +24,7 @@ try {
   await script('./dashboard-events.js');
   await script('./dashboard.js');
   await script('./demo-model.js');
+  await script('./source-view.js');
   await script('./crm.js');
   await script('./app.js');
   CRM.initialize();
