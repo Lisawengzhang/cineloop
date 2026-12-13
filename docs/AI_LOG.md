@@ -1,17 +1,21 @@
-# Mi uso de IA · 13/12/2026
+# AI log
 
-## Qué pedí
+## What I asked for
 
-Elegí una cadena de cines porque quería que la gente pudiera votar qué película le gustaría volver a ver en pantalla grande. Pedí a Claude y ChatGPT ayuda con los datos ficticios, la programación, las pruebas y la redacción del trabajo. Una idea que me sirvió desde el principio fue usar el alta del club para relacionar una reserva con un voto.
+I chose a cinema because I wanted people to vote for films they would love to see on the big screen again. I used Claude and ChatGPT to help me generate fictional data, build and test the CRM, and draft and translate my project documents. One idea that worked well was using club sign-ups to connect bookings and votes.
 
-## Qué salió mal
 
-En una de las revisiones, la IA aseguró que la ocupación de los lunes era del 0 %. Me llamó la atención porque había 78 reservas ese día. Pedí que se comprobara el cálculo desde las sesiones. Al abrir la web, el lunes ya mostraba un 2,9 %. El error que sí se encontró fue que una sala de 48 plazas pesaba lo mismo que una de 120.
+## What went wrong
 
-## Qué cambié yo
+An AI review confidently reported 0% occupancy on Mondays. That seemed odd given the 78 Monday bookings, so I asked for the calculation to be checked against the individual screenings. The live site actually showed 2.9%. The check revealed a different problem. A screen with 48 seats had the same weight in the average as one with 120.
 
-Al probar los filtros por género vi que apenas salían personas a las que se pudiera escribir. Por eso pedí ampliar la simulación y mantener aparte los datos del ejercicio. También pedí que se vieran las fórmulas para poder comprobar las cifras. Mi parte fue decidir qué quería medir, probar la web y pedir correcciones. La IA hizo los cambios de código.
 
-## Qué entiendo ahora
+## What I changed
 
-Para saber si Ana ha vuelto al cine tengo que contar sus compras. Si cuento las entradas, una reserva para dos personas parece una segunda visita. También entiendo por qué hay 101 contactos con permiso y solo 90 a los que puedo escribir.
+When I tried filtering by genre, I could barely find anyone I could email. I asked for a larger simulation and kept it separate from the academic dataset. I also asked for the formulas to be visible so I could check the figures. I chose what to measure, tried the site and requested corrections. The AI made the code changes.
+
+
+## What I understand now
+
+To find out whether Ana came back, I need to count bookings. Counting tickets would make a single booking for two look like a second visit. I also understand why 101 people can give permission while only 90 can actually be reached by email.
+

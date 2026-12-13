@@ -1,38 +1,44 @@
-# CineLoop · ¿A quién invitar a volver al cine?
+# CineLoop · Who should I invite back to the cinema?
 
-[CRM público](https://cineloop-puce.vercel.app/#/business/Overview) · 8 de diciembre de 2026 · Datos ficticios. Interfaz en inglés con cines de Madrid, Barcelona y otras ciudades.
+[Live CRM](https://cineloop-puce.vercel.app/#/business/Overview) · Fictional data as of 8 December 2026. I chose an English interface for a project set in Madrid, Barcelona and other Spanish cities.
 
-Una reserva identifica al comprador por email y un voto de reestreno llega sin él. El club permite conectar ambas señales. De 227 contactos activos, solo 90 tienen email utilizable y permiso. Priorizaría una segunda visita para siete compradores y un aviso de reestreno para ocho prospectos. Simulation y Compare separan los 480 perfiles comerciales de este ejercicio.
+A booking has an email address and a film vote has a mobile number. Club membership connects the two. Of 227 active contacts, only 90 have both a usable email and permission. I would start with seven first-time buyers and eight prospects who voted for a film. The 480 fictional profiles in Simulation are separate from the academic records.
 
 ```mermaid
 flowchart LR
- C[Club] --> L[Vínculo y regla]
- V[Votos] --> L
- B[Reservas] --> L
- L --> P[Contacto]
- P --> H[Historial]
- P --> A[Permiso y segmento]
+ C[Club] --> L[Source link and rule]
+ V[Votes] --> L
+ B[Bookings] --> L
+ L --> P[Contact]
+ P --> H[History]
+ P --> A[Consent and segments]
 ```
 
-**Identidad.** Llegan 564 filas. Tras quitar 12 duplicados exactos quedan 552.
+## How I match people
 
-1. Email normalizado compatible, 411 filas. Si los nombres chocan se separan.
-2. Móvil sin email, 82 filas. Con varios candidatos se revisa.
-3. Mismo móvil con otro email y nombres compatibles, 21 filas. Se conserva el ID menor.
-4. Nombre y ciudad solo sugieren revisión. Las filas etiquetadas para revisión son 17 (15 por email, 2 por móvil).
-5. Sin identificador utilizable se crea una ficha independiente, 21 filas.
+Removing 12 exact duplicates from 564 source rows leaves 552.
 
-Los 16 casos de revisión agrupan evidencias distintas de las etiquetas de fila. Hay 5 emails compartidos, 2 móviles ambiguos, 3 móviles con nombres incompatibles y 6 coincidencias de nombre y ciudad. La cola pública es de solo lectura. Resolverla con operadores queda fuera del alcance.
+1. Compatible names and matching normalised emails resolve 411 rows. Conflicting names stay separate.
+2. A mobile without email accounts for 82 rows. Multiple candidates require review.
+3. A shared mobile with different emails and compatible names reassigns 21 rows to the lower ID.
+4. Name and city alone only trigger review. The 17 review-labelled rows include 15 shared email cases at row level and 2 ambiguous mobile rows.
+5. I keep the 21 rows without usable keys separate.
 
-**Calidad.** Emails utilizables 160/227 · permisos 101/227 · fusiones 9/236 · filas sin resolver 38/552 · sin actividad en 24 meses 7/227 · inalcanzables 137/227. [SQL](supabase/activation.sql) · [Modelo](docs/DATA_MODEL.md) · [Activación](docs/ACTIVATION_PLAN.md) · [Indicadores](docs/KPI_DEFINITIONS.md).
+The 16 review cases cover 5 shared emails, 2 ambiguous mobiles, 3 mobiles with conflicting names and 6 name and city matches. A case can involve several rows. The public queue is read-only. Operator decisions are outside this demo.
 
-Lo siguiente sería recuperar direcciones válidas para los 11 permisos sin email y ampliar la muestra antes de evaluar el efecto de los recordatorios.
+## Data quality
+
+Usable email 160/227 · email permission 101/227 · merged contacts 9/236 · unresolved rows 38/552 · inactive for 24 months 7/227 · unreachable 137/227.
+
+Next I would ask the 11 people with permission but no usable email to update their address when they return. I would also collect a larger sample before judging the campaign.
+
+[Model](docs/DATA_MODEL.md) · [Activation plan](docs/ACTIVATION_PLAN.md) · [KPIs](docs/KPI_DEFINITIONS.md) · [SQL](supabase/activation.sql) · [AI log](docs/AI_LOG.md)
 
 ## Reproduce
 
-La interfaz estática evita añadir Next.js para cuatro vistas. El proxy de Vercel y la Edge Function separan navegador y servidor, con persistencia en Supabase. Se cubren esos objetivos funcionales de la guía con una arquitectura distinta a la propuesta.
+I used static pages instead of Next.js for the four views. A Vercel proxy and a Supabase Edge Function keep server operations separate from the browser, with persistent PostgreSQL storage.
 
-1. Con Node 22, ejecutar `node scripts/verify-reference.mjs --export`. Este script normaliza los tres CSV, resuelve identidades y comprueba las etiquetas antes de escribir resolved.json. Ejecutar `node scripts/source-view.mjs` y `node scripts/build-import.mjs`.
-2. En Supabase vacío aplicar en orden schema.sql, seed.sql, live_connection.sql, activation.sql, demo_expansion.sql y quality_history.sql desde supabase/. Repetir seed.sql con los mismos CSV. Las claves de origen y ON CONFLICT mantienen 236 contactos, 552 vínculos y 552 interacciones. La prueba cubre la misma entrada, no cambios en los CSV.
-3. Desplegar cineloop-demo con verificación JWT, ajustar la URL del proxy y configurar SUPABASE_ANON_KEY en Vercel. Importar como Other con vercel.json. Comprobar Live · Supabase. Sin conexión se muestra la copia local y se bloquea la exportación sin verificación.
-4. Solo Demo, ejecutar `node scripts/calendar.mjs` antes de build-import para reproducir el calendario. Los cambios de un usuario en la simulación son locales.
+1. With Node 22, run `node scripts/verify-reference.mjs --export`. This script normalises the CSV files, resolves identities and checks each row before writing resolved.json. Run `node scripts/source-view.mjs` and `node scripts/build-import.mjs`.
+2. In a fresh Supabase project, apply schema.sql, seed.sql, live_connection.sql, activation.sql, demo_expansion.sql and quality_history.sql from supabase/ in that order. Repeating the same seed preserves 236 contacts, 552 links and 552 interactions through unique keys and ON CONFLICT. This test covers identical input.
+3. Deploy cineloop-demo with JWT verification. Set the project URL in the proxy and SUPABASE_ANON_KEY in Vercel. Import as Other using vercel.json. Check Live · Supabase. The bundled preview blocks exports if server verification fails.
+4. For the Demo calendar only, run `node scripts/calendar.mjs` before build-import. Interactive changes in the simulation stay local.

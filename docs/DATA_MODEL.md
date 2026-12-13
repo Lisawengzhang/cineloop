@@ -1,32 +1,49 @@
-# Modelo de identidad · 08/12/2026
+# Data model
+I wanted to know whether someone who votes to bring a film back has already bought tickets and whether I can email them when it returns. I give each person a permanent number, contact_id, so their history stays together even if they change their email address.
+
+I used fictional data as of 8 December 2026. Removing 12 exact duplicates from 564 rows left 141 club sign-ups, 330 bookings and 81 votes.
+
+| Table and primary key | What each record represents |
+|---|---|
+| source_club · member_id | A sign-up with an email, mobile number and consent. |
+| source_bookings · booking_id | A booking with an email, ticket count, price and status. |
+| source_votes · vote_id | A film vote with a mobile number and no email. |
+| contact_source_link · link_id | One unique source and row ID pair, the contact it belongs to and the matching rule used. |
+| contact · contact_id | One person with any number of source links, interactions and consent records. |
+| interaction · interaction_id | One dated action by one contact. |
+| consent_event · consent_id | One decision about permission for a specific channel. |
+| review_queue · review_id | A doubtful match and the people and rows involved. |
+| segment · segment_id | A saved rule that runs again each time I open it. |
+
+## How the records fit together
+
+Club, bookings or votes → source link → contact → activity and consent history. Each source row links to one contact. A single contact can have records from all three sources.
+
+
+## How I decide whether two records belong to the same person
+
+1. I match 411 rows by normalised email when names are compatible. If different names share an address, I keep them separate for review.
+
+2. Without an email, I use the mobile number. I link a unique match or create a contact if there is no match. This covers 82 rows. Multiple matches go to review.
+
+3. When emails differ, I merge only if the mobile matches and names are compatible. I reassign 21 rows. The old ID points to the surviving ID through merged_into.
+
+4. A name and city alone never justify a merge. The 16 review cases cover 5 shared emails, 2 ambiguous mobiles, 3 mobiles with conflicting names and 6 name and city matches. Separately, 17 source rows carry review labels.
+
+5. I keep 21 rows without a usable key separate. Of 236 contacts created, 9 were merged, leaving 227 active contacts.
+
+
+## Relationships
 
 ```mermaid
 erDiagram
- CONTACT ||--o{ CONTACT_SOURCE_LINK : vincula
- CONTACT ||--o{ INTERACTION : registra
- CONTACT ||--o{ CONSENT_EVENT : autoriza
+ CONTACT ||--o{ CONTACT_SOURCE_LINK : owns
+ CONTACT ||--o{ INTERACTION : records
+ CONTACT ||--o{ CONSENT_EVENT : authorises
  CONTACT o|--o{ CONTACT : merged_into
- SOURCE_CLUB o|--o| CONTACT_SOURCE_LINK : alta
- SOURCE_BOOKINGS o|--o| CONTACT_SOURCE_LINK : compra
- SOURCE_VOTES o|--o| CONTACT_SOURCE_LINK : voto
- SEGMENT {
-   bigint segment_id PK
-   jsonb criteria
- }
+ SOURCE_CLUB o|--o| CONTACT_SOURCE_LINK : signup
+ SOURCE_BOOKINGS o|--o| CONTACT_SOURCE_LINK : booking
+ SOURCE_VOTES o|--o| CONTACT_SOURCE_LINK : vote
 ```
 
-Cada vínculo (link_id) señala exactamente una fuente mediante el par único source_name y source_row_id. Las alternativas son excluyentes. El club usa member_id, la reserva booking_id y el voto vote_id, sin email. Hay 141 altas, 330 reservas y 81 votos tras deduplicar 564 filas. Cada interacción (interaction_id) conserva ese mismo par único.
-
-contact_id identifica a la persona. La fusión conserva el registro absorbido con merged_into y el vínculo original con via_contact_id. Para deshacerla habría que restituir los vínculos y sus interacciones y permisos, retirar la referencia y recalcular derivados. No se ofrece esa operación en público. De 236 fichas quedan 227 activas.
-
-consent_event (consent_id) guarda origen, fecha, canal y estado. Manda el último evento válido y en empate gana la retirada. El ciclo se calcula por compras confirmed. Sin compras es prospect, tras más de 270 días es lapsed y entre los demás una compra es customer y varias repeat. Los segmentos almacenan criterios por navegador. review_queue (review_id) conserva candidatos y filas en conflicto. La simulación vive aparte en demo_engagement_profile (profile_id).
-
-## Decisión por fila
-
-1. Email sin espacios exteriores y en minúsculas, sin colapsar alias. 411 filas compatibles y 15 apartadas por conflicto.
-2. Sin email, móvil español normalizado. 82 filas con candidato único o alta nueva y 2 ambiguas.
-3. Móvil común con emails distintos y nombres normalizados compatibles. Se reasignan 21 filas al ID menor.
-4. Nombre y ciudad sin clave común solo generan revisión. Se conservan las etiquetas anteriores.
-5. Sin claves se separan 21 filas. Junto a las 17 apartadas suman 38 sin resolver.
-
-Los 16 casos son 5 emails compartidos, 2 móviles ambiguos, 3 móviles con nombres incompatibles y 6 coincidencias de nombre y ciudad. Los pesos 1, 0,9 y 0,7 indican método, sin calibración estadística.
+Each link references exactly one of the three source tables. The original contact survives in via_contact_id for reassigned rows. Restoring a merge would require restoring links, interactions and permissions and recalculating the derived fields. The public demo is read-only for these decisions.

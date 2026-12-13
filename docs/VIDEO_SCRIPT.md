@@ -1,35 +1,37 @@
-# CineLoop · Guion de tres minutos
+# CineLoop · Video script
+[Open Overview](https://cineloop-puce.vercel.app/#/business/Overview)
+Close the code. Explain the identity rule from memory.
 
-## 0:00–0:20 · Negocio
+## 0:00–0:20   The problem
 
-[Mostrar Overview en Academic.]
+*Leave Academic selected. Point to the 227 contacts in Overview.*
 
-Un cine sabe qué entradas vende. Lo difícil es saber si quien vota por recuperar una película es la misma persona que compró una entrada y si podemos escribirle. CineLoop reúne esas señales para decidir a quién invitar a volver.
+Hi, I’m Lisa. I built CineLoop for a fictional cinema chain. My starting point was a question. If someone votes to bring a film back, how do I know if they’ve bought tickets before? And can I email them when the film returns?
 
-## 0:20–1:05 · Ana
+## 0:20–1:00   Meet Ana
 
-[Customer Database → Open Ana’s example. Abrir las tres filas originales.]
+*Click Customer Database, then Open Ana’s example. Point to Orders and Tickets. Scroll down to Unified timeline and source links. Click View source row for Bookings.*
 
-Aquí está Ana García. Su identificador es el 52. Si cambiara de correo seguiríamos necesitando su historial. El alta del club conecta dos datos que llegan por separado. La reserva comparte el correo del club. El voto solo trae el móvil. Aquí se ve la regla aplicada a cada registro.
+This is Ana García, contact number 52. She bought two tickets, but she only placed one order. That matters because I want to know if she’s come back.
 
-Ana hizo una compra de dos entradas. Contar dos visitas sería un error y la excluiría de la campaña. También ha votado una vez, así que tenemos una pista sobre qué le interesa.
+Here are her three records. She joined the club, voted for Interstellar and booked two tickets. The club has both her email and her mobile number. That’s how I can connect the booking through her email and the vote through her phone.
 
-## 1:05–1:55 · Identidad
+## 1:00–1:45   Explain this part from memory
 
-[Identity Resolution. Recordar cinco pistas: email, móvil, compatibilidad, dudas, separar.]
+*Stay on Ana’s timeline. Remember five ideas: ID, email, mobile, review, keep separate.*
 
-Primero quito duplicados exactos y normalizo los datos. Busco el correo, pero si dos nombres incompatibles lo comparten, no los junto. Si falta correo, busco el móvil. Con varios candidatos prefiero revisar. Si dos correos comparten móvil y los nombres son compatibles, conservo el identificador más antiguo y el rastro de la fusión.
+I give each person their own ID because people can change their email or share it with someone else. I start with the email and check that the names match. If there’s no email, I look at the mobile number. If it matches several people, I flag it for review.
 
-Dos personas pueden llamarse igual y vivir en la misma ciudad. Ese parecido solo genera una alerta. Sin claves fiables mantengo una ficha separada. Prefiero perder una oportunidad comercial a enviarle a alguien un mensaje basado en las compras de otra persona.
+With two different emails, I only merge records if the mobile number matches and the names are compatible. I keep a link to the old ID. Two people can have the same name and live in Madrid, so that alone isn’t enough. If I’m unsure, I keep them separate.
 
-## 1:55–2:25 · Calidad
+## 1:45–2:15   One number and one decision
 
-[Data Quality. Señalar consentimiento y alcance.]
+*Click Data Quality. Point to Email consent and Reachable on no channel.*
 
-De 227 contactos, 101 han dado permiso y solo 90 tienen además un email utilizable. Hay once permisos que hoy no podemos aprovechar. En la siguiente visita pediría a esas personas que revisaran su dirección. Hasta entonces quedan fuera del envío. Tener un email tampoco basta si el permiso se ha retirado.
+Out of 227 contacts, 101 have given permission, but I can only email 90. The other eleven don’t have a usable email address. I’d ask them to check it the next time they open their profile. Until then, I’d leave them out.
 
-## 2:25–3:00 · Decisión
+## 2:15–2:45   The campaign
 
-[Segments → Only purchase 30–36 days ago. Señalar CL-0052.]
+*Click Segments, then Second Visit Opportunity. Wait for 7 and scroll to CL-0052, Treatment. Stop recording after the last sentence.*
 
-Ana compró hace 32 días y todavía no ha vuelto. Está en tratamiento. De los siete candidatos, cinco recibirían la invitación y dos quedarían en control. Compararía qué porcentaje de cada grupo hace una segunda compra en los siguientes treinta días. Con siete personas no puedo afirmar que la campaña funcione. Antes de invertir más, repetiría la prueba con nuevas cohortes y comprobaría si la diferencia se mantiene.
+It’s been 32 days since Ana’s first booking. She’s one of seven people in this group. Five would get an invitation to come back and two wouldn’t. After 30 days, I’d compare the percentage in each group who booked again. With just seven people, I’d repeat the test before rolling it out.
