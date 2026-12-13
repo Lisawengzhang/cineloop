@@ -7,3 +7,5 @@
 **Qué aporté.** Elegí el cine y propuse votar qué película recuperar. Pedí separar la simulación del ejercicio, aporté carteles y trasladé las auditorías para revisar los resultados. Cambio que escribí o corregí personalmente en el trabajo: [LISA: completar].
 
 **Qué entiendo ahora.** [LISA: completar].
+
+**13/12/2026 · Ocupación Demo.** Revisé con ayuda de IA las sesiones por día. La versión revisada ya incluía lunes y martes. Se sustituyó la media simple de porcentajes por entradas totales divididas entre aforo total y se añadieron los denominadores visibles. El ranking usa los votos y las reservas de cada película por separado. Se conservaron fechas, aforos y datos académicos.

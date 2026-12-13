@@ -58,7 +58,8 @@ const Dashboard=(()=>{
  function demand(ps,films,ss,pairs,after){
   const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map((day,i)=>{
    const sessions=ss.filter(s=>(new Date(s.date).getUTCDay()+6)%7===i);
-   return [day,sessions.length?Number((100*sum(sessions,s=>s.sold/s.capacity)/sessions.length).toFixed(1)):null];
+   const sold=sum(sessions,s=>s.sold), capacity=sum(sessions,s=>s.capacity);
+   return {day,sold,capacity,count:sessions.length,rate:capacity?(100*sold/capacity).toFixed(2):null};
   });
   const bookings=ps.flatMap(p=>p.bookings);
   function ranking(key){
@@ -68,8 +69,9 @@ const Dashboard=(()=>{
    }).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
   }
   const cols=['Votes','All bookings','Converted votes','Conversion'];
-  return section('Demand · Demo','<h4>Occupancy by day of week</h4><p>Mean of sold seats / capacity across recorded sessions on each weekday. Sessions without bookings are absent.</p>'+
-   '<p>Weekdays without recorded sessions: '+(days.filter(d=>d[1]===null).map(d=>d[0]).join(', ')||'none')+'.</p>'+chart('Mean session occupancy by weekday (%)',days.filter(d=>d[1]!==null),'Occupancy %')+
+  return section('Demand · Demo','<h4>Occupancy by day of week</h4><p>Total tickets / total capacity of the same recorded sessions × 100. Each screening counts once. Days without capacity are unreported.</p>'+
+   chart('Seat occupancy by weekday (%)',days.filter(d=>d.rate!==null).map(d=>[d.day,Number(d.rate)]),'Occupancy %')+
+   table(['Day','Sessions','Tickets','Capacity','Occupancy'],days.map(d=>[d.day,d.count,d.sold,d.capacity,d.rate===null?'—':d.rate+'%']))+
    '<h4>Top films by demand</h4><p>Converted profile–film votes / votes. A matching booking on or after the vote counts once. All bookings include non-voters.</p>'+
    table(['Film',...cols],ranking(v=>films[v.film][0]).slice(0,5))+
    '<h4>Genre conversion</h4><p>Converted votes / votes by film genre, using the same film and date rule.</p>'+
