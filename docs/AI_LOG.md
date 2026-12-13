@@ -1,16 +1,9 @@
-# Registro de IA
-Claude generó los CSV sintéticos, resultados esperados, esquema y verificador de referencia. ChatGPT construyó el prototipo y lo adaptó a dichos datos. La primera versión dependía de tres registros del navegador y después de 201 perfiles. El verificador compara el conjunto suministrado; generador y resultados esperados fueron asistidos por IA, por lo que constituye evidencia de reproducibilidad, no validación independiente.
+# Mi uso de IA · 13/12/2026
 
-La API inicialmente devolvía 502 por falta de SELECT en service_role; se corrigieron los permisos del servidor y se mantuvo RLS. Se corrigió la atribución de adquisición utilizando la primera alta válida con canal conocido. La exportación ahora exige validación SQL de consentimiento. La clave pública legacy anon dejó de estar embebida en código y se configuró en Vercel. **No se ha rotado la clave antigua.** Es una clave pública legacy, no service_role; cambiarla requiere coordinar credenciales y despliegues para no interrumpir la web.
+**Qué pedí y qué salió bien.** Pedí a Claude y ChatGPT ayuda para construir un CRM de cine y unificar club, reservas y votos. El ejemplo de Ana permite seguir tres registros hasta una persona. El verificador contrasta las filas con una referencia también asistida por IA, así que demuestra reproducibilidad y necesita contraste independiente.
 
-Auditorías posteriores: separar fuentes Live/Demo, explicar los canales desconocidos y conversión cero, corregir cohortes y nombres en el generador, rellenar las 16 revisiones con evidencias, preservar las cifras académicas, incorporar selector de dataset y rutas hash. Las acciones de revisión de la demo no cambian las identidades compartidas. Los pesos de match no son probabilidades. Los controles observados son 2/7 y 3/8; el 20% es objetivo teórico.
+**Qué salió mal y cómo se detectó.** La primera demo tenía tres registros. La API devolvió un 502 por permisos insuficientes de service_role. La exportación dependía del navegador y hubo que verificar el permiso en el servidor. Al revisar la atribución apareció Unknown cuando faltaba el canal de alta. La auditoría del calendario encontró todas las reservas en miércoles y jueves. El 13/12/2026 se regeneraron las fechas Demo con semilla fija y se comprobaron los siete días. La rotación de la clave pública antigua sigue pendiente.
 
-Cuarta revisión: indicadores de segunda compra, repetición, recuperación, RFM, ingresos por ciclo de vida, gráficas SVG y modelo comercial ficticio para los 480 perfiles. Se registra una primera observación mensual de calidad en Supabase y se habilita el borrado de segmentos del propio navegador. Se incorporaron los 30 carteles aportados por Lisa, con créditos en POSTER_SOURCES.md, incluidos los carteles seleccionados para Dune y Avengers. Lisa debe revisar los resultados, decidir y explicar las limitaciones, y grabar su vídeo de tres minutos.
+**Qué aporté.** Elegí el cine y propuse votar qué película recuperar. Pedí separar la simulación del ejercicio, aporté carteles y trasladé las auditorías para revisar los resultados. Cambio que escribí o corregí personalmente en el trabajo: [LISA: completar].
 
-Retoques finales: datos de simulación materializados en un fichero canónico, campañas con variación reproducible por canal y 36 alias de presentación ficticios, explícitamente marcados, para contactos sin nombre válido. No se alteraron las identidades, sus fuentes o los recuentos. La rotación de la clave legacy continúa pendiente; no se afirma que haya ocurrido.
-
-Se implementó la revisión persistente mediante autorización por rol y políticas RLS; las propuestas no ejecutan fusiones del conjunto fijo. No se provisionó una cuenta de operador, por lo que la prueba autenticada queda pendiente.
-
-### 12/12/2026 · Indicadores del Dashboard
-
-Con ayuda de IA se añadieron los bloques de clientes, campañas, fidelidad, demanda y calidad, las fórmulas y dos gráficos SVG accesibles. Se revisó el coste del vale (400 puntos). Las bajas, fallos de entrega y canjes previos se simularon con semilla fija, sin modificar las fuentes académicas. El recuento del archivo es de 1.059 reservas, frente a las 1.441 del encargo. Se comprobó la referencia académica y la separación de los tres modos.
+**Qué entiendo ahora.** [LISA: completar].
