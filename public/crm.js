@@ -48,7 +48,7 @@ const CRM = (() => {
   let salesChannel='',salesPeriod='all';
   let saved = {}, serverAudience = null, quality = null, qualityHistory = [], requestId = 0, segmentMessage = '';
   const isLive = window.cineloopSource==='Supabase';
-  let operatorToken='';
+
   async function api(action, params={}, body) {
     const query=new URLSearchParams({action,...params});
     const response=await fetch('/api/crm?'+query,{cache:'no-store',headers:{'x-demo-scope':browserScope,'Content-Type':'application/json'},...(body?{method:'POST',body:JSON.stringify(body)}:{})});
@@ -204,11 +204,8 @@ const CRM = (() => {
         const link=document.createElement('a'); link.href=url; link.download='cineloop-audience.csv'; link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
       }catch{toast('Export blocked: could not verify consent.');}
     },
-    review(i){const item=audit.review[i];const caseId=Number(/^Review (\d+)$/.exec(item.key)?.[1]);const liveCase=isLive&&Number.isSafeInteger(caseId)&&item.status==='open';
-      const evidence=(item.rows||[]).map(key=>{const [src,id]=key.split(':');const link=dataset.rows.find(r=>r.source===src&&r.id===id);return [esc(src),esc(id),link?label(link.contactId):'—',esc(link?.method||'—')]});
-      open('<h2>'+esc(item.key)+'</h2><p>Reason: '+esc(item.reason)+'</p><p>Status: <strong>'+esc(item.status||'Open')+'</strong></p>'+table(['Source','Record','Linked CRM ID','Rule'],evidence)+'<p>Candidate contact IDs: '+esc((item.contacts||[]).join(', '))+'</p>'+(liveCase?(operatorToken?'<p>Authorized operator session. Decisions are recorded in Supabase; the reference identity assignments remain frozen.</p>'+btn('Record merge proposal','CRM.operatorReview('+i+',true)')+' '+btn('Dismiss case','CRM.operatorReview('+i+',false)','alt'):'<details><summary>Operator sign-in</summary><form onsubmit="CRM.operatorLogin(event,'+i+')"><label>Operator email<input name="email" type="email" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><button>Sign in</button></form></details><p class="muted">Only an authorized operator can record a decision.</p>'):'<p class="muted">This case is resolved or the server is unavailable.</p>'));},
-    async operatorLogin(event,i){event.preventDefault();const f=new FormData(event.target);try{const r=await fetch('/api/operator',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({operation:'login',email:f.get('email'),password:f.get('password')})});const v=await r.json();if(!r.ok)throw Error(v.error);operatorToken=v.access_token;modal.close();this.review(i);}catch(e){toast(e.message||'Sign-in failed');}},
-    async operatorReview(i,merge){const item=audit.review[i],id=Number(/^Review (\d+)$/.exec(item.key)?.[1]);if(!operatorToken||!Number.isSafeInteger(id)||item.status!=='open')return;try{const r=await fetch('/api/operator',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+operatorToken},body:JSON.stringify({operation:'review',id,status:merge?'merge_proposed':'dismissed'})});const v=await r.json();if(!r.ok)throw Error(v.error);item.status=v.status;modal.close();render();toast('Review decision recorded in Supabase');}catch(e){toast(e.message||'Review not saved');}},
+    review(i){const item=audit.review[i];      const evidence=(item.rows||[]).map(key=>{const [src,id]=key.split(':');const link=dataset.rows.find(r=>r.source===src&&r.id===id);return [esc(src),esc(id),link?label(link.contactId):'—',esc(link?.method||'—')]});
+      open('<h2>'+esc(item.key)+'</h2><p>Reason: '+esc(item.reason)+'</p><p>Status: <strong>'+esc(item.status||'Open')+'</strong></p>'+table(['Source','Record','Linked CRM ID','Rule'],evidence)+'<p>Candidate contact IDs: '+esc((item.contacts||[]).join(', '))+'</p>'+'<p>Read-only demo. Review decisions require an operator outside this public application.</p>');},
     initialize,
     verify() {return {contacts, audit, sources, cohorts:Object.values(rules).map(rule=>{
       criteria={...rule}; const size=people().length; criteria={...rules['Interested Prospects']}; return size;

@@ -1,6 +1,8 @@
 // Optional operator sign-in; no service-role credential and no public identity writes.
 const base='https://pytgcazktxztzizxdzzb.supabase.co';
 export default async function handler(req,res){
+ const reviewWritesEnabled=false; // Public course deployment
+ if(!reviewWritesEnabled)return res.status(403).json({error:'Read-only review queue'});
  if(req.method!=='POST')return res.status(405).end();
  const key=process.env.SUPABASE_ANON_KEY;if(!key)return res.status(503).json({error:'Operator service unavailable'});
  res.setHeader('Cache-Control','no-store');
